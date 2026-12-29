@@ -119,7 +119,7 @@ class DoctorService
                 Cache::put($cacheKey, $audit, now()->addSeconds(120));
             }
             $ok = $manifestHash === config('kriukarta.manifest_hash') && $rigHash === config('kriukarta.rig_hash') && (bool) $audit['ok'] && $catalog !== null;
-            $detail = 'root='.basename($root).' • manifest '.substr($manifestHash, 0, 12).' • katalog='.($catalog?->version ?? 'belum diimpor').' • 6.979 file/'.$audit['checks']['missing_files']['actual'].' hilang';
+            $detail = 'root='.basename($root).' • manifest '.substr($manifestHash, 0, 12).' • katalog='.($catalog?->version ?? 'belum diimpor').' • '.number_format((int) $audit['checks']['files_total']['actual'], 0, ',', '.').' file/'.$audit['checks']['missing_files']['actual'].' hilang';
             $add('assets', 'Katalog aset KRIUKARTA', $ok, $detail);
         } catch (Throwable $e) {
             $add('assets', 'Katalog aset KRIUKARTA', false, 'Gagal membaca aset: '.$e->getMessage());

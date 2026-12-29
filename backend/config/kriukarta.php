@@ -7,9 +7,9 @@ return [
     'private_root' => rtrim((string) env('KRIUKARTA_PRIVATE_ROOT', storage_path('app/private/kriukarta')), '/'),
     'disk' => env('KRIUKARTA_DISK', 'local'),
     'catalog_version' => '1.0',
-    'manifest_hash' => '1447e4ad9f581d8be724be8c59276f246cdd7ac5f18af28f1dcf0924e3498c30',
+    'manifest_hash' => '453d485ffc12f7a87ebbd7ddc37a1f955589387859cbde79e8ec2e15b3c94d40',
     'rig_hash' => '8527e603b487da01e8f4142c0b084203d46b6671f966f7005b22d861ea2b3627',
-    'manifest_entries' => 6979,
+    'manifest_entries' => 6974,
     'planner' => env('KRIUKARTA_PLANNER', 'ollama'),
     'ollama' => [
         'url' => rtrim((string) env('KRIUKARTA_OLLAMA_URL', 'http://127.0.0.1:11434'), '/'),

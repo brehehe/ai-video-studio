@@ -8,7 +8,7 @@ use Illuminate\Console\Command;
 class KriukartaAssetsCommand extends Command
 {
     protected $signature = 'kriukarta:assets {--check : Periksa keutuhan katalog aset} {--import : Impor/segarkan indeks katalog}';
-    protected $description = 'Periksa atau impor katalog aset KRIUKARTA (6.979 file)';
+    protected $description = 'Periksa atau impor katalog aset KRIUKARTA';
 
     public function handle(AssetCatalog $catalog): int
     {

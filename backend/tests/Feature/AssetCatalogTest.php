@@ -20,7 +20,7 @@ class AssetCatalogTest extends TestCase
         $catalog = app(AssetCatalog::class);
         $check = $catalog->check();
         $this->assertTrue($check['ok'], json_encode($check['errors'] ?? []));
-        $this->assertSame(6979, $check['checks']['files_total']['actual']);
+        $this->assertSame(6974, $check['checks']['files_total']['actual']);
         $this->assertSame(25, $check['checks']['people']['actual']);
         $this->assertSame(5, $check['checks']['pets']['actual']);
         $this->assertSame(324, $check['checks']['backgrounds']['actual']);
@@ -31,9 +31,9 @@ class AssetCatalogTest extends TestCase
         // remove helper's placeholder catalog row and import real one
         KkCatalog::query()->where('team_id', $team->id)->delete();
         $result = $catalog->import();
-        $this->assertSame(6979, $result['assets']);
+        $this->assertSame(6974, $result['assets']);
         $this->assertSame(30, $result['characters']);
-        $this->assertSame(6979, KkAsset::query()->count());
+        $this->assertSame(6974, KkAsset::query()->count());
         $this->assertSame(30, KkCharacter::query()->count());
         $this->assertSame(350, KkAsset::query()->where('kind', 'property')->where('variant', 'png')->count());
         $this->assertSame(24, KkAsset::query()->where('kind', 'character_ekspresi')->where('logical_id', 'like', 'jebri-kilat/%')->where('variant', 'png')->count());
@@ -41,12 +41,12 @@ class AssetCatalogTest extends TestCase
 
         $again = $catalog->import();
         $this->assertSame($result['catalog_id'], $again['catalog_id']);
-        $this->assertSame(6979, KkAsset::query()->count());
+        $this->assertSame(6974, KkAsset::query()->count());
         $this->assertSame(30, KkCharacter::query()->count());
         $this->assertSame(1, KkCatalog::query()->where('team_id', $team->id)->count());
 
         $summary = $catalog->summary($team->id);
-        $this->assertSame(6979, $summary['counts']['total']);
+        $this->assertSame(6974, $summary['counts']['total']);
         $this->assertSame(25, $summary['logical']['people']);
         $this->assertSame(5, $summary['logical']['pets']);
         $this->assertSame(350, $summary['logical']['props']);

@@ -325,7 +325,7 @@ class AssetCatalog
                 $rows = [];
             }
         }
-        // manifest.json itself is the 6979th file
+        // manifest.json itself is the 6974th file
         $rows[] = [
             'id' => (string) Str::uuid7(),
             'team_id' => $teamId,
@@ -607,8 +607,8 @@ class AssetCatalog
             }
         }
         $checks = [
-            'manifest_entries' => ['expected' => 6978, 'actual' => count($manifest['isi']), 'ok' => count($manifest['isi']) === 6978],
-            'files_total' => ['expected' => 6979, 'actual' => count($manifest['isi']) + 1, 'ok' => count($manifest['isi']) + 1 === 6979],
+            'manifest_entries' => ['expected' => 6973, 'actual' => count($manifest['isi']), 'ok' => count($manifest['isi']) === 6973],
+            'files_total' => ['expected' => 6974, 'actual' => count($manifest['isi']) + 1, 'ok' => count($manifest['isi']) + 1 === 6974],
             'manifest_hash' => ['expected' => config('kriukarta.manifest_hash'), 'actual' => $manifestHash, 'ok' => $manifestHash === config('kriukarta.manifest_hash')],
             'rig_hash' => ['expected' => config('kriukarta.rig_hash'), 'actual' => $rigHash, 'ok' => $rigHash === config('kriukarta.rig_hash')],
             'missing_files' => ['expected' => 0, 'actual' => $missing, 'ok' => $missing === 0],
