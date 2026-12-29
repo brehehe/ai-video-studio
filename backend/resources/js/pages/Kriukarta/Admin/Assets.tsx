@@ -5,7 +5,7 @@ import AppShell from '../../../layouts/AppShell';
 import { Alert, Badge, Button, Card, CardContent, CardDescription, CardHeader, CardTitle, Input, Spinner } from '../../../components/ui';
 import { apiFetch, formatBytes } from '../../../lib/utils';
 
-export default function Assets({ summary, check, assets = [], q = '', kind = '', kinds = {} }: any) {
+export default function Assets({ summary, check, assets = [], extensions = [], q = '', kind = '', kinds = {} }: any) {
     const [query, setQuery] = useState(q);
     const [selectedKind, setSelectedKind] = useState(kind);
     const [busy, setBusy] = useState(false);
@@ -57,6 +57,30 @@ export default function Assets({ summary, check, assets = [], q = '', kind = '',
                     <Card key={String(label)}><CardContent className="py-3"><div className="text-[10px] font-bold uppercase tracking-wide text-[#211C2C]/45">{label}</div><div className="mt-0.5 text-xl font-black text-[#034E53]">{value}</div><div className="text-[10px] text-[#211C2C]/45">{sub}</div></CardContent></Card>
                 ))}
             </div>
+
+            {extensions.length > 0 && (
+                <Card className="mb-4">
+                    <CardHeader>
+                        <CardTitle>Aset Ekstensi Otomatis ({extensions.length})</CardTitle>
+                        <CardDescription>Dibuat prosedural dari naskah (mis. keluarga payung multi-kondisi &amp; permen) memakai warna/garis aset asli; tersimpan di storage privat per tim.</CardDescription>
+                    </CardHeader>
+                    <CardContent>
+                        <div className="grid gap-2.5 sm:grid-cols-3 lg:grid-cols-6">
+                            {extensions.map((e: any) => (
+                                <a key={e.id} href={e.url} target="_blank" rel="noreferrer" className="overflow-hidden rounded-xl border border-[#034E53]/10 bg-white transition hover:border-[#034E53]/40">
+                                    <div className="flex h-24 items-center justify-center bg-[#034E53]/5 p-1">
+                                        <img src={e.url} alt={e.label} className="h-full w-full object-contain" loading="lazy" />
+                                    </div>
+                                    <div className="p-2 text-[10px]">
+                                        <div className="truncate font-bold text-[#211C2C]">{e.label || e.state}</div>
+                                        <div className="truncate font-mono text-[#211C2C]/45">{e.family}/{e.state}</div>
+                                    </div>
+                                </a>
+                            ))}
+                        </div>
+                    </CardContent>
+                </Card>
+            )}
 
             <div className="mb-4 grid gap-4 lg:grid-cols-[1.1fr_0.9fr]">
                 <Card>

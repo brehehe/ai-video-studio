@@ -83,22 +83,21 @@ class FixtureRenderService
             $actorIds = $actorsIds[$i];
             $together = count($actorIds) > 1;
             $propKey = $propMap[$i] ?? '';
+            $location = $locationMap[$i] ?? 'warung';
+            $stage = LocationStaging::for($location, count($actorIds));
             $actors = [];
             foreach ($actorIds as $ai => $actorId) {
                 $a = $actorsInfo[$actorId] ?? $actorsInfo[0];
                 $isPet = $a['kind'] === 'pet';
-                if ($together) {
-                    $x = $ai === 0 ? 221 : 498;
-                    $scale = $isPet ? 1.05 : ($ai === 0 ? 1.21 : 1.18);
-                    $view = $ai === 0 ? 'tiga-kanan' : 'tiga-kiri';
-                } else {
-                    $x = $propKey !== '' ? 248 : 356;
-                    $scale = $isPet ? 1.15 : ($propKey !== '' ? 1.38 : 1.52);
-                    $view = 'depan';
+                $x = $stage['x'][$ai] ?? 360;
+                $scale = $stage['scale'][$ai] ?? 1.3;
+                if ($isPet) {
+                    $scale *= 0.86;
                 }
+                $view = $together ? ($ai === 0 ? 'tiga-kanan' : 'tiga-kiri') : 'depan';
                 $actors[] = [
                     'id' => $actorId, 'slug' => $a['slug'], 'name' => $a['name'], 'kind' => $a['kind'],
-                    'x' => $x, 'y' => $isPet ? 930 : 906, 'scale' => $scale, 'view' => $view,
+                    'x' => $x, 'y' => $stage['floor_y'], 'scale' => $scale, 'view' => $view,
                     'motion' => $rig['motions'][$motionIdx[$i]] ?? 'berdiri',
                     'emotion' => $rig['emotions'][$emotionIdx[$i]] ?? 'normal',
                     'wear' => 'harian', 'speaking' => $speaker === $actorId,
@@ -113,7 +112,6 @@ class FixtureRenderService
                 $fxName = $fxMap[$i];
                 $fxOut[] = ['asset' => $fxName, 'file' => $fxBase[$fxName] ?? null, 'at_frame' => $startFrame + 6];
             }
-            $location = $locationMap[$i] ?? 'warung';
             $weather = ($i < 8 || $i >= 14) ? 'pagi' : 'siang';
             $cameraName = $i % 2 ? 'mendekat' : 'diam';
             $preset = $this->catalog->cameraPreset($cameraName);
@@ -129,8 +127,8 @@ class FixtureRenderService
             }
             $shotsOut[] = [
                 'seq' => $i, 'segment_seq' => $i, 'start_frame' => $startFrame, 'end_frame_exclusive' => $endFrame,
-                'plate' => ['location' => $location, 'weather' => $weather, 'background_file' => '04_Latar/'.$weather.'/'.$location.'.jpg'],
-                'camera' => ['preset' => $cameraName, 'focus' => $actors[0]['slug'], 'awal' => $preset['awal'], 'akhir' => $preset['akhir']],
+                'plate' => ['location' => $location, 'weather' => $weather, 'background_file' => '04_Latar/'.$weather.'/'.$location.'.jpg', 'floor_y' => $stage['floor_y']],
+                'camera' => ['preset' => $cameraName, 'focus' => $actors[0]['slug'], 'focus_x' => 360, 'focus_y' => 640, 'awal' => $preset['awal'], 'akhir' => $preset['akhir']],
                 'actors' => $actors, 'props' => $propsOut, 'effects' => $fxOut, 'sound' => $shotSfx,
                 'caption' => ['segment' => $i, 'max_lines' => 2], 'text' => $text,
             ];

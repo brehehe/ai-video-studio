@@ -3,6 +3,7 @@
 namespace App\Services\Kriukarta;
 
 use App\Models\KkArtifact;
+use App\Models\KkExtension;
 use App\Models\KkRevision;
 use App\Models\KkSegment;
 use App\Models\KkShot;
@@ -106,7 +107,7 @@ class RevisionPayload
         foreach (json_decode((string) file_get_contents(KriukartaPaths::assetPath('06_Efek/daftar.json')), true) ?: [] as $row) {
             $fxMap[$row['nama']] = $row['file'];
         }
-        $shotsOut = $shots->map(function (KkShot $s) use ($actors, $props, $fxMap) {
+        $shotsOut = $shots->map(function (KkShot $s) use ($actors, $props, $fxMap, $revision) {
             $shot = $s->shot ?? [];
             $actorIds = array_map('intval', $shot['pemeran'] ?? []);
             $actorRows = [];
@@ -118,9 +119,25 @@ class RevisionPayload
             }
             $background = isset($shot['cahaya'], $shot['lokasi']) ? '04_Latar/'.$shot['cahaya'].'/'.$shot['lokasi'].'.jpg' : null;
             $propKey = (string) ($shot['benda'] ?? '');
+            $propFamily = $shot['prop_family'] ?? null;
             $propFile = $propKey === '' ? null : (str_starts_with($propKey, 'ext/') ? null : ($props[$propKey] ?? null));
             $fxName = (string) ($shot['efek'] ?? '');
             $fxFile = $fxName === '' ? null : ($fxMap[$fxName] ?? null);
+            $propUrl = null;
+            if ($propFamily) {
+                $state = $shot['prop_states'][0]['state'] ?? ($propFamily === 'permen' ? 'cluster' : 'open');
+                if (($shot['prop_states'] ?? null) && count((array) $shot['prop_states']) > 1) {
+                    $lastState = end($shot['prop_states']);
+                    $state = (string) ($lastState['state'] ?? $state);
+                }
+                $extRow = KkExtension::query()->where('team_id', $revision->team_id)->where('family', $propFamily)->where('state', $state)->first();
+                if ($extRow) {
+                    $propUrl = route('kk.extension.file', ['path' => $extRow->private_path]);
+                }
+            }
+            $propLabel = $propFamily
+                ? ($extRow?->meta['label'] ?? $propFamily)
+                : $propKey;
             return [
                 'id' => $s->id,
                 'seq' => $s->seq,
@@ -134,14 +151,21 @@ class RevisionPayload
                 'cahaya' => $shot['cahaya'] ?? null,
                 'gerak' => $shot['gerak'] ?? null,
                 'emosi' => $shot['emosi'] ?? null,
-                'benda' => $propKey,
+                'benda' => $propLabel,
+                'benda_key' => $propFamily ? ('ext/'.$propFamily) : $propKey,
+                'prop_family' => $propFamily,
+                'prop_states' => $shot['prop_states'] ?? null,
+                'prop_leaking' => (bool) ($shot['prop_leaking'] ?? false),
+                'action_hint' => $shot['action_hint'] ?? null,
+                'primary_actor' => $shot['primary_actor'] ?? null,
+                'tail_reaction' => $shot['tail_reaction'] ?? null,
                 'efek' => $fxName,
                 'kamera' => $shot['kamera'] ?? null,
                 'teks' => $shot['teks'] ?? null,
                 'assets' => [
                     'background' => $background ? route('kk.asset.file', ['path' => $background]) : null,
-                    'prop' => $propFile ? route('kk.asset.file', ['path' => $propFile.'.png']) : null,
-                    'prop_is_extension' => str_starts_with($propKey, 'ext/') && $propKey !== '',
+                    'prop' => $propFamily ? $propUrl : ($propFile ? route('kk.asset.file', ['path' => $propFile.'.png']) : null),
+                    'prop_is_extension' => $propFamily !== null || (str_starts_with($propKey, 'ext/') && $propKey !== ''),
                     'fx' => $fxFile ? route('kk.asset.file', ['path' => $fxFile.'.png']) : null,
                 ],
             ];
@@ -200,6 +224,9 @@ class RevisionPayload
                     'billable_segments' => $segments->where('cost_actual', '>', 0)->count(),
                     'currency' => 'credits',
                 ],
+                'extensions' => $profile['extensions'] ?? ['families' => [], 'states' => []],
+                'missing_assets' => $profile['missing_assets'] ?? [],
+                'acting_report' => $profile['acting_report'] ?? null,
                 'waiting_action' => $waiting,
                 'can_cancel' => ! in_array($status, ['ready', 'cancelled'], true),
                 'can_resume' => in_array($status, ['waiting_setup', 'waiting_planner', 'waiting_voice', 'waiting_quota', 'waiting_capacity', 'waiting_reconciliation', 'retry_scheduled', 'failed'], true),

@@ -49,7 +49,7 @@ class PlannerService
             $count = count($batch);
             $textAll = implode(' ', array_map(fn ($s) => $s['display_text'], $batch));
             $candidates = $this->catalog->propertyCandidates($textAll);
-            $allowedProps = array_values(array_unique(array_merge($candidates, ['ext/permen'])));
+            $allowedProps = array_values(array_unique($candidates));
             $schema = $this->schemaBuilder->build($count, $offset, $allowedProps);
             $previous = $all ? end($all) : null;
             if (is_array($previous)) {

@@ -4,6 +4,7 @@ Generator video stickman 2D otomatis untuk serial **KRIUKARTA** — *"Kotanya ke
 Pengguna cukup mengisi **Judul** dan **Narasi Cerita**, lalu menekan **Buat Video**. Sistem menjalankan validasi naskah, perencanaan shot dengan **Qwen lokal (Ollama)**, casting suara, sintesis TTS, penyusunan waktu/takarir, render animasi cutout 2D, mixing audio, encoding MP4 9:16, hingga QC dan unduhan artefak — di latar belakang lewat antrean Redis + worker Supervisor.
 
 > Implementasi P0–P5 selesai dan telah diuji aktual (lihat [`docs/TEST_REPORT.md`](docs/TEST_REPORT.md)).  
+> **Konsep baru serial KRIUKARTA** (Season 1 “Jasa Kilat Jebri”, 30 episode, Short 9:16 & Full 16:9) telah disimpan di [`PRD_NEW_KONSEP.md`](PRD_NEW_KONSEP.md) — status konsep, belum diimplementasikan penuh.  
 > Tidak ada kredit ElevenLabs yang dipakai selama pengujian. Mode suara default instalasi adalah **fallback TTS lokal (Piper)** tanpa kredit; jalur ElevenLabs multi-key siap diaktifkan admin setelah key & kebijakan biaya tersedia.
 
 ## Fitur utama
@@ -16,11 +17,18 @@ Pengguna cukup mengisi **Judul** dan **Narasi Cerita**, lalu menekan **Buat Vide
 - **Qwen lokal** via Ollama (`qwen3:4b`) dengan validasi skema ketat, retry sekali dengan kode kesalahan, enrichment kontinuitas (cuaca, properti), dan status `waiting_planner` bila gagal — tidak pernah mengekspor demo diam-diam.
 - **ElevenLabs multi API key**: vault AES-256-GCM dengan kunci terpisah dari DB, HMAC fingerprint, UI write-only, verifikasi baca-saja (GET saja), sinkronisasi pool/workspace, limit provider per key, batas internal lokal, ledger reservasi atomik (`reserved → sent → confirmed/rejected/ambiguous`), cache TTS per hash, penanganan 401/403/422/429/5xx/timeout ambigu tanpa retry POST berbayar.
 - **Studio Suara**: 26 peran (25 warga + narator), ranking kandidat berbasis metadata (3 teratas), kunci suara berversi casting, sampel preview tanpa header rahasia, audisi berbayar digerbang ketat.
-- **Renderer CPU** Node 22 + `@napi-rs/canvas` + rig resmi `10_Studio/rig.js` + FFmpeg: 720×1280, 24 fps, H.264 yuv420p, AAC stereo 48 kHz, faststart, lensa transparan diperbaiki, depth order, gerak berlapis, parallax kamera, properti/ekstensi `ext/permen`, efek, musik/ambience/SFX, loudnorm 2-pass −16 LUFS / −1,5 dBTP.
+- **Renderer CPU** Node 22 + `@napi-rs/canvas` + rig resmi `10_Studio/rig.js` + FFmpeg: **1080×1920** (default produksi) / 720×1280, 24 fps, H.264 yuv420p, AAC stereo 48 kHz, faststart, lensa transparan diperbaiki, depth order, gerak berlapis, parallax kamera, efek, musik/ambience/SFX, loudnorm 2-pass −16 LUFS / −1,5 dBTP.
+- **Perbaikan V2 (sutradara akting & properti):** posisi kaki di bidang lantai per lokasi (`LocationStaging`, halte tidak lagi di atas bangku) + bayangan; properti menempel di tangan via skeleton; generator aset ekstensi otomatis (payung tertutup/membuka/terbuka/berlubang/bocor/menutup + permen) dengan warna asli; properti persisten lintas shot; dua karakter berinteraksi (dialog, menunjuk, mendengar, reaksi `tail 0,8 dtk`); emosi & gerak sesuai konteks (tanpa mengantuk acak); narasi atribusi (“Nala bertanya”, “Bu Taktik tertawa”) dilipat menjadi aksi; fokus kamera otomatis ke lubang payung/reaksi; profil nada suara lokal per peran; QC visual (ground contact, prop attachment, konsistensi, emosi, subtitle) sebelum ekspor.
 - **Takarir**: kartu maksimal 2 baris, SRT UTF-8, ASS burned-in DejaVu Sans, margin kiri 7% / kanan 15% / bawah 19%, versi bersih + versi bertakarir.
 - **Artefak lengkap**: `video.mp4`, `video-bersih.mp4`, `sampul.jpg`, `takarir.srt/.ass`, `narasi.wav`, `campuran.wav`, `timeline.json`, `storyboard.jpg`, `shot-*.jpg`, `qc.json`, `laporan.md` — dilayani route terautentikasi dengan dukungan HTTP Range.
 - **Panel admin**: Kunci ElevenLabs, Kuota/Ledger, Studio Suara, Katalog Aset, Operasi & Kesehatan (Qwen, FFmpeg, Node, Redis, PostgreSQL, katalog, storage, heartbeat worker, proyek tertahan, log tersensor).
 - **UI responsif** Inertia + React + TypeScript + Tailwind + komponen gaya shadcn/ui + Lucide + Framer Motion, warna toska `#034E53`, kuning `#FFCB34`, gading `#FFF9EB`, garis `#211C2C`.
+
+## Dokumen utama
+
+- [`PRD_NEW_KONSEP.md`](PRD_NEW_KONSEP.md) — konsep baru serial KRIUKARTA (Season 1 30 episode, Episode 01, dual format, rencana V3, kelayakan).
+- [`docs/TEST_REPORT.md`](docs/TEST_REPORT.md) — bukti pengujian aktual.
+- [`docs/INSTALL.md`](docs/INSTALL.md), [`docs/PRODUCTION_CHECKLIST.md`](docs/PRODUCTION_CHECKLIST.md), [`docs/ROLLBACK.md`](docs/ROLLBACK.md), [`docs/API.md`](docs/API.md).
 
 ## Akses aplikasi
 
@@ -50,14 +58,14 @@ ai-video-studio/
     │   ├── Http/Controllers/   # Studio + Admin
     │   ├── Jobs/               # PlanRevisionJob, SynthesizeRevisionJob, RenderRevisionJob
     │   ├── Models/             # Kk* + Team/User
-    │   └── Services/Kriukarta/ # engine inti (lihat docs/API.md)
+    │   └── Services/Kriukarta/ # engine inti + ActingDirector, ExtensionDesigner, LocationStaging
     ├── config/kriukarta.php
     ├── database/migrations/    # UUIDv7, kk_* tables, teams/team_members
     ├── deploy/supervisor/      # template worker kriukarta-heavy & kriukarta-control
     ├── resources/js/           # app.tsx, layouts, components/ui, pages (Auth, Kriukarta, Admin)
     ├── resources/kriukarta/    # peran.json, prompt sutradara, contoh, fixture
     ├── routes/web.php
-    ├── tests/                  # 40 tes PHPUnit (Unit/Feature) + helper
+    ├── tests/                  # 45 tes PHPUnit (Unit/Feature) + helper
     ├── worker/                 # render.cjs (Node + @napi-rs/canvas), catalog-info.cjs, package.json
     └── .env.example
 ```
@@ -122,7 +130,7 @@ sudo supervisorctl status
 
 ```bash
 cd /var/www/html/ai-video-studio/backend
-php artisan test                     # 40 tes, 4xx assertions (PostgreSQL kriukarta_test)
+php artisan test                     # 45 tes, 596 assertions (PostgreSQL kriukarta_test)
 npx tsc --noEmit                     # TypeScript frontend
 npm run build                        # Vite build
 php artisan kriukarta:test --fixture # fixture Jasa Antre 40 dtk (tanpa kredit)

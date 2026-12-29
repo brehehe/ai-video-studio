@@ -1,0 +1,23 @@
+1
+00:00:00,300 --> 00:00:01,927
+Hujan turun di halte.
+
+2
+00:00:02,067 --> 00:00:04,059
+Bu Taktik membuka
+payung kecil.
+
+3
+00:00:04,299 --> 00:00:06,361
+Bu, kok bagian
+tengahnya bolong?
+
+4
+00:00:06,681 --> 00:00:08,068
+Biar tahu
+kapan hujannya
+
+5
+00:00:08,096 --> 00:00:08,705
+berhenti!
+

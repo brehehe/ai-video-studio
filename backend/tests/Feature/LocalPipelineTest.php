@@ -21,8 +21,8 @@ class LocalPipelineTest extends TestCase
             'kriukarta.planner' => 'fixture',
             'kriukarta.tts.live' => false,
             'kriukarta.tts.local_fallback' => true,
-            'kriukarta.width' => 720,
-            'kriukarta.height' => 1280,
+            'kriukarta.width' => 1080,
+            'kriukarta.height' => 1920,
             'kriukarta.fps' => 24,
         ]);
         app(\App\Services\Kriukarta\KriukartaSettings::class)->set('local_fallback_enabled', true);
@@ -45,13 +45,18 @@ class LocalPipelineTest extends TestCase
         $v = collect($probe['streams'])->firstWhere('codec_type', 'video');
         $a = collect($probe['streams'])->firstWhere('codec_type', 'audio');
         $this->assertSame('h264', $v['codec_name']);
-        $this->assertSame(720, (int) $v['width']);
-        $this->assertSame(1280, (int) $v['height']);
+        $this->assertSame(1080, (int) $v['width']);
+        $this->assertSame(1920, (int) $v['height']);
         $this->assertSame('aac', $a['codec_name']);
         $this->assertSame(48000, (int) $a['sample_rate']);
         $qc = KkArtifact::query()->where('revision_id', $revision->id)->where('kind', 'qc')->firstOrFail();
         $qcData = json_decode(file_get_contents(KriukartaPaths::absolutePrivate($qc->private_path)), true);
         $this->assertTrue($qcData['ok']);
+        foreach (['visual_ground_contact', 'visual_prop_attachment', 'visual_prop_consistency', 'visual_emotion_context', 'subtitle_qc'] as $vc) {
+            $this->assertTrue($qcData['checks'][$vc]['ok'], $vc);
+        }
+        $this->assertSame(1080, (int) $qcData['width']);
+        $this->assertSame(1920, (int) $qcData['height']);
         $this->assertSame(2, count(glob(KriukartaPaths::artifactDir($team->id, $revision->project_id, $revision->id).'/shot-*.jpg')));
         foreach (['video', 'video_clean', 'poster', 'srt', 'narration', 'mix', 'timeline', 'storyboard', 'qc', 'report'] as $kind) {
             $this->assertNotNull(KkArtifact::query()->where('revision_id', $revision->id)->where('kind', $kind)->first(), 'artifact hilang: '.$kind);

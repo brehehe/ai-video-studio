@@ -11,7 +11,7 @@ use Symfony\Component\Process\Process;
  */
 class LocalTts
 {
-    public function synthesize(string $text, string $voiceId, string $outWav): array
+    public function synthesize(string $text, string $voiceId, string $outWav, array $settings = []): array
     {
         $text = trim($text);
         if ($text === '') {
@@ -54,7 +54,38 @@ class LocalTts
         }
         $dir = dirname($outWav);
         KriukartaPaths::ensureDir($dir);
-        AudioTools::toWav48k($tmp, $outWav);
+        $semitones = max(-6.0, min(8.0, (float) ($settings['pitch_semitones'] ?? 0.0)));
+        $speed = max(0.8, min(1.2, (float) ($settings['speed'] ?? 1.0)));
+        if (abs($semitones) > 0.01 || abs($speed - 1.0) > 0.01) {
+            try {
+                $rawRate = 22050;
+                $probe = AudioTools::probe($tmp);
+                foreach (($probe['streams'] ?? []) as $st) {
+                    if (! empty($st['sample_rate'])) {
+                        $rawRate = (int) $st['sample_rate'];
+                        break;
+                    }
+                }
+                $pitchFactor = 2 ** ($semitones / 12);
+                $newRate = (int) max(8000, min(96000, round($rawRate * $pitchFactor)));
+                $tempo = $speed / $pitchFactor;
+                $tempo = max(0.5, min(2.0, $tempo));
+                $filter = sprintf('asetrate=%d,aresample=%d,atempo=%.5f', $newRate, (int) config('kriukarta.sample_rate', 48000), $tempo);
+                $proc = new Process([
+                    (string) config('kriukarta.ffmpeg'), '-hide_banner', '-loglevel', 'error', '-y',
+                    '-i', $tmp, '-af', $filter, '-ar', (string) config('kriukarta.sample_rate', 48000), '-ac', '1', '-c:a', 'pcm_s16le', $outWav,
+                ]);
+                $proc->setTimeout(120);
+                $proc->run();
+                if (! $proc->isSuccessful() || ! is_file($outWav)) {
+                    throw new RuntimeException('LOCAL_TTS_VOICE_FILTER_FAILED');
+                }
+            } catch (\Throwable) {
+                AudioTools::toWav48k($tmp, $outWav);
+            }
+        } else {
+            AudioTools::toWav48k($tmp, $outWav);
+        }
         @unlink($tmp);
         $duration = AudioTools::duration($outWav);
         $samples = AudioTools::samples48k($outWav);

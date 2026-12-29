@@ -101,3 +101,11 @@ Laporan: [`docs/browser/browser-test-report.json`](browser/browser-test-report.j
 - **Pengujian perangkat fisik/ponsel nyata**: dilakukan via emulasi viewport Playwright, bukan perangkat fisik.
 - **Publikasi media sosial**: di luar lingkup.
 - **Rotasi `KRIUKARTA_VAULT_KEY`**: belum ada command re-enkripsi massal; key harus dipertahankan dari cadangan.
+
+## 7. Pembaruan V2 — Akting, Properti Menempel & 1080×1920
+
+- **PHPUnit:** 45 tes / 596 assertions lulus (termasuk `V2ActingAndAssetsTest`, `LocalPipelineTest` pada 1080×1920 dengan QC visual, `ScriptProcessingTest` untuk pelipatan narasi atribusi).
+- **Probe render 1080×1920 (4 shot, 9,833 dtk, 236 frame):** proyek `01a2c07c-a7e8-7c7a-a781-a73f6a1859bb`, revisi `01a2c07c-a7ee-7a76-9570-78e2bc59fb2f`, status `ready`, QC LOLOS termasuk `visual_ground_contact`, `visual_prop_attachment` (0 px), `visual_prop_consistency`, `visual_emotion_context`, `subtitle_qc`.
+- **Perbaikan visual:** kaki di trotoar halte (tidak di atas bangku), payung menempel di tangan dan tampil di atas tokoh, keluarga payung otomatis (closed/opening/open/open_hole/leaking/closing) dengan lubang terlihat & tetesan air, dua tokoh berinteraksi (Nala menunjuk, Bu Taktik mendengar/tertawa), narasi “Nala bertanya/Bu Taktik tertawa” menjadi aksi, tail reaction 0,8 dtk, nada suara lokal per peran.
+- **Bukti:** [`v2-1080-qc.json`](evidence/v2-1080-qc.json), [`v2-1080-storyboard.jpg`](evidence/v2-1080-storyboard.jpg), [`v2-1080-sampul.jpg`](evidence/v2-1080-sampul.jpg), [`v2-1080-takarir.srt`](evidence/v2-1080-takarir.srt).
+- **Konsep baru:** disimpan terpisah di [`PRD_NEW_KONSEP.md`](../PRD_NEW_KONSEP.md) — belum diimplementasikan penuh (menunggu persetujuan).

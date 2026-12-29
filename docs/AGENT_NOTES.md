@@ -55,3 +55,11 @@ Lokasi kerja: `/var/www/html/ai-video-studio` (Laravel 13 + Inertia React TS + P
 - Bila perlu kualitas arahan lebih tinggi: naikkan `num_thread`/model atau tambah editor shot per-field; saat ini revisi dilakukan lewat teks cerita.
 - Node 24 belum terpasang di host (tersedia 22.24.0); semua render lulus di Node 22.
 - Audit prostproduksi: rotasi `KRIUKARTA_VAULT_KEY` harus melalui prosedur re-enkripsi (belum ada command khusus); jangan mengganti nilainya langsung.
+
+
+## Pembaruan V2 (lanjutan)
+
+- Menambahkan `ExtensionDesigner` + `worker/extensions.cjs`: aset ekstensi prosedural otomatis (payung 6 kondisi termasuk berlubang/bocor; permen) dengan palet asli; tercatat di `kk_extensions` dan UI Aset.
+- Menambahkan `ActingDirector`, `LocationStaging`, `action_hint` pada segmentasi: narasi atribusi dilipat menjadi aksi; dua tokoh berinteraksi; properti persisten & menempel di tangan via skeleton; kamera fokus otomatis; emosi/gerak berbasis konteks; tail reaction 0,8 dtk; QC visual di renderer; dukungan 1080×1920; pitch/speed voice lokal per peran.
+- Bukti render 1080×1920: proyek `01a2c07c-a7e8-7c7a-a781-a73f6a1859bb` (236 frame, 9,833 dtk, QC lolos); 45 tes PHPUnit lulus.
+- Konsep serial baru (Season 1 30 episode, dual format, episode 01) disimpan di `PRD_NEW_KONSEP.md`; belum ada implementasi fitur serial baru.

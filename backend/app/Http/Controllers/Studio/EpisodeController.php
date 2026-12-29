@@ -184,6 +184,23 @@ class EpisodeController extends Controller
         }, 200, $headers + ['Content-Length' => (string) $size]);
     }
 
+
+    public function extensionFile(Request $request): BinaryFileResponse
+    {
+        $relative = (string) $request->query('path', '');
+        if ($relative === '' || ! str_starts_with($relative, 'extensions/')) {
+            abort(404);
+        }
+        $path = KriukartaPaths::absolutePrivate($relative);
+        abort_unless(is_file($path), 404);
+        $ext = strtolower(pathinfo($path, PATHINFO_EXTENSION));
+        $mime = match ($ext) {
+            'png' => 'image/png', 'svg' => 'image/svg+xml', 'jpg', 'jpeg' => 'image/jpeg',
+            default => 'application/octet-stream',
+        };
+        return response()->file($path, ['Content-Type' => $mime, 'Cache-Control' => 'private, max-age=300']);
+    }
+
     public function assetFile(Request $request): BinaryFileResponse
     {
         $relative = (string) $request->query('path', '');

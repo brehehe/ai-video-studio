@@ -92,6 +92,28 @@ class ScriptProcessingTest extends TestCase
         $this->assertStringContainsString('lima puluh ribu rupiah', $allSpoken);
     }
 
+    public function test_attribution_clauses_become_action_hints_instead_of_narration(): void
+    {
+        $this->setUpKriukarta();
+        $story = json_decode(file_get_contents(resource_path('kriukarta/hujan.json')), true);
+        $seg = app(ScriptSegmenter::class)->segment($story['narasi']);
+        $this->assertCount(4, $seg);
+        $texts = array_column($seg, 'display_text');
+        $this->assertNotContains('Nala bertanya,', $texts);
+        $this->assertNotContains('Bu Taktik tertawa,', $texts);
+        $nala = $seg[2];
+        $this->assertSame('dialogue', $nala['type']);
+        $this->assertSame(1, $nala['speaker']);
+        $this->assertSame('Nala bertanya,', $nala['action_hint']);
+        $this->assertSame('Bu, kok bagian tengahnya bolong?', $nala['display_text']);
+        $bu = $seg[3];
+        $this->assertSame('dialogue', $bu['type']);
+        $this->assertSame(2, $bu['speaker']);
+        $this->assertSame('Bu Taktik tertawa,', $bu['action_hint']);
+        $this->assertStringStartsWith('Biar tahu', $bu['display_text']);
+        $this->assertSame(preg_replace('/\s+/u', '', $story['narasi']), preg_replace('/\s+/u', '', implode('', array_column($seg, 'raw_text'))));
+    }
+
     public function test_long_segments_split_without_losing_text_or_offsets(): void
     {
         $this->setUpKriukarta();

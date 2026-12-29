@@ -236,13 +236,45 @@ class AssetCatalog
                 }
             }
         }
-        if (count($picked) < 4) {
-            foreach (['aksesori/tas-pasar', 'sajian/kopi-hitam', 'dagangan/beras', 'perabot/meja-kasir', 'uang/dua-ribu'] as $fallback) {
-                $picked[$fallback] = $fallback;
+        return array_slice(array_values($picked), 0, 12);
+    }
+
+    /** @return array<int,string> kata benda yang disebut naskah tetapi tidak ada di katalog/ekstensi */
+    public function missingPropertyHints(string $text): array
+    {
+        $t = Str::lower($text);
+        $props = $this->props();
+        $missing = [];
+        $checks = [
+            'tikar' => 'perabot/tikar',
+            'payung' => null,
+            'permen' => null,
+            'sepeda' => 'kendaraan/sepeda',
+            'motor' => 'kendaraan/motor',
+            'kunci' => 'perkakas/kunci',
+            'nota' => 'dokumen/nota',
+            'rokok' => 'dagangan/rokok',
+        ];
+        foreach ($checks as $word => $target) {
+            if (! preg_match('/\b'.$word.'\w*/u', $t)) {
+                continue;
+            }
+            if ($target === null) {
+                continue;
+            }
+            $found = false;
+            foreach (array_keys($props) as $key) {
+                if (str_contains($key, $target)) {
+                    $found = true;
+                    break;
+                }
+            }
+            if (! $found) {
+                $missing[] = $word;
             }
         }
 
-        return array_slice(array_values($picked), 0, 12);
+        return array_values(array_unique($missing));
     }
 
     public function import(): array

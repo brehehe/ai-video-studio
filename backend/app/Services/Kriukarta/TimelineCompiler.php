@@ -2,19 +2,15 @@
 
 namespace App\Services\Kriukarta;
 
+use App\Models\KkExtension;
 use App\Models\KkRevision;
-use App\Models\KkSegment;
-use App\Models\KkShot;
-use App\Models\KkKey;
-use App\Models\KkPool;
-use App\Models\KkReservation;
-use App\Support\KriukartaContext;
 use RuntimeException;
 
 class TimelineCompiler
 {
     private const LEAD_SILENCE = 0.30;
     private const TAIL_SILENCE = 0.30;
+    private const REACTION_TAIL = 0.80;
     private const PAUSE_SAME = 0.14;
     private const PAUSE_SPEAKER = 0.24;
     private const PAUSE_REACTION = 0.32;
@@ -35,7 +31,6 @@ class TimelineCompiler
         $fps = (int) config('kriukarta.fps', 24);
         $sr = (int) config('kriukarta.sample_rate', 48000);
         $samplesPerFrame = intdiv($sr, $fps);
-        $totalSegments = count($segments);
         $cursor = (int) round(self::LEAD_SILENCE * $sr);
         $timelineSegments = [];
         $cues = [];
@@ -98,7 +93,6 @@ class TimelineCompiler
                 'alignment' => $alignment,
             ];
         }
-        // sort cues monotonically and ensure no accidental overlaps
         usort($cues, fn ($a, $b) => $a['start'] <=> $b['start'] ?: $a['segment_seq'] <=> $b['segment_seq']);
         $lastEnd = 0.0;
         foreach ($cues as &$cue) {
@@ -112,12 +106,12 @@ class TimelineCompiler
         }
         unset($cue);
 
-        $totalSamplesWithTail = $cursor + (int) round(self::TAIL_SILENCE * $sr);
+        $speechEndSample = $cursor;
+        $totalSamplesWithTail = $speechEndSample + (int) round((self::TAIL_SILENCE + self::REACTION_TAIL) * $sr);
         $frames = max(1, (int) ceil($totalSamplesWithTail / $samplesPerFrame));
         $totalSamples = $frames * $samplesPerFrame;
         $durationTotal = $frames / $fps;
 
-        // shots timing (contiguous half-open intervals covering all frames)
         $shotsBySeq = [];
         foreach ($shots as $shot) {
             $shotsBySeq[(int) $shot['seq']] = $shot;
@@ -131,8 +125,11 @@ class TimelineCompiler
         foreach (json_decode((string) file_get_contents(KriukartaPaths::assetPath('06_Efek/daftar.json')), true) ?: [] as $fxRow) {
             $effectsBase[$fxRow['nama']] = $fxRow['file'];
         }
+        $extensions = KkExtension::query()->where('team_id', $revision->team_id)->get()->keyBy(fn ($e) => $e->family.'/'.$e->state);
         $music = $this->musicChoice($revision);
         $ambience = $this->ambienceChoice($shotsBySeq);
+        $actorsInfo = $this->catalog->actors();
+        $lastPropFamily = null;
 
         foreach ($timelineSegments as $i => $ts) {
             $seq = $ts['seq'];
@@ -150,21 +147,31 @@ class TimelineCompiler
             }
             $startFrame = min($startFrame, $frames - 1);
             $endFrame = min($endFrame, $frames);
+
+            $location = (string) ($segShot['lokasi'] ?? 'warung');
             $actorIds = array_values(array_map('intval', $segShot['pemeran'] ?? [0]));
-            $actors = [];
-            $actorsInfo = $this->catalog->actors();
+            $actorIds = array_slice($actorIds ?: [0], 0, 2);
             $together = count($actorIds) >= 2;
-            foreach (array_slice($actorIds, 0, 2) as $ai => $actorId) {
+            $stage = LocationStaging::for($location, count($actorIds));
+            $actorOverrides = (array) ($segShot['actor_overrides'] ?? []);
+            $propFamily = $segShot['prop_family'] ?? null;
+            $propOwner = isset($segShot['prop_owner']) ? (int) $segShot['prop_owner'] : ($actorIds[0] ?? 0);
+            $actors = [];
+            foreach ($actorIds as $ai => $actorId) {
                 $actor = $actorsInfo[$actorId] ?? $actorsInfo[0];
                 $isPet = $actor['kind'] === 'pet';
+                $override = $actorOverrides[$actorId] ?? null;
+                $motion = (string) ($override['motion'] ?? ($segShot['gerak'] ?? 'berdiri'));
+                $emotion = (string) ($override['emotion'] ?? ($segShot['emosi'] ?? 'normal'));
                 if ($together) {
-                    $x = $ai === 0 ? 221 : 498;
-                    $scale = $isPet ? 1.05 : ($ai === 0 ? 1.21 : 1.18);
                     $view = $ai === 0 ? 'tiga-kanan' : 'tiga-kiri';
                 } else {
-                    $x = $segShot['benda'] !== '' ? 248 : 356;
-                    $scale = $isPet ? 1.15 : ($segShot['benda'] !== '' ? 1.38 : 1.52);
-                    $view = 'depan';
+                    $view = ($propFamily === 'payung' && ($segShot['gerak'] ?? '') === 'buka-payung') ? 'tiga-kanan' : 'depan';
+                }
+                $x = $stage['x'][$ai] ?? 360;
+                $scale = $stage['scale'][$ai] ?? 1.3;
+                if ($isPet) {
+                    $scale *= 0.86;
                 }
                 $actors[] = [
                     'id' => $actorId,
@@ -172,49 +179,117 @@ class TimelineCompiler
                     'name' => $actor['name'],
                     'kind' => $actor['kind'],
                     'x' => $x,
-                    'y' => $isPet ? 930 : 906,
+                    'y' => $stage['floor_y'],
                     'scale' => $scale,
                     'view' => $view,
-                    'motion' => (string) $segShot['gerak'],
-                    'emotion' => (string) $segShot['emosi'],
+                    'motion' => $motion,
+                    'emotion' => $emotion,
                     'wear' => 'harian',
                     'speaking' => (int) ($segShot['suara'] ?? -1) === $actorId,
+                    'reacting' => (bool) ($override['react'] ?? false),
+                    'is_primary' => $actorId === (int) ($segShot['primary_actor'] ?? ($actorIds[0] ?? 0)),
                 ];
             }
             $propsOut = [];
-            if (($segShot['benda'] ?? '') !== '') {
+            if (! empty($propFamily)) {
+                $states = [];
+                foreach ((array) ($segShot['prop_states'] ?? [['at_progress' => 0.0, 'state' => 'open']]) as $st) {
+                    $stateName = (string) ($st['state'] ?? 'open');
+                    $row = $extensions->get($propFamily.'/'.$stateName);
+                    if (! $row) {
+                        continue;
+                    }
+                    $states[] = [
+                        'at_progress' => (float) ($st['at_progress'] ?? 0.0),
+                        'state' => $stateName,
+                        'slug' => $row->slug,
+                        'private_file' => $row->private_path,
+                        'label' => $row->meta['label'] ?? $stateName,
+                    ];
+                }
+                if ($states) {
+                    $propsOut[] = [
+                        'id' => 'p1',
+                        'family' => $propFamily,
+                        'asset' => 'ext/'.$propFamily,
+                        'file' => null,
+                        'states' => $states,
+                        'owner_actor_id' => $propOwner,
+                        'anchor' => 'tangan-R',
+                        'at_frame' => $startFrame + 2,
+                        'leaking' => (bool) ($segShot['prop_leaking'] ?? false),
+                        'scale' => 1.0,
+                    ];
+                }
+                $lastPropFamily = $propFamily;
+            } elseif (($segShot['benda'] ?? '') !== '') {
                 $assetKey = (string) $segShot['benda'];
-                $propsOut[] = [
-                    'id' => 'p1',
-                    'asset' => $assetKey,
-                    'file' => $props[$assetKey] ?? null,
-                    'anchor' => ($actors[0]['slug'] ?? 'jebri-kilat').'.tangan-R',
-                    'at_frame' => $startFrame + 4,
-                    'scale' => 1.0,
-                ];
+                if ($assetKey === 'ext/permen') {
+                    $row = $extensions->get('permen/cluster');
+                    if ($row) {
+                        $propsOut[] = [
+                            'id' => 'p1', 'family' => 'permen', 'asset' => 'ext/permen', 'file' => null,
+                            'states' => [['at_progress' => 0.0, 'state' => 'cluster', 'slug' => $row->slug, 'private_file' => $row->private_path, 'label' => 'Permen']],
+                            'owner_actor_id' => (int) ($segShot['prop_owner'] ?? ($actorIds[0] ?? 0)), 'anchor' => 'tangan-R', 'at_frame' => $startFrame + 4, 'scale' => 1.0,
+                        ];
+                    }
+                } elseif (isset($props[$assetKey])) {
+                    $propsOut[] = [
+                        'id' => 'p1',
+                        'asset' => $assetKey,
+                        'file' => $props[$assetKey],
+                        'owner_actor_id' => (int) ($segShot['prop_owner'] ?? ($actorIds[0] ?? 0)),
+                        'anchor' => 'tangan-R',
+                        'at_frame' => $startFrame + 5,
+                        'scale' => 1.0,
+                    ];
+                }
             }
             $fxOut = [];
             if (($segShot['efek'] ?? '') !== '') {
                 $fxName = (string) $segShot['efek'];
-                $fxOut[] = [
-                    'asset' => $fxName,
-                    'file' => $effectsBase[$fxName] ?? null,
-                    'at_frame' => $startFrame + 6,
-                ];
+                if (isset($effectsBase[$fxName])) {
+                    $fxOut[] = [
+                        'asset' => $fxName,
+                        'file' => $effectsBase[$fxName],
+                        'at_frame' => $startFrame + 8,
+                    ];
+                }
             }
             $shotSounds = [];
             $sfx = $this->sfxForShot($segShot, $soundMap);
             if ($sfx !== null) {
-                $sfx['at_frame'] = $startFrame + 4;
+                $sfx['at_frame'] = $startFrame + 5;
                 $sfxEvents[] = $sfx;
                 $shotSounds[] = $sfx;
             }
-            $preset = $this->catalog->cameraPreset((string) $segShot['kamera']);
+            if ($propFamily === 'payung' && ! empty($segShot['prop_states']) && $i > 0) {
+                $dropSfx = $soundMap['plup-1'] ?? $soundMap['ciprat-1'] ?? null;
+                if ($dropSfx && $i % 2 === 0) {
+                    $ev = ['name' => 'plup-1', 'file' => $dropSfx, 'gain_db' => -19.0, 'fade_sec' => 0.04, 'at_frame' => $startFrame + 10];
+                    $sfxEvents[] = $ev;
+                    $shotSounds[] = $ev;
+                }
+            }
+            $preset = $this->catalog->cameraPreset((string) ($segShot['kamera'] ?? 'diam'));
+            $focus = (array) ($segShot['camera_focus'] ?? ['x' => 360, 'y' => 620]);
             $plate = [
-                'location' => (string) $segShot['lokasi'],
-                'weather' => (string) $segShot['cahaya'],
-                'background_file' => '04_Latar/'.$segShot['cahaya'].'/'.$segShot['lokasi'].'.jpg',
+                'location' => $location,
+                'weather' => (string) ($segShot['cahaya'] ?? 'pagi'),
+                'background_file' => '04_Latar/'.($segShot['cahaya'] ?? 'pagi').'/'.$location.'.jpg',
+                'floor_y' => $stage['floor_y'],
             ];
+            $tail = null;
+            if ($i === $count - 1 && ! empty($segShot['tail_reaction'])) {
+                $tailStart = max($startFrame + 1, $frames - (int) round((float) ($segShot['tail_reaction']['duration_sec'] ?? self::REACTION_TAIL) * $fps));
+                $tail = array_merge((array) $segShot['tail_reaction'], ['start_frame' => $tailStart]);
+                $dropSfx = $soundMap['plup-1'] ?? $soundMap['ciprat-1'] ?? null;
+                if ($dropSfx) {
+                    $ev = ['name' => 'plup-1', 'file' => $dropSfx, 'gain_db' => -13.0, 'fade_sec' => 0.04, 'at_frame' => $tailStart + 4];
+                    $sfxEvents[] = $ev;
+                    $shotSounds[] = $ev;
+                }
+            }
             $timelineShots[] = [
                 'seq' => $seq,
                 'segment_seq' => $seq,
@@ -222,8 +297,10 @@ class TimelineCompiler
                 'end_frame_exclusive' => $endFrame,
                 'plate' => $plate,
                 'camera' => [
-                    'preset' => (string) $segShot['kamera'],
+                    'preset' => (string) ($segShot['kamera'] ?? 'diam'),
                     'focus' => $actors[0]['slug'] ?? null,
+                    'focus_x' => (float) ($focus['x'] ?? 360),
+                    'focus_y' => (float) ($focus['y'] ?? 620),
                     'awal' => $preset['awal'],
                     'akhir' => $preset['akhir'],
                 ],
@@ -233,9 +310,10 @@ class TimelineCompiler
                 'sound' => $shotSounds,
                 'caption' => ['segment' => $seq, 'max_lines' => 2],
                 'text' => (string) ($segShot['teks'] ?? $ts['display_text']),
+                'prop_family' => $propFamily,
+                'tail' => $tail,
             ];
         }
-        // safety: enforce contiguous intervals
         foreach ($timelineShots as $i => &$s) {
             if ($i === 0) {
                 $s['start_frame'] = 0;
@@ -252,21 +330,25 @@ class TimelineCompiler
                 $s['end_frame_exclusive'] = $frames;
             }
             if (isset($s['props'][0])) {
-                $s['props'][0]['at_frame'] = min($s['end_frame_exclusive'] - 1, $s['start_frame'] + 4);
+                $s['props'][0]['at_frame'] = min($s['end_frame_exclusive'] - 1, $s['start_frame'] + 2);
             }
             if (isset($s['effects'][0])) {
-                $s['effects'][0]['at_frame'] = min($s['end_frame_exclusive'] - 1, $s['start_frame'] + 6);
+                $s['effects'][0]['at_frame'] = min($s['end_frame_exclusive'] - 1, $s['start_frame'] + 8);
+            }
+            if (! empty($s['tail']['start_frame'])) {
+                $s['tail']['start_frame'] = min($s['end_frame_exclusive'] - 1, max($s['start_frame'], (int) $s['tail']['start_frame']));
             }
         }
         unset($s);
 
         return [
-            'version' => 1,
+            'version' => 2,
             'fps' => $fps,
             'sample_rate' => $sr,
             'width' => (int) config('kriukarta.width', 720),
             'height' => (int) config('kriukarta.height', 1280),
             'size' => [(int) config('kriukarta.width', 720), (int) config('kriukarta.height', 1280)],
+            'logical_size' => [720, 1280],
             'title' => (string) $revision->title,
             'frames' => $frames,
             'total_samples' => $totalSamples,
@@ -286,7 +368,7 @@ class TimelineCompiler
             'render' => [
                 'font' => 'DejaVu Sans',
                 'subtitle_margins' => ['left' => 0.07, 'right' => 0.15, 'bottom' => 0.19],
-                'preset' => 'kriukarta-2d-v1',
+                'preset' => 'kriukarta-2d-v2',
             ],
         ];
     }
@@ -348,7 +430,7 @@ class TimelineCompiler
         $pick = null;
         if ($anyRain && isset($rows['hujan-amb'])) {
             $pick = 'hujan-amb';
-        } elseif ($anyNight && isset($rows['malam-amb']) && ! in_array($loc, ['dalam-rumah', 'dapur', 'kamar'], true)) {
+        } elseif ($anyNight && isset($rows['malam-amb']) && ! in_array($loc, ['ruang-tamu', 'dapur', 'kamar'], true)) {
             $pick = 'malam-amb';
         } else {
             $map = [
@@ -357,7 +439,7 @@ class TimelineCompiler
                 'ruang-rapat' => 'kantor-amb', 'gang' => 'jalan-amb', 'jalan' => 'jalan-amb', 'pertigaan' => 'jalan-amb',
                 'halte' => 'jalan-amb', 'terminal' => 'jalan-amb', 'sawah' => 'sawah-amb', 'sungai' => 'sungai-amb',
                 'kebun' => 'sawah-amb', 'pegunungan' => 'gunung-amb', 'halaman' => 'taman-amb', 'alun-alun' => 'taman-amb',
-                'angkot' => 'kabin-amb', 'interior-mobil' => 'kabin-amb', 'interior-bus' => 'bus-amb', 'terminal' => 'jalan-amb',
+                'angkot' => 'kabin-amb', 'interior-mobil' => 'kabin-amb', 'interior-bus' => 'bus-amb',
             ];
             $name = $map[$loc] ?? null;
             if (! $name && $weather === 'pagi' && ! in_array($loc, ['kamar', 'ruang-tamu', 'ruang-makan', 'kamar-mandi'], true)) {
@@ -382,24 +464,21 @@ class TimelineCompiler
             'pegang-hp' => 'notif-1', 'makan' => 'kriuk-1', 'minum' => 'cangkir-1', 'jatuh' => 'bonk-1',
             'terpeleset' => 'wus-1', 'menunjuk' => 'wus-1', 'bawa-barang' => 'kresek-1', 'mengangkat' => 'kresek-1',
             'salaman' => 'ketuk-1', 'kaget' => 'bel-1', 'marah' => 'dum-1', 'tertawa' => 'tak-1',
-            'membuka' => 'pintu-1',
+            'membuka' => 'pintu-1', 'buka-payung' => 'lentur-1', 'mengangkat-alis' => 'ting-1',
         ];
         $name = $map[$motion] ?? null;
         if (! $name && in_array($emotion, ['kaget', 'panik'], true)) {
             $name = 'bel-1';
         }
         if (! $name && $benda !== '') {
-            $name = str_starts_with($benda, 'ext/') ? 'plup-1' : 'plup-1';
-        }
-        if (! $name && $motion === 'berdiri' && in_array($emotion, ['senang', 'tertawa'], true) && ($shot['efek'] ?? '') !== '') {
-            $name = 'ting-1';
+            $name = 'plup-1';
         }
         if (! $name || ! isset($soundMap[$name])) {
             return null;
         }
         $gain = match ($name) {
             'lari-1', 'bonk-1', 'bel-1', 'dum-1' => -11.0,
-            'kriuk-1', 'notif-1', 'kasir-1', 'pintu-1', 'kursi-1' => -13.0,
+            'kriuk-1', 'notif-1', 'kasir-1', 'pintu-1', 'kursi-1', 'lentur-1' => -13.0,
             default => -15.0,
         };
 

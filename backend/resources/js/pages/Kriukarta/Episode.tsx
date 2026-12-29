@@ -252,6 +252,12 @@ export default function EpisodePage({ initial, revisions = [], projectId }: any)
                     </Alert>
                 )}
 
+                {Array.isArray(rev.missing_assets) && rev.missing_assets.length > 0 && (
+                    <Alert tone="warning" className="mb-4">
+                        <strong>Aset belum tersedia:</strong> {rev.missing_assets.join(', ')}. Sistem tidak mengganti dengan properti acak; adegan tetap memakai narasi/aset relevan yang tersedia.
+                    </Alert>
+                )}
+
                 {reviseOpen && (
                     <Card className="mb-5">
                         <CardHeader>

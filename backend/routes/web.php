@@ -32,6 +32,7 @@ Route::middleware('auth')->prefix('studio/kriukarta')->group(function () {
     Route::get('/segments/{segment}/audio', [EpisodeController::class, 'segmentAudio'])->name('kk.segment.audio');
     Route::get('/artifacts/{artifact}', [EpisodeController::class, 'artifact'])->name('kk.artifact');
     Route::get('/asset-file', [EpisodeController::class, 'assetFile'])->name('kk.asset.file');
+    Route::get('/extension-file', [EpisodeController::class, 'extensionFile'])->name('kk.extension.file');
 
     Route::prefix('admin')->group(function () {
         Route::get('/keys', [KeyController::class, 'index'])->name('kk.admin.keys');

@@ -288,11 +288,21 @@ class CastingService
                 $role = $this->catalog->roleBySlug($roleSlug);
                 $gender = $role['gender'] ?? 'male';
                 $voiceId = $gender === 'female' ? 'local:nina' : 'local:omar';
+                $pitchMap = [
+                    'narator' => -1.0, 'bu-taktik' => 2.0, 'nala-nalar' => 3.8, 'jebri-kilat' => 2.2,
+                    'cak-murdi' => -1.8, 'pak-wibowo' => -1.5, 'bu-rumpi' => 3.4, 'bang-bon' => -1.2,
+                    'mbah-slamet' => -3.0, 'mbah-sri' => 1.0, 'pak-dedi' => -0.6, 'bu-siti' => 0.8,
+                    'mas-bagas' => 1.2, 'cici-cuan' => 4.2, 'ucup' => 5.0, 'dinda' => 5.2,
+                    'pak-kumis' => -2.0, 'bang-tarik' => -0.2, 'mas-antar' => 1.0, 'pak-roda' => -0.4,
+                    'mang-bakso' => -0.8, 'bu-laris' => 2.8, 'pak-baut' => -1.6, 'bu-laila' => 2.2,
+                    'dokter-budi' => -0.9, 'pak-juragan' => -1.4,
+                ];
+                $pitch = $pitchMap[$roleSlug] ?? ($gender === 'female' ? 1.5 : 0.0);
                 $segmentsOut[(int) $seg['seq']] = [
                     'provider' => 'local',
                     'voice_id' => $voiceId,
                     'provider_voice_id' => $voiceId,
-                    'voice_name' => $voiceId === 'local:nina' ? 'Nina (lokal uji)' : 'Omar (lokal uji)',
+                    'voice_name' => ($voiceId === 'local:nina' ? 'Nina' : 'Omar').' (lokal uji · '.$role['name'].')',
                     'role_slug' => $roleSlug,
                     'role_id' => (int) $role['id'],
                     'model_id' => 'piper-local',
@@ -300,6 +310,7 @@ class CastingService
                         'stability' => (float) ($role['settings']['stability'] ?? 0.5),
                         'speed' => (float) ($role['settings']['speed'] ?? 1.0),
                         'similarity_boost' => (float) ($role['settings']['similarity_boost'] ?? 0.76),
+                        'pitch_semitones' => $pitch,
                     ],
                     'workspace' => 'local-test',
                     'pool_id' => null,

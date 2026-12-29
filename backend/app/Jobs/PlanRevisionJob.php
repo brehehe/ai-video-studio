@@ -7,7 +7,9 @@ use App\Models\KkSegment;
 use App\Models\KkShot;
 use App\Services\Kriukarta\AssetCatalog;
 use App\Services\Kriukarta\CastingException;
+use App\Services\Kriukarta\ActingDirector;
 use App\Services\Kriukarta\CastingService;
+use App\Services\Kriukarta\ExtensionDesigner;
 use App\Services\Kriukarta\KriukartaAudit;
 use App\Services\Kriukarta\KriukartaSettings;
 use App\Services\Kriukarta\PlannerException;
@@ -36,6 +38,8 @@ class PlanRevisionJob implements ShouldQueue
         ScriptSegmenter $segmenter,
         KriukartaSettings $settings,
         AssetCatalog $catalog,
+        ExtensionDesigner $extensions,
+        ActingDirector $director,
     ): void {
         $revision = KkRevision::query()->with('project')->find($this->revisionId);
         if (! $revision) {
@@ -65,6 +69,7 @@ class PlanRevisionJob implements ShouldQueue
                         'display_text' => $piece['display_text'],
                         'spoken_text' => $piece['spoken_text'],
                         'type' => $piece['type'],
+                        'action_hint' => $piece['action_hint'] ?? null,
                         'speaker' => (string) $piece['speaker'],
                         'voice_snapshot' => [],
                         'status' => 'pending',
@@ -84,10 +89,19 @@ class PlanRevisionJob implements ShouldQueue
                 $revision->forceFill(['cast_version' => $settings->castVersion()])->save();
             }
 
+            // Aset ekstensi prosedural (mis. payung berlubang, permen) dibuat otomatis sesuai naskah.
+            $extensionResult = $extensions->prepare((string) $revision->team_id, $revision->title.' '.$revision->narrative);
+            $extProfile = $revision->profile ?? [];
+            $extProfile['extensions'] = [
+                'families' => $extensionResult['families'] ?? [],
+                'states' => array_map(fn ($states) => array_keys($states), $extensionResult['states'] ?? []),
+            ];
+            $revision->forceFill(['profile' => $extProfile])->save();
+
             KriukartaAudit::setStatus($revision, 'planning', 14, 'Menyutradarai shot dengan Qwen lokal');
             $segments = $revision->segments()->orderBy('seq')->get()->map(fn (KkSegment $s) => [
                 'id' => $s->id, 'seq' => $s->seq, 'raw_text' => $s->raw_text, 'display_text' => $s->display_text,
-                'spoken_text' => $s->spoken_text, 'type' => $s->type, 'speaker' => (int) $s->speaker,
+                'spoken_text' => $s->spoken_text, 'type' => $s->type, 'action_hint' => $s->action_hint, 'speaker' => (int) $s->speaker,
             ])->all();
             $total = count($segments);
             $plan = $planner->plan($revision->title, $segments, function (int $done, int $all) use ($revision) {
@@ -96,8 +110,9 @@ class PlanRevisionJob implements ShouldQueue
                 KriukartaAudit::event($revision->id, 'planning_batch', $pct, ['done' => $done, 'total' => $all]);
             });
 
+            $directed = $director->direct($revision->title, $revision->narrative, $segments, $plan['shots'], $extensionResult);
             $revision->shots()->delete();
-            foreach ($plan['shots'] as $i => $shot) {
+            foreach ($directed['shots'] as $i => $shot) {
                 $seq = (int) ($shot['segment_seq'] ?? $shot['nomor'] ?? $i);
                 $shot['seq'] = $seq;
                 KkShot::query()->create([
@@ -110,6 +125,8 @@ class PlanRevisionJob implements ShouldQueue
             }
             $profile = $revision->profile ?? [];
             $profile['planner_result'] = $plan['meta'];
+            $profile['acting_report'] = $directed['report'];
+            $profile['missing_assets'] = $directed['report']['missing_assets'] ?? [];
             $revision->forceFill(['profile' => $profile, 'progress' => 40])->save();
             KriukartaAudit::event($revision->id, 'planning_done', 40, ['shots' => count($plan['shots']), 'duration_ms' => $plan['meta']['duration_ms'] ?? null]);
 

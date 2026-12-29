@@ -71,6 +71,7 @@ class ScriptSegmenter
                 'display_text' => $display,
                 'spoken_text' => $spoken,
                 'type' => $type,
+                'action_hint' => null,
                 'speaker' => -1,
                 'confidence' => $type === 'dialogue' ? 1.0 : 1.0,
                 'speaker_label' => $speakerLabel,
@@ -78,6 +79,36 @@ class ScriptSegmenter
                 'is_quote' => $isQuote,
             ];
         }
+        // Merge short attribution/action narration into the following quoted dialogue so it
+        // becomes acting metadata instead of spoken narration (e.g. "Nala bertanya, ...").
+        $actionVerbs = '/\b(bertanya|berkata|berpesan|tersenyum|tertawa|menatap|menunjuk|mengangguk|menghela|menoleh|berteriak|membalas|menjawab|mendesis|menggerutu|berbisik|melirik|terkejut|kaget|duduk|berdiri|bangun|mengangkat|menyela|memotong|menghampiri|menyapa|berseru|mengusap|menarik|mendorong|menyeret)\b/iu';
+        $merged = [];
+        $count = count($segments);
+        for ($i = 0; $i < $count; $i++) {
+            $cur = $segments[$i];
+            $next = $segments[$i + 1] ?? null;
+            $isAttribution = $cur['type'] === 'narration'
+                && $cur['explicit_speaker'] === null
+                && empty($cur['is_quote'])
+                && $next !== null
+                && ! empty($next['is_quote'])
+                && mb_strlen($cur['raw_text']) <= 110
+                && preg_match($actionVerbs, $cur['raw_text']);
+            if ($isAttribution) {
+                $next['raw_text'] = $cur['raw_text'].' '.$next['raw_text'];
+                $next['source_start'] = $cur['source_start'];
+                $next['type'] = 'dialogue';
+                $next['action_hint'] = trim($cur['display_text']);
+                $next['display_text'] = $next['display_text'];
+                $next['spoken_text'] = Pronunciation::apply($next['display_text']);
+                $merged[] = $next;
+                $i++;
+                continue;
+            }
+            $merged[] = $cur;
+        }
+        $segments = $merged;
+
         // speaker attribution pass
         $lastMentioned = null;
         $lastSpeaker = -1;
@@ -87,7 +118,14 @@ class ScriptSegmenter
                 $seg['confidence'] = 1.0;
                 $lastSpeaker = $seg['speaker'];
             } elseif ($seg['is_quote']) {
-                $candidate = $lastMentioned;
+                $candidate = null;
+                if (! empty($seg['action_hint'])) {
+                    $mentions = $this->resolver->mentioned($seg['action_hint']);
+                    $candidate = $mentions[0] ?? null;
+                }
+                if ($candidate === null) {
+                    $candidate = $lastMentioned;
+                }
                 if ($candidate === null) {
                     // look ahead at immediate next narration for attribution
                     $next = $segments[$i + 1] ?? null;
@@ -98,7 +136,7 @@ class ScriptSegmenter
                 }
                 if ($candidate !== null && $candidate < 25) {
                     $seg['speaker'] = $candidate;
-                    $seg['confidence'] = 0.85;
+                    $seg['confidence'] = ! empty($seg['action_hint']) ? 0.9 : 0.85;
                 } else {
                     $seg['speaker'] = -1;
                     $seg['confidence'] = 0.5;

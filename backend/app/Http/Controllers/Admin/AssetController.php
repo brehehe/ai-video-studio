@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
 use App\Models\KkAsset;
+use App\Models\KkExtension;
 use App\Services\Kriukarta\AssetCatalog;
 use App\Support\KriukartaContext;
 use Illuminate\Http\JsonResponse;
@@ -58,10 +59,18 @@ class AssetController extends Controller
         $levels = KkAsset::query()->when($catalogRow, fn ($q2) => $q2->where('catalog_id', $catalogRow->id))
             ->selectRaw('kind, count(*) as n')->groupBy('kind')->orderBy('kind')->pluck('n', 'kind')->all();
 
+        $extensions = KkExtension::query()->where('team_id', $teamId)->orderBy('family')->orderBy('state')->get()->map(fn (KkExtension $e) => [
+            'id' => $e->id, 'family' => $e->family, 'state' => $e->state, 'slug' => $e->slug,
+            'label' => $e->meta['label'] ?? $e->state, 'relative_path' => $e->private_path,
+            'url' => route('kk.extension.file', ['path' => $e->private_path]),
+            'checksum' => $e->checksum, 'bytes' => $e->bytes, 'meta' => $e->meta,
+        ])->all();
+
         return Inertia::render('Kriukarta/Admin/Assets', [
             'summary' => $summary,
             'check' => $check,
             'assets' => $assets,
+            'extensions' => $extensions,
             'q' => $q,
             'kind' => $kind,
             'kinds' => $levels,

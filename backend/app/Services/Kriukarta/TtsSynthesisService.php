@@ -102,7 +102,7 @@ class TtsSynthesisService
         $tmp = $dir.'/'.$cacheKey.'.part.wav';
         $final = $dir.'/'.$cacheKey.'.wav';
         try {
-            $result = $this->localTts->synthesize((string) $segment->spoken_text, (string) $voice['voice_id'], $tmp);
+            $result = $this->localTts->synthesize((string) $segment->spoken_text, (string) $voice['voice_id'], $tmp, (array) ($voice['settings'] ?? []));
             if (! is_file($tmp)) {
                 throw new TtsException('LOCAL_TTS_FAILED', 'failed');
             }

@@ -1,0 +1,150 @@
+{
+  "ok": true,
+  "revision_id": "01a2c07c-a7ee-7a76-9570-78e2bc59fb2f",
+  "generated_at": "2026-12-29T06:29:10.373Z",
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "frames": 236,
+  "duration_sec": 9.833,
+  "checks": {
+    "video_h264": {
+      "ok": true,
+      "detail": "h264"
+    },
+    "audio_aac": {
+      "ok": true,
+      "detail": "aac"
+    },
+    "resolution": {
+      "ok": true,
+      "detail": "1080x1920"
+    },
+    "fps_constant": {
+      "ok": true,
+      "detail": "24/1/24/1"
+    },
+    "frame_count": {
+      "ok": true,
+      "detail": "236 vs 236"
+    },
+    "av_duration_sync": {
+      "ok": true,
+      "detail": "9.833333 vs 9.833"
+    },
+    "duration_matches_timeline": {
+      "ok": true,
+      "detail": "9.833333 vs 9.833"
+    },
+    "audio_stereo_48k": {
+      "ok": true,
+      "detail": "48000/2"
+    },
+    "full_decode": {
+      "ok": true,
+      "detail": "ok"
+    },
+    "files_exist": {
+      "ok": true,
+      "detail": "core artifacts"
+    },
+    "audio_loudness": {
+      "ok": true,
+      "detail": "-14.16 -> -15.78 LUFS"
+    },
+    "visual_ground_contact": {
+      "ok": true,
+      "detail": "ok"
+    },
+    "visual_actor_count": {
+      "ok": true,
+      "detail": "ok"
+    },
+    "visual_prop_attachment": {
+      "ok": true,
+      "detail": "props=186 max_anchor_error=0.0px"
+    },
+    "visual_prop_consistency": {
+      "ok": true,
+      "detail": "ok"
+    },
+    "visual_emotion_context": {
+      "ok": true,
+      "detail": "ok"
+    },
+    "subtitle_qc": {
+      "ok": true,
+      "detail": "ok"
+    }
+  },
+  "errors": [],
+  "visual_notes": [],
+  "video": {
+    "stream": {
+      "index": 0,
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1080,
+      "height": 1920,
+      "r_frame_rate": "24/1",
+      "avg_frame_rate": "24/1",
+      "duration": "9.833333",
+      "nb_frames": "236"
+    },
+    "format": {
+      "duration": "9.833333",
+      "size": "3191599",
+      "bit_rate": "2596555"
+    }
+  },
+  "clean_video": {
+    "stream": {
+      "index": 0,
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1080,
+      "height": 1920,
+      "r_frame_rate": "24/1",
+      "avg_frame_rate": "24/1",
+      "duration": "9.833333",
+      "nb_frames": "236"
+    },
+    "format": {
+      "duration": "9.833333",
+      "size": "2942780",
+      "bit_rate": "2394126"
+    }
+  },
+  "audio": {
+    "stream": {
+      "index": 1,
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "avg_frame_rate": "0/0",
+      "duration": "9.833000",
+      "nb_frames": "462"
+    },
+    "loudness": {
+      "input_i": "-14.16",
+      "input_tp": "-3.21",
+      "output_i": "-15.78",
+      "output_tp": "-5.05",
+      "target": "-16 LUFS / -1.5 dBTP"
+    },
+    "format": {
+      "duration": "9.833333",
+      "size": "3191599",
+      "bit_rate": "2596555"
+    }
+  },
+  "pipeline": {
+    "renderer": "kriukarta-2d-v2",
+    "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+    "node": "v22.24.0",
+    "canvas": "0.1.100",
+    "font": "DejaVu Sans"
+  }
+}
