@@ -152,3 +152,9 @@ Lihat [`docs/PRODUCTION_CHECKLIST.md`](docs/PRODUCTION_CHECKLIST.md) untuk dafta
 - Qwen `qwen3:4b` pada CPU host ini memerlukan sekitar 100–120 detik untuk 6 segmen (prompt ~1.025 token, output ~639 token). Ini tercatat sebagai beban wajar, bukan kegagalan.
 - Kualitas arahan kreatif Qwen bervariasi (mis. ekspresi "mengantuk" untuk adegan tanya); aturan server menormalkan cuaca & properti kunci (hujan, payung kecil, permen). Admin/pengguna dapat membuat revisi teks; editor shot per-field belum disediakan.
 - Publikasi media sosial otomatis berada di luar lingkup.
+
+## Repositori Git
+
+- Remote: `https://github.com/brehehe/ai-video-studio.git`
+- `main` = arsip baseline lama (tag `pre-rebuild-2026-12-29`).
+- Branch `kriukarta-auto-studio` = implementasi baru Kriukarta Auto Studio (commit `fa82154`).

@@ -43,8 +43,8 @@ Lokasi kerja: `/var/www/html/ai-video-studio` (Laravel 13 + Inertia React TS + P
 
 ## Hasil pengujian aktual
 
-- PHPUnit: **40 tes / 483 assertions / ±35 detik** di PostgreSQL `kriukarta_test` (lihat `docs/TEST_REPORT.md` setelah run final).
-- Fixture Jasa Antre: 40 dtk, 960 frame, 720×1280, QC lolos, loudness -15,97 LUFS, 38,5 dtk total (renderer 37,8 dtk).
+- PHPUnit: **40 tes / 480 assertions / ±34 detik** di PostgreSQL `kriukarta_test` (lihat `docs/TEST_REPORT.md` setelah run final).
+- Fixture Jasa Antre: 40 dtk, 960 frame, 720×1280, QC lolos, loudness -15,97 LUFS, 37,2 dtk total (renderer 36,8 dtk).
 - Live Qwen + worker Redis E2E: proyek `01a2c03f-691d-7ca3-a927-0cea403d6e99`, revisi `01a2c03f-6938-7bef-810a-60f3728e0730`, 6 shot, 293 frame, 12,208 dtk, status `ready`, 0 kredit, 12 artefak + 6 still shot.
 - Playwright Chromium: 24/24 cek lulus, 0 error JS, viewport 1280×900 & 390×844 tanpa overflow horizontal.
 - ElevenLabs nyata: **belum diuji** — tidak ada key/kredit; seluruh jalur diuji dengan `Http::fake`.
