@@ -1,0 +1,36 @@
+# Secrets
+/backend/.env
+/backend/.env.*
+!/backend/.env.example
+/auth.json
+
+# Dependencies & build
+/backend/vendor/
+/backend/node_modules/
+/backend/remotion/node_modules/
+/backend/worker/node_modules/
+/backend/public/build/
+/backend/public/hot
+/backend/public/storage
+**/node_modules/
+
+# Laravel runtime & storage
+/backend/storage/
+/backend/bootstrap/cache/*.php
+!/backend/bootstrap/cache/.gitignore
+
+# Tests & logs
+/backend/.phpunit.result.cache
+/backend/.phpunit.cache/
+/backend/.phpunit.result.cache
+*.log
+*.sqlite
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+__pycache__/
+*.pyc

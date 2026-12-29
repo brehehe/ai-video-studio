@@ -1,0 +1,129 @@
+{
+  "generated_at": "2026-12-29T05:26:55.917Z",
+  "base": "http://103.93.162.108:8000",
+  "checks": [
+    {
+      "name": "login page title",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "create page heading",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "two mandatory columns visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "example fills title+narrative",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "autosave draft to localStorage",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "passive duration estimate shown",
+      "ok": true,
+      "detail": "PERKIRAAN DURASI 12.2 dtk"
+    },
+    {
+      "name": "episode heading",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "video player ready",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "video metadata 720x1280 loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "download links present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "voice tab lists segments",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cost tab visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "shots rendered in storyboard panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "projects page lists episode",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "admin page /studio/kriukarta/admin/keys",
+      "ok": true,
+      "detail": "Koneksi ElevenLabs"
+    },
+    {
+      "name": "admin page /studio/kriukarta/admin/usage",
+      "ok": true,
+      "detail": "Kuota, Ledger & Reservasi"
+    },
+    {
+      "name": "admin page /studio/kriukarta/admin/voices",
+      "ok": true,
+      "detail": "Studio Suara — 25 Warga + Narator"
+    },
+    {
+      "name": "admin page /studio/kriukarta/admin/assets",
+      "ok": true,
+      "detail": "Katalog Aset KRIUKARTA"
+    },
+    {
+      "name": "admin page /studio/kriukarta/admin/health",
+      "ok": true,
+      "detail": "Operasi & Kesehatan Sistem"
+    },
+    {
+      "name": "health reports worker/heartbeat",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow /studio/kriukarta",
+      "ok": true,
+      "detail": "{\"sw\":390,\"iw\":390}"
+    },
+    {
+      "name": "no horizontal overflow /studio/kriukarta/episodes/01a2c03f-691d-7ca3-a927-0cea403d6e99",
+      "ok": true,
+      "detail": "{\"sw\":390,\"iw\":390}"
+    },
+    {
+      "name": "no horizontal overflow /studio/kriukarta/admin/keys",
+      "ok": true,
+      "detail": "{\"sw\":390,\"iw\":390}"
+    },
+    {
+      "name": "no horizontal overflow /studio/kriukarta/admin/voices",
+      "ok": true,
+      "detail": "{\"sw\":390,\"iw\":390}"
+    }
+  ],
+  "errors": [],
+  "passed": 24,
+  "failed": 0
+}

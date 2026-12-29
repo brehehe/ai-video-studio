@@ -1,0 +1,37 @@
+@import 'tailwindcss';
+
+@source '../../resources/views/**/*.blade.php';
+@source '../js/**/*.{ts,tsx}';
+
+@theme {
+    --color-toska: #034E53;
+    --color-toska-dark: #02393d;
+    --color-kuning: #FFCB34;
+    --color-gading: #FFF9EB;
+    --color-tinta: #211C2C;
+    --color-kertas: #FFFDF7;
+    --font-sans: 'DejaVu Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+html {
+    background: #FFF9EB;
+    color: #211C2C;
+    font-family: 'DejaVu Sans', ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+}
+
+.kk-logo {
+    image-rendering: auto;
+}
+
+button, a, input, textarea, select {
+    -webkit-tap-highlight-color: transparent;
+}
+
+.kk-mono {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}

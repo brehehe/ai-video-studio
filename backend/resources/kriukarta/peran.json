@@ -1,0 +1,650 @@
+[
+  {
+    "role": "narator",
+    "id": -1,
+    "name": "Narator",
+    "age": 32,
+    "job": "Pengantar komedi",
+    "gender": "male",
+    "register": "middle_aged",
+    "adult_character_actor": false,
+    "tags": [
+      "warm",
+      "expressive",
+      "storytelling",
+      "comic",
+      "conversational"
+    ],
+    "brief": "Pria dewasa, hangat, ujaran jelas, jeda pendek sebelum perubahan arah cerita.",
+    "line": "Di Kriukarta, orang yang paling sibuk justru belum mulai bekerja.",
+    "settings": {
+      "stability": 0.51,
+      "similarity_boost": 0.76,
+      "speed": 1.01
+    },
+    "candidate": "QajNpk7hJzyw1GBYltVa",
+    "search_hint": "Ahmad"
+  },
+  {
+    "role": "jebri-kilat",
+    "id": 0,
+    "name": "Jebri Kilat",
+    "age": 25,
+    "job": "Kurir penuh ide",
+    "gender": "male",
+    "register": "young",
+    "adult_character_actor": false,
+    "tags": [
+      "young",
+      "fast",
+      "upbeat",
+      "energetic",
+      "expressive"
+    ],
+    "brief": "Pria muda, lincah, selalu lebih cepat satu kata. Turun mendadak saat ketahuan.",
+    "line": "Tenang, sebelum kamu selesai ngomong juga sudah sampai!",
+    "settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.76,
+      "speed": 1.07
+    },
+    "candidate": "zYmrNgaesiDeKV3IBHSY",
+    "search_hint": "Dakocan"
+  },
+  {
+    "role": "nala-nalar",
+    "id": 1,
+    "name": "Nala Nalar",
+    "age": 23,
+    "job": "Pemecah masalah",
+    "gender": "female",
+    "register": "young",
+    "adult_character_actor": false,
+    "tags": [
+      "bright",
+      "calm",
+      "clear",
+      "curious",
+      "witty"
+    ],
+    "brief": "Perempuan muda, jernih, tenang. Berhenti sebentar sebelum menunjukkan bukti.",
+    "line": "Tunggu. Kalau begitu, kenapa jamnya masih sama?",
+    "settings": {
+      "stability": 0.54,
+      "similarity_boost": 0.76,
+      "speed": 1
+    },
+    "candidate": "6BWsZPlOwUNEKixZ9nqm",
+    "search_hint": null
+  },
+  {
+    "role": "bu-taktik",
+    "id": 2,
+    "name": "Bu Taktik",
+    "age": 48,
+    "job": "Ahli siasat",
+    "gender": "female",
+    "register": "middle_aged",
+    "adult_character_actor": false,
+    "tags": [
+      "witty",
+      "confident",
+      "friendly",
+      "expressive",
+      "business"
+    ],
+    "brief": "Perempuan paruh baya. Ramah, percaya diri, kalimat penutup hampir berbisik.",
+    "line": "Kalau bisa sekalian, kenapa harus bayar dua kali?",
+    "settings": {
+      "stability": 0.43,
+      "similarity_boost": 0.76,
+      "speed": 0.98
+    },
+    "candidate": null,
+    "search_hint": "Putri Maharani"
+  },
+  {
+    "role": "cak-murdi",
+    "id": 3,
+    "name": "Cak Murdi",
+    "age": 32,
+    "job": "Sahabat Jebri",
+    "gender": "male",
+    "register": "young",
+    "adult_character_actor": false,
+    "tags": [
+      "relaxed",
+      "warm",
+      "conversational",
+      "Javanese"
+    ],
+    "brief": "Pria santai, nada agak rendah dengan logat Jawa Timur ringan. Sisakan jeda lucu.",
+    "line": "Lha, aku kira tadi sudah beres, Cak.",
+    "settings": {
+      "stability": 0.46,
+      "similarity_boost": 0.76,
+      "speed": 0.97
+    },
+    "candidate": "QajNpk7hJzyw1GBYltVa",
+    "search_hint": "Andi"
+  },
+  {
+    "role": "pak-wibowo",
+    "id": 4,
+    "name": "Pak Wibowo",
+    "age": 55,
+    "job": "Ketua RT",
+    "gender": "male",
+    "register": "middle_aged",
+    "adult_character_actor": false,
+    "tags": [
+      "formal",
+      "authority",
+      "warm",
+      "mature"
+    ],
+    "brief": "Pria dewasa, berwibawa di awal, ragu di akhir.",
+    "line": "Baik, rapat ditunda sampai ada yang membawa kunci.",
+    "settings": {
+      "stability": 0.62,
+      "similarity_boost": 0.76,
+      "speed": 0.96
+    },
+    "candidate": null,
+    "search_hint": null
+  },
+  {
+    "role": "bu-rumpi",
+    "id": 5,
+    "name": "Bu Rumpi",
+    "age": 42,
+    "job": "Pusat kabar warga",
+    "gender": "female",
+    "register": "middle_aged",
+    "adult_character_actor": false,
+    "tags": [
+      "fast",
+      "lively",
+      "conversational",
+      "animated"
+    ],
+    "brief": "Perempuan dewasa bertempo cepat. Bicara seolah hanya ada satu pendengar.",
+    "line": "Ini rahasia, lho. Baru satu gang yang tahu.",
+    "settings": {
+      "stability": 0.32,
+      "similarity_boost": 0.76,
+      "speed": 1.06
+    },
+    "candidate": null,
+    "search_hint": null
+  },
+  {
+    "role": "bang-bon",
+    "id": 6,
+    "name": "Bang Bon",
+    "age": 35,
+    "job": "Pemilik warung",
+    "gender": "male",
+    "register": "middle_aged",
+    "adult_character_actor": false,
+    "tags": [
+      "warm",
+      "raspy",
+      "friendly",
+      "relaxed"
+    ],
+    "brief": "Pria dewasa hangat dan agak serak, pelan saat menghitung.",
+    "line": "Yang kemarin lunas dulu, baru kita bicara yang hari ini.",
+    "settings": {
+      "stability": 0.52,
+      "similarity_boost": 0.76,
+      "speed": 0.97
+    },
+    "candidate": null,
+    "search_hint": null
+  },
+  {
+    "role": "mbah-slamet",
+    "id": 7,
+    "name": "Mbah Slamet",
+    "age": 72,
+    "job": "Ahli celetukan",
+    "gender": "male",
+    "register": "old",
+    "adult_character_actor": false,
+    "tags": [
+      "senior",
+      "dry",
+      "humorous",
+      "calm"
+    ],
+    "brief": "Pria sepuh, lembut, pelan dan datar ketika bercanda.",
+    "line": "Kalau sudah tahu jawabannya, kenapa tanya Mbah?",
+    "settings": {
+      "stability": 0.61,
+      "similarity_boost": 0.76,
+      "speed": 0.91
+    },
+    "candidate": null,
+    "search_hint": null
+  },
+  {
+    "role": "mbah-sri",
+    "id": 8,
+    "name": "Mbah Sri",
+    "age": 68,
+    "job": "Jago menawar",
+    "gender": "female",
+    "register": "old",
+    "adult_character_actor": false,
+    "tags": [
+      "senior",
+      "witty",
+      "assertive",
+      "gentle"
+    ],
+    "brief": "Perempuan sepuh dengan artikulasi tegas dan ritme ringan.",
+    "line": "Mbah cuma mau tahu, diskonnya yang sebelah mana?",
+    "settings": {
+      "stability": 0.48,
+      "similarity_boost": 0.76,
+      "speed": 0.94
+    },
+    "candidate": null,
+    "search_hint": null
+  },
+  {
+    "role": "pak-dedi",
+    "id": 9,
+    "name": "Pak Dedi",
+    "age": 45,
+    "job": "Juragan laundry",
+    "gender": "male",
+    "register": "middle_aged",
+    "adult_character_actor": false,
+    "tags": [
+      "clear",
+      "energetic",
+      "friendly"
+    ],
+    "brief": "Pria paruh baya, berenergi, tertawa pendek ketika gugup.",
+    "line": "Sebentar, Bu. Ini masih proses tahap terakhir.",
+    "settings": {
+      "stability": 0.41,
+      "similarity_boost": 0.76,
+      "speed": 1.02
+    },
+    "candidate": null,
+    "search_hint": null
+  },
+  {
+    "role": "bu-siti",
+    "id": 10,
+    "name": "Bu Siti",
+    "age": 52,
+    "job": "Pelanggan cermat",
+    "gender": "female",
+    "register": "middle_aged",
+    "adult_character_actor": false,
+    "tags": [
+      "patient",
+      "motherly",
+      "warm",
+      "precise"
+    ],
+    "brief": "Perempuan dewasa tenang. Ucapkan angka pelan dan tepat.",
+    "line": "Saya bawa notanya, Pak. Kita hitung bareng saja.",
+    "settings": {
+      "stability": 0.62,
+      "similarity_boost": 0.76,
+      "speed": 0.96
+    },
+    "candidate": null,
+    "search_hint": null
+  },
+  {
+    "role": "mas-bagas",
+    "id": 11,
+    "name": "Mas Bagas",
+    "age": 27,
+    "job": "Pekerja serbabisa",
+    "gender": "male",
+    "register": "young",
+    "adult_character_actor": false,
+    "tags": [
+      "young",
+      "lively",
+      "spontaneous"
+    ],
+    "brief": "Pria muda, lugas, nada bertanya di akhir.",
+    "line": "Lho, kalau di dalam toko juga hujan, saya pakai payung, ya?",
+    "settings": {
+      "stability": 0.41,
+      "similarity_boost": 0.76,
+      "speed": 1.04
+    },
+    "candidate": null,
+    "search_hint": null
+  },
+  {
+    "role": "cici-cuan",
+    "id": 12,
+    "name": "Cici Cuan",
+    "age": 24,
+    "job": "Penjual daring",
+    "gender": "female",
+    "register": "young",
+    "adult_character_actor": false,
+    "tags": [
+      "bright",
+      "energetic",
+      "playful",
+      "promo"
+    ],
+    "brief": "Perempuan muda, cerah, antusias ala pembawa acara.",
+    "line": "Yang ini tinggal satu, siapa duluan?",
+    "settings": {
+      "stability": 0.38,
+      "similarity_boost": 0.76,
+      "speed": 1.06
+    },
+    "candidate": null,
+    "search_hint": null
+  },
+  {
+    "role": "ucup",
+    "id": 13,
+    "name": "Ucup",
+    "age": 10,
+    "job": "Pemburu keisengan",
+    "gender": "male",
+    "register": "young",
+    "adult_character_actor": true,
+    "tags": [
+      "playful",
+      "cartoon",
+      "curious",
+      "youthful"
+    ],
+    "brief": "Anak lelaki ceria. Lontarkan pertanyaan pendek dengan tulus.",
+    "line": "Kalau semua antre, yang jualan siapa?",
+    "settings": {
+      "stability": 0.43,
+      "similarity_boost": 0.76,
+      "speed": 1.03
+    },
+    "candidate": null,
+    "search_hint": null
+  },
+  {
+    "role": "dinda",
+    "id": 14,
+    "name": "Dinda",
+    "age": 9,
+    "job": "Penemu kecil",
+    "gender": "female",
+    "register": "young",
+    "adult_character_actor": true,
+    "tags": [
+      "gentle",
+      "curious",
+      "bright",
+      "cartoon"
+    ],
+    "brief": "Anak perempuan, jernih dan teliti, nada ingin tahu.",
+    "line": "Aku sudah hitung tiga kali. Masih kurang satu.",
+    "settings": {
+      "stability": 0.51,
+      "similarity_boost": 0.76,
+      "speed": 1.01
+    },
+    "candidate": null,
+    "search_hint": null
+  },
+  {
+    "role": "pak-kumis",
+    "id": 15,
+    "name": "Pak Kumis",
+    "age": 47,
+    "job": "Satpam",
+    "gender": "male",
+    "register": "middle_aged",
+    "adult_character_actor": false,
+    "tags": [
+      "deep",
+      "confident",
+      "authoritative",
+      "formal"
+    ],
+    "brief": "Pria dewasa, suara bulat. Awali dengan nada resmi.",
+    "line": "Sebentar, kartunya ketinggalan di mana?",
+    "settings": {
+      "stability": 0.59,
+      "similarity_boost": 0.76,
+      "speed": 0.98
+    },
+    "candidate": null,
+    "search_hint": null
+  },
+  {
+    "role": "bang-tarik",
+    "id": 16,
+    "name": "Bang Tarik",
+    "age": 37,
+    "job": "Juru parkir",
+    "gender": "male",
+    "register": "middle_aged",
+    "adult_character_actor": false,
+    "tags": [
+      "strong",
+      "projecting",
+      "energetic"
+    ],
+    "brief": "Pria dengan proyeksi jelas. Buat ritme panggilan teratur.",
+    "line": "Kiri sedikit, lurus, nah, cukup!",
+    "settings": {
+      "stability": 0.4,
+      "similarity_boost": 0.76,
+      "speed": 1.05
+    },
+    "candidate": null,
+    "search_hint": null
+  },
+  {
+    "role": "mas-antar",
+    "id": 17,
+    "name": "Mas Antar",
+    "age": 26,
+    "job": "Kurir paket",
+    "gender": "male",
+    "register": "young",
+    "adult_character_actor": false,
+    "tags": [
+      "young",
+      "light",
+      "fast",
+      "bright"
+    ],
+    "brief": "Pria muda, ringan, sedikit terengah setelah berlari.",
+    "line": "Paket buat Bu Taktik, tiga kardus lagi!",
+    "settings": {
+      "stability": 0.38,
+      "similarity_boost": 0.76,
+      "speed": 1.07
+    },
+    "candidate": null,
+    "search_hint": null
+  },
+  {
+    "role": "pak-roda",
+    "id": 18,
+    "name": "Pak Roda",
+    "age": 38,
+    "job": "Pengemudi ojek",
+    "gender": "male",
+    "register": "middle_aged",
+    "adult_character_actor": false,
+    "tags": [
+      "relaxed",
+      "friendly",
+      "casual"
+    ],
+    "brief": "Pria dewasa ramah dengan nada santai.",
+    "line": "Titik jemputnya di sini atau di seberang?",
+    "settings": {
+      "stability": 0.49,
+      "similarity_boost": 0.76,
+      "speed": 0.98
+    },
+    "candidate": null,
+    "search_hint": null
+  },
+  {
+    "role": "mang-bakso",
+    "id": 19,
+    "name": "Mang Bakso",
+    "age": 44,
+    "job": "Pedagang bakso",
+    "gender": "male",
+    "register": "middle_aged",
+    "adult_character_actor": false,
+    "tags": [
+      "rhythmic",
+      "warm",
+      "inviting"
+    ],
+    "brief": "Pria paruh baya dengan intonasi berirama saat menawarkan dagangan.",
+    "line": "Kuahnya dipisah, sambalnya dua, betul?",
+    "settings": {
+      "stability": 0.48,
+      "similarity_boost": 0.76,
+      "speed": 1.01
+    },
+    "candidate": null,
+    "search_hint": null
+  },
+  {
+    "role": "bu-laris",
+    "id": 20,
+    "name": "Bu Laris",
+    "age": 43,
+    "job": "Pedagang pasar",
+    "gender": "female",
+    "register": "middle_aged",
+    "adult_character_actor": false,
+    "tags": [
+      "energetic",
+      "loud",
+      "warm",
+      "market"
+    ],
+    "brief": "Perempuan lantang tapi akrab. Percepat tempo saat menyebut harga.",
+    "line": "Yang matang hari ini atau buat besok pagi?",
+    "settings": {
+      "stability": 0.39,
+      "similarity_boost": 0.76,
+      "speed": 1.04
+    },
+    "candidate": null,
+    "search_hint": null
+  },
+  {
+    "role": "pak-baut",
+    "id": 21,
+    "name": "Pak Baut",
+    "age": 40,
+    "job": "Montir bengkel",
+    "gender": "male",
+    "register": "middle_aged",
+    "adult_character_actor": false,
+    "tags": [
+      "low",
+      "grounded",
+      "deep",
+      "deadpan"
+    ],
+    "brief": "Pria dengan nada rendah dan jeda sebelum menyimpulkan.",
+    "line": "Mesinnya sehat, Pak. Bensinnya saja habis.",
+    "settings": {
+      "stability": 0.6,
+      "similarity_boost": 0.76,
+      "speed": 0.97
+    },
+    "candidate": null,
+    "search_hint": null
+  },
+  {
+    "role": "bu-laila",
+    "id": 22,
+    "name": "Bu Laila",
+    "age": 34,
+    "job": "Guru",
+    "gender": "female",
+    "register": "middle_aged",
+    "adult_character_actor": false,
+    "tags": [
+      "articulate",
+      "patient",
+      "teacher",
+      "gentle"
+    ],
+    "brief": "Perempuan dewasa, sabar, jelas ketika memberi instruksi.",
+    "line": "Buka buku halaman lima, bukan lima buku.",
+    "settings": {
+      "stability": 0.64,
+      "similarity_boost": 0.76,
+      "speed": 0.98
+    },
+    "candidate": null,
+    "search_hint": null
+  },
+  {
+    "role": "dokter-budi",
+    "id": 23,
+    "name": "Dokter Budi",
+    "age": 39,
+    "job": "Dokter klinik",
+    "gender": "male",
+    "register": "middle_aged",
+    "adult_character_actor": false,
+    "tags": [
+      "calm",
+      "professional",
+      "reassuring"
+    ],
+    "brief": "Pria dewasa tenang dan bersahabat. Beri ruang setelah pertanyaan.",
+    "line": "Silakan duduk, Pak. Sejak kapan begini?",
+    "settings": {
+      "stability": 0.65,
+      "similarity_boost": 0.76,
+      "speed": 0.96
+    },
+    "candidate": null,
+    "search_hint": null
+  },
+  {
+    "role": "pak-juragan",
+    "id": 24,
+    "name": "Pak Juragan",
+    "age": 53,
+    "job": "Pemilik kontrakan",
+    "gender": "male",
+    "register": "middle_aged",
+    "adult_character_actor": false,
+    "tags": [
+      "deep",
+      "slow",
+      "mature",
+      "strict"
+    ],
+    "brief": "Pria dewasa, bicara perlahan dan menekan kata terakhir.",
+    "line": "Urusan kunci nanti kita bicarakan lagi.",
+    "settings": {
+      "stability": 0.61,
+      "similarity_boost": 0.76,
+      "speed": 0.92
+    },
+    "candidate": null,
+    "search_hint": null
+  }
+]

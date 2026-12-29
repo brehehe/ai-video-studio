@@ -1,0 +1,1261 @@
+{
+  "version": 1,
+  "fps": 24,
+  "sample_rate": 48000,
+  "width": 720,
+  "height": 1280,
+  "size": [
+    720,
+    1280
+  ],
+  "title": "Payung Hemat Bu Taktik",
+  "frames": 293,
+  "total_samples": 586000,
+  "duration_sec": 12.208,
+  "segments": [
+    {
+      "seq": 0,
+      "id": "01a2c03f-70a5-770e-93c6-2b0faa2fac13",
+      "speaker": -1,
+      "speaker_role": "narator",
+      "voice_name": "Omar (lokal uji)",
+      "provider": "local",
+      "display_text": "Hujan turun di halte.",
+      "spoken_text": "Hujan turun di halte.",
+      "wav": "cache/tts/01a2c02c-ce08-7051-a77d-d7e9928c760b/857668a37f8b40f4b3bca4be01f86c7ea822ba9b8e180a37938bd05e682215ec.wav",
+      "sample_start": 14400,
+      "sample_end": 90207,
+      "start_sec": 0.3,
+      "end_sec": 1.8793,
+      "duration_sec": 1.579,
+      "alignment_quality": "estimated",
+      "cache_hit": false,
+      "cost_estimate": 0,
+      "cost_actual": 0,
+      "alignment": {
+        "characters": [
+          "H",
+          "u",
+          "j",
+          "a",
+          "n",
+          " ",
+          "t",
+          "u",
+          "r",
+          "u",
+          "n",
+          " ",
+          "d",
+          "i",
+          " ",
+          "h",
+          "a",
+          "l",
+          "t",
+          "e",
+          "."
+        ],
+        "character_start_times_seconds": [
+          0,
+          0.0784,
+          0.1567,
+          0.2351,
+          0.3134,
+          0.3918,
+          0.4271,
+          0.5054,
+          0.5838,
+          0.6621,
+          0.7405,
+          0.8189,
+          0.8541,
+          0.9325,
+          1.0108,
+          1.0461,
+          1.1245,
+          1.2028,
+          1.2812,
+          1.3595,
+          1.4379
+        ],
+        "character_end_times_seconds": [
+          0.0784,
+          0.1567,
+          0.2351,
+          0.3134,
+          0.3918,
+          0.4271,
+          0.5054,
+          0.5838,
+          0.6621,
+          0.7405,
+          0.8189,
+          0.8541,
+          0.9325,
+          1.0108,
+          1.0461,
+          1.1245,
+          1.2028,
+          1.2812,
+          1.3595,
+          1.4379,
+          1.579
+        ]
+      }
+    },
+    {
+      "seq": 1,
+      "id": "01a2c03f-70ac-7c18-8ef0-1364554ec9c5",
+      "speaker": -1,
+      "speaker_role": "narator",
+      "voice_name": "Omar (lokal uji)",
+      "provider": "local",
+      "display_text": "Bu Taktik membuka payung kecil.",
+      "spoken_text": "Bu Taktik membuka payung kecil.",
+      "wav": "cache/tts/01a2c02c-ce08-7051-a77d-d7e9928c760b/1be0cdefc9496f0d848395e7e06459baf686c3af2db76fc6ad3eccf0052b2638.wav",
+      "sample_start": 96927,
+      "sample_end": 206171,
+      "start_sec": 2.0193,
+      "end_sec": 4.2952,
+      "duration_sec": 2.2756,
+      "alignment_quality": "estimated",
+      "cache_hit": false,
+      "cost_estimate": 0,
+      "cost_actual": 0,
+      "alignment": {
+        "characters": [
+          "B",
+          "u",
+          " ",
+          "T",
+          "a",
+          "k",
+          "t",
+          "i",
+          "k",
+          " ",
+          "m",
+          "e",
+          "m",
+          "b",
+          "u",
+          "k",
+          "a",
+          " ",
+          "p",
+          "a",
+          "y",
+          "u",
+          "n",
+          "g",
+          " ",
+          "k",
+          "e",
+          "c",
+          "i",
+          "l",
+          "."
+        ],
+        "character_start_times_seconds": [
+          0,
+          0.0769,
+          0.1538,
+          0.1883,
+          0.2652,
+          0.3421,
+          0.419,
+          0.4959,
+          0.5727,
+          0.6496,
+          0.6842,
+          0.7611,
+          0.838,
+          0.9148,
+          0.9917,
+          1.0686,
+          1.1455,
+          1.2223,
+          1.2569,
+          1.3338,
+          1.4107,
+          1.4876,
+          1.5644,
+          1.6413,
+          1.7182,
+          1.7528,
+          1.8297,
+          1.9066,
+          1.9834,
+          2.0603,
+          2.1372
+        ],
+        "character_end_times_seconds": [
+          0.0769,
+          0.1538,
+          0.1883,
+          0.2652,
+          0.3421,
+          0.419,
+          0.4959,
+          0.5727,
+          0.6496,
+          0.6842,
+          0.7611,
+          0.838,
+          0.9148,
+          0.9917,
+          1.0686,
+          1.1455,
+          1.2223,
+          1.2569,
+          1.3338,
+          1.4107,
+          1.4876,
+          1.5644,
+          1.6413,
+          1.7182,
+          1.7528,
+          1.8297,
+          1.9066,
+          1.9834,
+          2.0603,
+          2.1372,
+          2.2756
+        ]
+      }
+    },
+    {
+      "seq": 2,
+      "id": "01a2c03f-70b1-75ef-a341-dfa2f24d67c0",
+      "speaker": -1,
+      "speaker_role": "narator",
+      "voice_name": "Omar (lokal uji)",
+      "provider": "local",
+      "display_text": "Nala bertanya,",
+      "spoken_text": "Nala bertanya,",
+      "wav": "cache/tts/01a2c02c-ce08-7051-a77d-d7e9928c760b/6407bbccab380cc266b50501b8965bfc6199d71e5d71b78fc31026a25b156e08.wav",
+      "sample_start": 212891,
+      "sample_end": 259163,
+      "start_sec": 4.4352,
+      "end_sec": 5.3992,
+      "duration_sec": 0.9636,
+      "alignment_quality": "estimated",
+      "cache_hit": false,
+      "cost_estimate": 0,
+      "cost_actual": 0,
+      "alignment": {
+        "characters": [
+          "N",
+          "a",
+          "l",
+          "a",
+          " ",
+          "b",
+          "e",
+          "r",
+          "t",
+          "a",
+          "n",
+          "y",
+          "a",
+          ","
+        ],
+        "character_start_times_seconds": [
+          0,
+          0.0676,
+          0.1352,
+          0.2029,
+          0.2705,
+          0.3009,
+          0.3686,
+          0.4362,
+          0.5038,
+          0.5714,
+          0.639,
+          0.7067,
+          0.7743,
+          0.8419
+        ],
+        "character_end_times_seconds": [
+          0.0676,
+          0.1352,
+          0.2029,
+          0.2705,
+          0.3009,
+          0.3686,
+          0.4362,
+          0.5038,
+          0.5714,
+          0.639,
+          0.7067,
+          0.7743,
+          0.8419,
+          0.9636
+        ]
+      }
+    },
+    {
+      "seq": 3,
+      "id": "01a2c03f-70b5-7ab4-911c-5ec445996e2b",
+      "speaker": 1,
+      "speaker_role": "nala-nalar",
+      "voice_name": "Nina (lokal uji)",
+      "provider": "local",
+      "display_text": "Bu, kok bagian tengahnya bolong?",
+      "spoken_text": "Bu, kok bagian tengahnya bolong?",
+      "wav": "cache/tts/01a2c02c-ce08-7051-a77d-d7e9928c760b/f1c9de478d567cd3ccf07347b3a5de66d5269f8cbf69e2841b7be5fcca4aec10.wav",
+      "sample_start": 270683,
+      "sample_end": 376583,
+      "start_sec": 5.6392,
+      "end_sec": 7.8455,
+      "duration_sec": 2.2059,
+      "alignment_quality": "estimated",
+      "cache_hit": false,
+      "cost_estimate": 0,
+      "cost_actual": 0,
+      "alignment": {
+        "characters": [
+          "B",
+          "u",
+          ",",
+          " ",
+          "k",
+          "o",
+          "k",
+          " ",
+          "b",
+          "a",
+          "g",
+          "i",
+          "a",
+          "n",
+          " ",
+          "t",
+          "e",
+          "n",
+          "g",
+          "a",
+          "h",
+          "n",
+          "y",
+          "a",
+          " ",
+          "b",
+          "o",
+          "l",
+          "o",
+          "n",
+          "g",
+          "?"
+        ],
+        "character_start_times_seconds": [
+          0,
+          0.0703,
+          0.1405,
+          0.267,
+          0.2986,
+          0.3688,
+          0.4391,
+          0.5093,
+          0.5409,
+          0.6112,
+          0.6814,
+          0.7517,
+          0.8219,
+          0.8922,
+          0.9624,
+          0.9941,
+          1.0643,
+          1.1346,
+          1.2048,
+          1.2751,
+          1.3453,
+          1.4156,
+          1.4858,
+          1.5561,
+          1.6263,
+          1.6579,
+          1.7282,
+          1.7984,
+          1.8687,
+          1.9389,
+          2.0092,
+          2.0794
+        ],
+        "character_end_times_seconds": [
+          0.0703,
+          0.1405,
+          0.267,
+          0.2986,
+          0.3688,
+          0.4391,
+          0.5093,
+          0.5409,
+          0.6112,
+          0.6814,
+          0.7517,
+          0.8219,
+          0.8922,
+          0.9624,
+          0.9941,
+          1.0643,
+          1.1346,
+          1.2048,
+          1.2751,
+          1.3453,
+          1.4156,
+          1.4858,
+          1.5561,
+          1.6263,
+          1.6579,
+          1.7282,
+          1.7984,
+          1.8687,
+          1.9389,
+          2.0092,
+          2.0794,
+          2.2059
+        ]
+      }
+    },
+    {
+      "seq": 4,
+      "id": "01a2c03f-70b9-7be7-a0b5-a251eea7e10f",
+      "speaker": -1,
+      "speaker_role": "narator",
+      "voice_name": "Omar (lokal uji)",
+      "provider": "local",
+      "display_text": "Bu Taktik tertawa,",
+      "spoken_text": "Bu Taktik tertawa,",
+      "wav": "cache/tts/01a2c02c-ce08-7051-a77d-d7e9928c760b/2b722965f67c6a32a8dffd102d5d4c54f412db5bd5e5409ce8a1b5106e98b7da.wav",
+      "sample_start": 391943,
+      "sample_end": 464407,
+      "start_sec": 8.1655,
+      "end_sec": 9.6751,
+      "duration_sec": 1.5093,
+      "alignment_quality": "estimated",
+      "cache_hit": false,
+      "cost_estimate": 0,
+      "cost_actual": 0,
+      "alignment": {
+        "characters": [
+          "B",
+          "u",
+          " ",
+          "T",
+          "a",
+          "k",
+          "t",
+          "i",
+          "k",
+          " ",
+          "t",
+          "e",
+          "r",
+          "t",
+          "a",
+          "w",
+          "a",
+          ","
+        ],
+        "character_start_times_seconds": [
+          0,
+          0.0853,
+          0.1705,
+          0.2089,
+          0.2942,
+          0.3795,
+          0.4647,
+          0.55,
+          0.6353,
+          0.7205,
+          0.7589,
+          0.8442,
+          0.9295,
+          1.0147,
+          1.1,
+          1.1853,
+          1.2706,
+          1.3558
+        ],
+        "character_end_times_seconds": [
+          0.0853,
+          0.1705,
+          0.2089,
+          0.2942,
+          0.3795,
+          0.4647,
+          0.55,
+          0.6353,
+          0.7205,
+          0.7589,
+          0.8442,
+          0.9295,
+          1.0147,
+          1.1,
+          1.1853,
+          1.2706,
+          1.3558,
+          1.5093
+        ]
+      }
+    },
+    {
+      "seq": 5,
+      "id": "01a2c03f-70be-7abc-850d-5d100a4398a7",
+      "speaker": 2,
+      "speaker_role": "bu-taktik",
+      "voice_name": "Nina (lokal uji)",
+      "provider": "local",
+      "display_text": "Biar tahu kapan hujannya berhenti!",
+      "spoken_text": "Biar tahu kapan hujannya berhenti!",
+      "wav": "cache/tts/01a2c02c-ce08-7051-a77d-d7e9928c760b/f3ae083a4511c3e2710612f8b9f7ec04c85454fd8282916383ccdf1986e1bb71.wav",
+      "sample_start": 475927,
+      "sample_end": 570682,
+      "start_sec": 9.9151,
+      "end_sec": 11.8892,
+      "duration_sec": 1.9737,
+      "alignment_quality": "estimated",
+      "cache_hit": false,
+      "cost_estimate": 0,
+      "cost_actual": 0,
+      "alignment": {
+        "characters": [
+          "B",
+          "i",
+          "a",
+          "r",
+          " ",
+          "t",
+          "a",
+          "h",
+          "u",
+          " ",
+          "k",
+          "a",
+          "p",
+          "a",
+          "n",
+          " ",
+          "h",
+          "u",
+          "j",
+          "a",
+          "n",
+          "n",
+          "y",
+          "a",
+          " ",
+          "b",
+          "e",
+          "r",
+          "h",
+          "e",
+          "n",
+          "t",
+          "i",
+          "!"
+        ],
+        "character_start_times_seconds": [
+          0,
+          0.0605,
+          0.1211,
+          0.1816,
+          0.2422,
+          0.2694,
+          0.33,
+          0.3905,
+          0.451,
+          0.5116,
+          0.5388,
+          0.5994,
+          0.6599,
+          0.7205,
+          0.781,
+          0.8416,
+          0.8688,
+          0.9293,
+          0.9899,
+          1.0504,
+          1.111,
+          1.1715,
+          1.2321,
+          1.2926,
+          1.3531,
+          1.3804,
+          1.4409,
+          1.5015,
+          1.562,
+          1.6226,
+          1.6831,
+          1.7436,
+          1.8042,
+          1.8647
+        ],
+        "character_end_times_seconds": [
+          0.0605,
+          0.1211,
+          0.1816,
+          0.2422,
+          0.2694,
+          0.33,
+          0.3905,
+          0.451,
+          0.5116,
+          0.5388,
+          0.5994,
+          0.6599,
+          0.7205,
+          0.781,
+          0.8416,
+          0.8688,
+          0.9293,
+          0.9899,
+          1.0504,
+          1.111,
+          1.1715,
+          1.2321,
+          1.2926,
+          1.3531,
+          1.3804,
+          1.4409,
+          1.5015,
+          1.562,
+          1.6226,
+          1.6831,
+          1.7436,
+          1.8042,
+          1.8647,
+          1.9737
+        ]
+      }
+    }
+  ],
+  "shots": [
+    {
+      "seq": 0,
+      "segment_seq": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 48,
+      "plate": {
+        "location": "halte",
+        "weather": "hujan",
+        "background_file": "04_Latar/hujan/halte.jpg"
+      },
+      "camera": {
+        "preset": "detail",
+        "focus": "bu-taktik",
+        "awal": {
+          "z": 1.7,
+          "x": 0,
+          "y": 80
+        },
+        "akhir": {
+          "z": 2,
+          "x": 86,
+          "y": 95
+        }
+      },
+      "actors": [
+        {
+          "id": 2,
+          "slug": "bu-taktik",
+          "name": "Bu Taktik",
+          "kind": "human",
+          "x": 248,
+          "y": 906,
+          "scale": 1.38,
+          "view": "depan",
+          "motion": "berdiri",
+          "emotion": "sedih",
+          "wear": "harian",
+          "speaking": false
+        }
+      ],
+      "props": [
+        {
+          "id": "p1",
+          "asset": "aksesori/payung",
+          "file": "05_Properti/aksesori/payung",
+          "anchor": "bu-taktik.tangan-R",
+          "at_frame": 4,
+          "scale": 1
+        }
+      ],
+      "effects": [
+        {
+          "asset": "heran",
+          "file": "06_Efek/reaksi/heran",
+          "at_frame": 6
+        }
+      ],
+      "sound": [
+        {
+          "name": "plup-1",
+          "file": "07_Audio/Komedi/plup-1.wav",
+          "gain_db": -15,
+          "fade_sec": 0.04,
+          "at_frame": 4
+        }
+      ],
+      "caption": {
+        "segment": 0,
+        "max_lines": 2
+      },
+      "text": "Hujan turun di halte."
+    },
+    {
+      "seq": 1,
+      "segment_seq": 1,
+      "start_frame": 48,
+      "end_frame_exclusive": 106,
+      "plate": {
+        "location": "halte",
+        "weather": "hujan",
+        "background_file": "04_Latar/hujan/halte.jpg"
+      },
+      "camera": {
+        "preset": "detail",
+        "focus": "bu-taktik",
+        "awal": {
+          "z": 1.7,
+          "x": 0,
+          "y": 80
+        },
+        "akhir": {
+          "z": 2,
+          "x": 86,
+          "y": 95
+        }
+      },
+      "actors": [
+        {
+          "id": 2,
+          "slug": "bu-taktik",
+          "name": "Bu Taktik",
+          "kind": "human",
+          "x": 248,
+          "y": 906,
+          "scale": 1.38,
+          "view": "depan",
+          "motion": "membungkuk",
+          "emotion": "senang",
+          "wear": "harian",
+          "speaking": false
+        }
+      ],
+      "props": [
+        {
+          "id": "p1",
+          "asset": "aksesori/payung-kecil",
+          "file": "05_Properti/aksesori/payung-kecil",
+          "anchor": "bu-taktik.tangan-R",
+          "at_frame": 52,
+          "scale": 1
+        }
+      ],
+      "effects": [
+        {
+          "asset": "tertawa",
+          "file": "06_Efek/reaksi/tertawa",
+          "at_frame": 54
+        }
+      ],
+      "sound": [
+        {
+          "name": "plup-1",
+          "file": "07_Audio/Komedi/plup-1.wav",
+          "gain_db": -15,
+          "fade_sec": 0.04,
+          "at_frame": 52
+        }
+      ],
+      "caption": {
+        "segment": 1,
+        "max_lines": 2
+      },
+      "text": "Bu Taktik membuka payung kecil."
+    },
+    {
+      "seq": 2,
+      "segment_seq": 2,
+      "start_frame": 106,
+      "end_frame_exclusive": 135,
+      "plate": {
+        "location": "halte",
+        "weather": "hujan",
+        "background_file": "04_Latar/hujan/halte.jpg"
+      },
+      "camera": {
+        "preset": "detail",
+        "focus": "nala-nalar",
+        "awal": {
+          "z": 1.7,
+          "x": 0,
+          "y": 80
+        },
+        "akhir": {
+          "z": 2,
+          "x": 86,
+          "y": 95
+        }
+      },
+      "actors": [
+        {
+          "id": 1,
+          "slug": "nala-nalar",
+          "name": "Nala Nalar",
+          "kind": "human",
+          "x": 248,
+          "y": 906,
+          "scale": 1.38,
+          "view": "depan",
+          "motion": "berdiri",
+          "emotion": "mengantuk",
+          "wear": "harian",
+          "speaking": false
+        }
+      ],
+      "props": [
+        {
+          "id": "p1",
+          "asset": "aksesori/tas-pasar",
+          "file": "05_Properti/aksesori/tas-pasar",
+          "anchor": "nala-nalar.tangan-R",
+          "at_frame": 110,
+          "scale": 1
+        }
+      ],
+      "effects": [
+        {
+          "asset": "heran",
+          "file": "06_Efek/reaksi/heran",
+          "at_frame": 112
+        }
+      ],
+      "sound": [
+        {
+          "name": "plup-1",
+          "file": "07_Audio/Komedi/plup-1.wav",
+          "gain_db": -15,
+          "fade_sec": 0.04,
+          "at_frame": 110
+        }
+      ],
+      "caption": {
+        "segment": 2,
+        "max_lines": 2
+      },
+      "text": "Nala bertanya,"
+    },
+    {
+      "seq": 3,
+      "segment_seq": 3,
+      "start_frame": 135,
+      "end_frame_exclusive": 196,
+      "plate": {
+        "location": "halte",
+        "weather": "hujan",
+        "background_file": "04_Latar/hujan/halte.jpg"
+      },
+      "camera": {
+        "preset": "detail",
+        "focus": "nala-nalar",
+        "awal": {
+          "z": 1.7,
+          "x": 0,
+          "y": 80
+        },
+        "akhir": {
+          "z": 2,
+          "x": 86,
+          "y": 95
+        }
+      },
+      "actors": [
+        {
+          "id": 1,
+          "slug": "nala-nalar",
+          "name": "Nala Nalar",
+          "kind": "human",
+          "x": 248,
+          "y": 906,
+          "scale": 1.38,
+          "view": "depan",
+          "motion": "berdiri",
+          "emotion": "mengantuk",
+          "wear": "harian",
+          "speaking": true
+        }
+      ],
+      "props": [
+        {
+          "id": "p1",
+          "asset": "aksesori/tas-pasar",
+          "file": "05_Properti/aksesori/tas-pasar",
+          "anchor": "nala-nalar.tangan-R",
+          "at_frame": 139,
+          "scale": 1
+        }
+      ],
+      "effects": [
+        {
+          "asset": "heran",
+          "file": "06_Efek/reaksi/heran",
+          "at_frame": 141
+        }
+      ],
+      "sound": [
+        {
+          "name": "plup-1",
+          "file": "07_Audio/Komedi/plup-1.wav",
+          "gain_db": -15,
+          "fade_sec": 0.04,
+          "at_frame": 139
+        }
+      ],
+      "caption": {
+        "segment": 3,
+        "max_lines": 2
+      },
+      "text": "Bu, kok bagian tengahnya bolong?"
+    },
+    {
+      "seq": 4,
+      "segment_seq": 4,
+      "start_frame": 196,
+      "end_frame_exclusive": 238,
+      "plate": {
+        "location": "halte",
+        "weather": "hujan",
+        "background_file": "04_Latar/hujan/halte.jpg"
+      },
+      "camera": {
+        "preset": "detail",
+        "focus": "bu-taktik",
+        "awal": {
+          "z": 1.7,
+          "x": 0,
+          "y": 80
+        },
+        "akhir": {
+          "z": 2,
+          "x": 86,
+          "y": 95
+        }
+      },
+      "actors": [
+        {
+          "id": 2,
+          "slug": "bu-taktik",
+          "name": "Bu Taktik",
+          "kind": "human",
+          "x": 248,
+          "y": 906,
+          "scale": 1.38,
+          "view": "depan",
+          "motion": "tertawa",
+          "emotion": "senang",
+          "wear": "harian",
+          "speaking": false
+        }
+      ],
+      "props": [
+        {
+          "id": "p1",
+          "asset": "aksesori/payung",
+          "file": "05_Properti/aksesori/payung",
+          "anchor": "bu-taktik.tangan-R",
+          "at_frame": 200,
+          "scale": 1
+        }
+      ],
+      "effects": [
+        {
+          "asset": "tertawa",
+          "file": "06_Efek/reaksi/tertawa",
+          "at_frame": 202
+        }
+      ],
+      "sound": [
+        {
+          "name": "tak-1",
+          "file": "07_Audio/Komedi/tak-1.wav",
+          "gain_db": -15,
+          "fade_sec": 0.04,
+          "at_frame": 200
+        }
+      ],
+      "caption": {
+        "segment": 4,
+        "max_lines": 2
+      },
+      "text": "Bu Taktik tertawa,"
+    },
+    {
+      "seq": 5,
+      "segment_seq": 5,
+      "start_frame": 238,
+      "end_frame_exclusive": 293,
+      "plate": {
+        "location": "halte",
+        "weather": "hujan",
+        "background_file": "04_Latar/hujan/halte.jpg"
+      },
+      "camera": {
+        "preset": "detail",
+        "focus": "bu-taktik",
+        "awal": {
+          "z": 1.7,
+          "x": 0,
+          "y": 80
+        },
+        "akhir": {
+          "z": 2,
+          "x": 86,
+          "y": 95
+        }
+      },
+      "actors": [
+        {
+          "id": 2,
+          "slug": "bu-taktik",
+          "name": "Bu Taktik",
+          "kind": "human",
+          "x": 248,
+          "y": 906,
+          "scale": 1.38,
+          "view": "depan",
+          "motion": "berdiri",
+          "emotion": "mengantuk",
+          "wear": "harian",
+          "speaking": true
+        }
+      ],
+      "props": [
+        {
+          "id": "p1",
+          "asset": "aksesori/payung",
+          "file": "05_Properti/aksesori/payung",
+          "anchor": "bu-taktik.tangan-R",
+          "at_frame": 242,
+          "scale": 1
+        }
+      ],
+      "effects": [
+        {
+          "asset": "tertawa",
+          "file": "06_Efek/reaksi/tertawa",
+          "at_frame": 244
+        }
+      ],
+      "sound": [
+        {
+          "name": "plup-1",
+          "file": "07_Audio/Komedi/plup-1.wav",
+          "gain_db": -15,
+          "fade_sec": 0.04,
+          "at_frame": 242
+        }
+      ],
+      "caption": {
+        "segment": 5,
+        "max_lines": 2
+      },
+      "text": "Biar tahu kapan hujannya berhenti!"
+    }
+  ],
+  "audio": {
+    "music": {
+      "mood": "ceria",
+      "tracks": [
+        {
+          "name": "ceria-01",
+          "file": "07_Audio/Musik/ceria-01.wav",
+          "duration_sec": 8
+        },
+        {
+          "name": "ceria-02",
+          "file": "07_Audio/Musik/ceria-02.wav",
+          "duration_sec": 8
+        },
+        {
+          "name": "ceria-03",
+          "file": "07_Audio/Musik/ceria-03.wav",
+          "duration_sec": 8
+        },
+        {
+          "name": "ceria-04",
+          "file": "07_Audio/Musik/ceria-04.wav",
+          "duration_sec": 8
+        },
+        {
+          "name": "ceria-05",
+          "file": "07_Audio/Musik/ceria-05.wav",
+          "duration_sec": 8
+        }
+      ],
+      "gain_db": -20.5,
+      "duck_db": -8
+    },
+    "ambience": {
+      "name": "hujan-amb",
+      "file": "07_Audio/Suasana/hujan-amb.wav",
+      "gain_db": -16
+    },
+    "sfx": [
+      {
+        "name": "plup-1",
+        "file": "07_Audio/Komedi/plup-1.wav",
+        "gain_db": -15,
+        "fade_sec": 0.04,
+        "at_frame": 4
+      },
+      {
+        "name": "plup-1",
+        "file": "07_Audio/Komedi/plup-1.wav",
+        "gain_db": -15,
+        "fade_sec": 0.04,
+        "at_frame": 52
+      },
+      {
+        "name": "plup-1",
+        "file": "07_Audio/Komedi/plup-1.wav",
+        "gain_db": -15,
+        "fade_sec": 0.04,
+        "at_frame": 110
+      },
+      {
+        "name": "plup-1",
+        "file": "07_Audio/Komedi/plup-1.wav",
+        "gain_db": -15,
+        "fade_sec": 0.04,
+        "at_frame": 139
+      },
+      {
+        "name": "tak-1",
+        "file": "07_Audio/Komedi/tak-1.wav",
+        "gain_db": -15,
+        "fade_sec": 0.04,
+        "at_frame": 200
+      },
+      {
+        "name": "plup-1",
+        "file": "07_Audio/Komedi/plup-1.wav",
+        "gain_db": -15,
+        "fade_sec": 0.04,
+        "at_frame": 242
+      }
+    ],
+    "voice_events": [
+      {
+        "seq": 0,
+        "start_sample": 14400,
+        "end_sample": 90207,
+        "wav": "cache/tts/01a2c02c-ce08-7051-a77d-d7e9928c760b/857668a37f8b40f4b3bca4be01f86c7ea822ba9b8e180a37938bd05e682215ec.wav"
+      },
+      {
+        "seq": 1,
+        "start_sample": 96927,
+        "end_sample": 206171,
+        "wav": "cache/tts/01a2c02c-ce08-7051-a77d-d7e9928c760b/1be0cdefc9496f0d848395e7e06459baf686c3af2db76fc6ad3eccf0052b2638.wav"
+      },
+      {
+        "seq": 2,
+        "start_sample": 212891,
+        "end_sample": 259163,
+        "wav": "cache/tts/01a2c02c-ce08-7051-a77d-d7e9928c760b/6407bbccab380cc266b50501b8965bfc6199d71e5d71b78fc31026a25b156e08.wav"
+      },
+      {
+        "seq": 3,
+        "start_sample": 270683,
+        "end_sample": 376583,
+        "wav": "cache/tts/01a2c02c-ce08-7051-a77d-d7e9928c760b/f1c9de478d567cd3ccf07347b3a5de66d5269f8cbf69e2841b7be5fcca4aec10.wav"
+      },
+      {
+        "seq": 4,
+        "start_sample": 391943,
+        "end_sample": 464407,
+        "wav": "cache/tts/01a2c02c-ce08-7051-a77d-d7e9928c760b/2b722965f67c6a32a8dffd102d5d4c54f412db5bd5e5409ce8a1b5106e98b7da.wav"
+      },
+      {
+        "seq": 5,
+        "start_sample": 475927,
+        "end_sample": 570682,
+        "wav": "cache/tts/01a2c02c-ce08-7051-a77d-d7e9928c760b/f3ae083a4511c3e2710612f8b9f7ec04c85454fd8282916383ccdf1986e1bb71.wav"
+      }
+    ],
+    "total_samples": 586000
+  },
+  "cues": [
+    {
+      "segment_seq": 0,
+      "start": 0.3,
+      "end": 1.8793,
+      "lines": [
+        "Hujan turun di halte."
+      ]
+    },
+    {
+      "segment_seq": 1,
+      "start": 2.0193,
+      "end": 4.2952,
+      "lines": [
+        "Bu Taktik membuka",
+        "payung kecil."
+      ]
+    },
+    {
+      "segment_seq": 2,
+      "start": 4.4352,
+      "end": 5.3992,
+      "lines": [
+        "Nala bertanya,"
+      ]
+    },
+    {
+      "segment_seq": 3,
+      "start": 5.6392,
+      "end": 7.8455,
+      "lines": [
+        "Bu, kok bagian",
+        "tengahnya bolong?"
+      ]
+    },
+    {
+      "segment_seq": 4,
+      "start": 8.1655,
+      "end": 9.6751,
+      "lines": [
+        "Bu Taktik tertawa,"
+      ]
+    },
+    {
+      "segment_seq": 5,
+      "start": 9.9151,
+      "end": 11.2682,
+      "lines": [
+        "Biar tahu",
+        "kapan hujannya"
+      ]
+    },
+    {
+      "segment_seq": 5,
+      "start": 11.2955,
+      "end": 11.8892,
+      "lines": [
+        "berhenti!"
+      ]
+    }
+  ],
+  "render": {
+    "font": "DejaVu Sans",
+    "subtitle_margins": {
+      "left": 0.07,
+      "right": 0.15,
+      "bottom": 0.19
+    },
+    "preset": "kriukarta-2d-v1"
+  }
+}

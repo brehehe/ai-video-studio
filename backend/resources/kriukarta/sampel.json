@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Ghiffar - Natural & Versatile",
+    "voice_id": "zYmrNgaesiDeKV3IBHSY",
+    "gender": "male",
+    "age": "young",
+    "language": "id",
+    "free_users_allowed": false,
+    "review": "Tempo teratur, artikulasi jelas. Cocok untuk Jebri saat menjelaskan ide. Cek energi saat panik.",
+    "sumber": "https://api.elevenlabs.io/v1/shared-voices?language=id&page_size=3"
+  },
+  {
+    "name": "Bella - Calm & Expressive Storyteller",
+    "voice_id": "6BWsZPlOwUNEKixZ9nqm",
+    "gender": "female",
+    "age": "young",
+    "language": "id",
+    "free_users_allowed": true,
+    "review": "Sapaan terdengar ekspresif dan ringan. Coba lebih tenang untuk Nala saat mengoreksi Jebri.",
+    "sumber": "https://api.elevenlabs.io/v1/shared-voices?language=id&page_size=3"
+  },
+  {
+    "name": "Rony - Warm & Expressive",
+    "voice_id": "QajNpk7hJzyw1GBYltVa",
+    "gender": "male",
+    "age": "middle_aged",
+    "language": "id",
+    "free_users_allowed": true,
+    "review": "Pergantian intonasi dan jeda komedinya terasa. Prioritaskan untuk narator, hindari pemakaian ganda sebagai Cak Murdi.",
+    "sumber": "https://api.elevenlabs.io/v1/shared-voices?language=id&page_size=3"
+  }
+]
