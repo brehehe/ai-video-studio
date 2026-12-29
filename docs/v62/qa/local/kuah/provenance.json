@@ -1,0 +1,225 @@
+{
+ "version": "6.2",
+ "schema": "studio62",
+ "engine": "v6.2",
+ "created_at": "2026-12-27T08:53:05+0700",
+ "project": {
+  "title": "KUAHNYA MANA?!",
+  "title_mode": "hook",
+  "idea": "Dika minta sedikit kuah bakso pada Bang Udin. “Bang, itu kuah apa obat mata?”",
+  "genre": "sehari",
+  "ratio": "9:16",
+  "fps": 30,
+  "duration_ms": 15000,
+  "narrator_id": "M2",
+  "narration": "hybrid"
+ },
+ "planner": {
+  "mode": "ollama_local",
+  "model": "qwen3:1.7b",
+  "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+  "seed": 62,
+  "profile": "cpu",
+  "prompt_version": "studio62-local-1",
+  "calls": [
+   {
+    "stage": "B1",
+    "retry": 0,
+    "seconds": 21.07,
+    "tokens": 44,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.01",
+    "retry": 0,
+    "seconds": 6.85,
+    "tokens": 19,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.02",
+    "retry": 0,
+    "seconds": 3.97,
+    "tokens": 18,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.03",
+    "retry": 0,
+    "seconds": 3.81,
+    "tokens": 19,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.04",
+    "retry": 0,
+    "seconds": 3.61,
+    "tokens": 18,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.05",
+    "retry": 0,
+    "seconds": 3.4,
+    "tokens": 19,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.06",
+    "retry": 0,
+    "seconds": 3.94,
+    "tokens": 18,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.07",
+    "retry": 0,
+    "seconds": 4.27,
+    "tokens": 23,
+    "size_vram": 0
+   }
+  ],
+  "revisions": 0,
+  "outline": {
+   "judul": "KUAHNYA MANA?!",
+   "akhir": "Dika mengira kuah obat mata",
+   "waktu": "sore"
+  },
+  "strategy": "kuah"
+ },
+ "seed": 62,
+ "assets": {
+  "cast": [
+   {
+    "id": "dika",
+    "rig": "anak",
+    "shirt": "F2B824",
+    "pants": "2C3E5E",
+    "voice": "M5",
+    "apron": null,
+    "face": null
+   },
+   {
+    "id": "bang_udin",
+    "rig": "dewasa",
+    "shirt": "E9DCC0",
+    "pants": "343B4A",
+    "voice": "M3",
+    "apron": "2F72B8",
+    "face": "kumis"
+   }
+  ],
+  "sets": [
+   "gang"
+  ],
+  "props": [
+   "gerobak",
+   "mangkok",
+   "sendok",
+   "tetes"
+  ],
+  "cameras": [
+   "dekat",
+   "detail_benda",
+   "dua_tokoh"
+  ],
+  "voices": [
+   "Supertonic 3 M2",
+   "Supertonic 3 M3",
+   "Supertonic 3 M5"
+  ]
+ },
+ "speech": {
+  "lines": 4,
+  "captions": 5,
+  "engine_order": [
+   "supertonic",
+   "piper",
+   "espeak"
+  ],
+  "failed_engines": {},
+  "lipsync": "rms_envelope_approx"
+ },
+ "runtime": {
+  "python": "3.12.3",
+  "platform": "Linux-6.8.0-155-generic-x86_64-with-glibc2.39",
+  "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "ffprobe": "ffprobe version 6.1.1-3ubuntu5 Copyright (c) 2007-2023 the FFmpeg developers"
+ },
+ "constraints": {
+  "cpu_only": true,
+  "no_paid_api": true,
+  "no_network_during_render": true,
+  "no_watermark": true,
+  "scene_labels": false,
+  "title_overlay": true,
+  "callouts": false
+ },
+ "files": {
+  "plan.json": {
+   "sha256": "228364ad1130b42e1820123a5e5775908df2ed77b545e4e0d2ed4767a8fc9cb7",
+   "bytes": 12625
+  },
+  "voice.json": {
+   "sha256": "19f7723afaa5fc3226926d751777cf7451cdc08b66758f0d6a62f466df7cff7f",
+   "bytes": 6764
+  },
+  "teks.srt": {
+   "sha256": "b6db28b653415c2896201aa60718104c0d737fb722157fdbd0f3dd75f645a824",
+   "bytes": 261
+  },
+  "title.ass": {
+   "sha256": "6e7a5341b1b74bf9e0e7e1832168cbf2639835aeba9509eba46ac28daa7040bd",
+   "bytes": 768
+  },
+  "subs.ass": {
+   "sha256": "b7057d2fe92829d63d659c574f3ded77dbedb7bd0e390e6844b6533f717706cc",
+   "bytes": 1186
+  },
+  "audio.wav": {
+   "sha256": "730dab04c41a5013ed5ed75119ef7a4f050be378ad5eafe390b72cdd6f2ecf23",
+   "bytes": 1440044
+  },
+  "dialog_stem.wav": {
+   "sha256": "384ae3ba712b1cfc58726627e9a9b5835f2cbff40692888858951e35129413c8",
+   "bytes": 1440044
+  },
+  "narrator_stem.wav": {
+   "sha256": "0af799581513b6ae2487706b5e0415eb22c8ebc896eef8e6a36ce187cc230600",
+   "bytes": 1440044
+  },
+  "actor_stem.wav": {
+   "sha256": "1bb58d6212225fcf2b040d6829b27af3a779e60afc02a2d8a9ae8a96a610725f",
+   "bytes": 1440044
+  },
+  "sfx_stem.wav": {
+   "sha256": "c6b00e2341537d881b602b5d529844866830536134000d33041b9cfcda6efafe",
+   "bytes": 1440044
+  },
+  "ambience_stem.wav": {
+   "sha256": "dac36a9efe4d86f052eadc156ae0053cf05d1c602b15f81b3a81f3e739bd6b11",
+   "bytes": 1440044
+  },
+  "video.mp4": {
+   "sha256": "d6e6f1d37353273c6c0f4ab25f33f1b787c73e4910f31a4158a3a0dabf663381",
+   "bytes": 3946640
+  },
+  "poster.png": {
+   "sha256": "d63bb80b69502e159626c028c800067ded30a2da124a09da6e5cf5d3e0d03b82",
+   "bytes": 512131
+  },
+  "mix_report.json": {
+   "sha256": "681fca920495e917c03cf81975abe2b00a115e77b69dce05013246fe51818e65",
+   "bytes": 4355
+  },
+  "render_report.json": {
+   "sha256": "a4e2dc3c58dc4f66c2293fed9afdf7aeab668c1a6159271efc0bbc273f931590",
+   "bytes": 1757
+  }
+ },
+ "overlays": {
+  "title": true,
+  "subtitle_burn": true,
+  "callout_burn": false
+ }
+}

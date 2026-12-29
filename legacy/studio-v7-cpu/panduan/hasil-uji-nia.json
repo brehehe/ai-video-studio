@@ -1,0 +1,17 @@
+{
+  "title": "Nia dan bunga pagi",
+  "profile": "final",
+  "renderer": "Cycles CPU",
+  "threads": 6,
+  "width": 720,
+  "height": 1280,
+  "fps_out": 24,
+  "fps_render": 12,
+  "duration": 8,
+  "frames_unique": 96,
+  "frames_out": 192,
+  "samples": 8,
+  "status": "completed",
+  "done": 96,
+  "seconds": 196.33
+}

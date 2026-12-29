@@ -1,0 +1,91 @@
+{
+  "version": 8,
+  "shot_id": "S01",
+  "frames": [
+    0,
+    72
+  ],
+  "set_id": "school_field",
+  "connected_sets": [
+    "school_gate"
+  ],
+  "story_lead": "raka",
+  "visual_focus": "raka",
+  "cast_placements": [
+    {
+      "id": "raka",
+      "anchor": "kick_mark",
+      "action": "place_ball"
+    },
+    {
+      "id": "sari",
+      "anchor": "waiting_mark",
+      "action": "watch_raka"
+    },
+    {
+      "id": "bu_ratna",
+      "anchor": "sideline",
+      "action": "signal_start"
+    },
+    {
+      "id": "pak_darto",
+      "anchor": "inside_gate",
+      "action": "write"
+    }
+  ],
+  "crowd": {
+    "role": "murid",
+    "seed": 428,
+    "wardrobe": "school_sports",
+    "groups": [
+      {
+        "ids": [
+          "murid_01",
+          "murid_02"
+        ],
+        "zone": "warmup",
+        "action": "stretch",
+        "offset_frames": [
+          0,
+          9
+        ]
+      },
+      {
+        "ids": [
+          "murid_03",
+          "murid_04"
+        ],
+        "zone": "queue",
+        "action": "wait_turn",
+        "offset_frames": [
+          7,
+          2
+        ]
+      },
+      {
+        "ids": [
+          "murid_05",
+          "murid_06",
+          "murid_07"
+        ],
+        "zone": "bench",
+        "action": "watch_raka",
+        "offset_frames": [
+          1,
+          6,
+          13
+        ]
+      },
+      {
+        "ids": [
+          "murid_08"
+        ],
+        "zone": "equipment",
+        "action": "pick_cone",
+        "offset_frames": [
+          14
+        ]
+      }
+    ]
+  }
+}

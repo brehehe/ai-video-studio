@@ -1,0 +1,8 @@
+[
+  {"key":"porch","pattern":"bel (?:pintu|rumah|teras)|(?:pencet|memencet|menekan|tekan) bel|bel di teras","place":"gang","props":["bel"],"title":"Teras rumah","detail":"Tombol bel di dinding luar, di samping kusen. Pintu bisa dibuka tanpa menggeser tombol."},
+  {"key":"coin","pattern":"(?:tanam|menanam|nanam) (?:uang|duit|koin)","place":"kebun","props":["pot","uang","tunas"],"title":"Kebun","detail":"Koin masuk ke tanah dalam pot. Bunga tumbuh dari pot, di depan tangan tokoh."},
+  {"key":"rice","pattern":"(?:menggoreng|goreng) (?:beras|nasi)|beras di wajan","place":"dapur","props":["wajan","beras","sutil"],"title":"Dapur","detail":"Wajan berada di atas kompor. Beras dan sutil terlihat di area memasak."},
+  {"key":"garden","pattern":"(?:tanam|menanam|nanam) (?:cabai|cabe|sayur)","place":"halaman","props":["pot","tunas"],"title":"Halaman","detail":"Tunas tumbuh dari tanah di dalam pot."},
+  {"key":"school","pattern":"(?:berebut|rebutan|mencari|kehilangan) (?:sebuah )?buku|buku di kelas","place":"kelas","props":["buku"],"title":"Kelas","detail":"Buku menjadi fokus di meja, di antara tokoh yang tampil."},
+  {"key":"food","pattern":"bakso|kuah di mangkuk","place":"gang","props":["mangkok"],"title":"Warung","detail":"Mangkuk bertumpu pada meja dan sendok berada di dekat mangkuk."}
+]

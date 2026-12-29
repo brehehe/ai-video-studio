@@ -1,0 +1,123 @@
+{
+ "ok": true,
+ "frames": 645,
+ "width": 720,
+ "height": 1280,
+ "fps": 30,
+ "duration_ms": 21500,
+ "codec": "h264",
+ "pix_fmt": "yuv420p",
+ "audio": "aac/48000/stereo",
+ "subtitle_track": true,
+ "subtitle_burn": true,
+ "captions": 13,
+ "callouts": 0,
+ "callout_burn": false,
+ "title_overlay": true,
+ "title_mode": "hook",
+ "speech_lines": 6,
+ "caption_word_issues": [],
+ "bytes": 4997344,
+ "sha256": "572cb0494d91f1990939b287f0dc9b114623e39eb6bbb7266742bf5ebfcc9afd",
+ "shots": [
+  {
+   "id": "s1",
+   "start_ms": 0,
+   "ms": 9000,
+   "start_frame": 0,
+   "end_exclusive": 270
+  },
+  {
+   "id": "s2",
+   "start_ms": 9000,
+   "ms": 5000,
+   "start_frame": 270,
+   "end_exclusive": 420
+  },
+  {
+   "id": "s3",
+   "start_ms": 14000,
+   "ms": 7500,
+   "start_frame": 420,
+   "end_exclusive": 645
+  }
+ ],
+ "audio_mix": {
+  "samples": 1032000,
+  "ms": 21500,
+  "frames": 645,
+  "peak": 0.834,
+  "peak_dbfs": -1.57,
+  "speech_spans": 6,
+  "ambience": true,
+  "ramp_ms": 290,
+  "duck_db": -7.3,
+  "sfx_count": 4,
+  "buses": {
+   "narrator": {
+    "peak_dbfs": -4.52,
+    "rms_dbfs": -27.69,
+    "samples": 1032000,
+    "stem": "narrator_stem.wav"
+   },
+   "actor": {
+    "peak_dbfs": -1.64,
+    "rms_dbfs": -23.62,
+    "samples": 1032000,
+    "stem": "actor_stem.wav"
+   },
+   "dialog": {
+    "peak_dbfs": -1.64,
+    "rms_dbfs": -22.19,
+    "samples": 1032000,
+    "stem": "dialog_stem.wav"
+   },
+   "sfx": {
+    "peak_dbfs": -21.71,
+    "rms_dbfs": -50.41,
+    "samples": 1032000,
+    "stem": "sfx_stem.wav"
+   },
+   "ambience": {
+    "peak_dbfs": -33.75,
+    "rms_dbfs": -58.79,
+    "samples": 1032000,
+    "stem": "ambience_stem.wav"
+   },
+   "music": {
+    "peak_dbfs": -19.33,
+    "rms_dbfs": -38.0,
+    "samples": 1032000,
+    "mode": "soft",
+    "stem": "music_stem.wav"
+   }
+  },
+  "stems": [
+   "narrator_stem.wav",
+   "actor_stem.wav",
+   "dialog_stem.wav",
+   "sfx_stem.wav",
+   "ambience_stem.wav",
+   "music_stem.wav"
+  ]
+ },
+ "loudness": {
+  "integrated_lufs": -16.1,
+  "true_peak_dbtp": -4.6,
+  "target_lufs": -16.0,
+  "ok": true,
+  "second_pass": false
+ },
+ "digital_silences_1_2s": [],
+ "qa": {
+  "loudness_ok": true,
+  "silence_1_2s_flagged": 0,
+  "captions": 13,
+  "speech_lines": 6,
+  "frames_match": true,
+  "title_overlay": true,
+  "callouts_overlay": false,
+  "video_codec": true
+ },
+ "generated_at": "2026-12-28T10:19:46+0700"
+}

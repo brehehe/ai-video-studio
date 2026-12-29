@@ -1,0 +1,414 @@
+{
+  "version": 8,
+  "project_id": "bazar_sekolah",
+  "fps": 24,
+  "frame_count": 864,
+  "status": "planned",
+  "set_id": "school_bazaar",
+  "story_lead": "raka",
+  "cast": [
+    "raka",
+    "sari",
+    "bu_lina",
+    "pak_rt",
+    "murid_01",
+    "murid_02",
+    "murid_03",
+    "murid_04",
+    "murid_05",
+    "murid_06",
+    "murid_07",
+    "murid_08"
+  ],
+  "shots": [
+    {
+      "shot_id": "S01",
+      "frames": [
+        0,
+        72
+      ],
+      "mode": "ensemble",
+      "visual_focus": "raka",
+      "blocking": "Lebar sejajar mata. Raka di antara dua jalur. Delapan murid berdesakan di A, Sari di tepi B.",
+      "sound": "Kertas kupon, riuh pelan. Musik masuk setelah pertanyaan.",
+      "dialogue": [
+        {
+          "id": "S01_narator_01",
+          "speaker": "narator",
+          "voice_id": "narator_id_01",
+          "text": "Dua loket. Kok yang dipakai cuma satu?",
+          "delivery": "Penasaran, tahan sebentar setelah “loket”, naik tipis di “satu”.",
+          "frames": [
+            2,
+            71
+          ],
+          "audio_asset_id": "S01_narator_01",
+          "lip_sync_target": null
+        }
+      ]
+    },
+    {
+      "shot_id": "S02",
+      "frames": [
+        72,
+        144
+      ],
+      "mode": "cutaway",
+      "visual_focus": "raka",
+      "blocking": "Atas, A tetap kiri. Hitung hanya delapan murid berkupon. Garis tipis mengitari tiap jalur bergantian.",
+      "sound": "Motif dua ketuk, jeda sebelum “kosong”.",
+      "dialogue": [
+        {
+          "id": "S02_narator_01",
+          "speaker": "narator",
+          "voice_id": "narator_id_01",
+          "text": "Kiri, delapan anak. Kanan… kosong.",
+          "delivery": "Lebih tenang, turunkan “kosong”, hindari suara iklan.",
+          "frames": [
+            75,
+            140
+          ],
+          "audio_asset_id": "S02_narator_01",
+          "lip_sync_target": null
+        }
+      ]
+    },
+    {
+      "shot_id": "S03",
+      "frames": [
+        144,
+        216
+      ],
+      "mode": "ensemble",
+      "visual_focus": "sari",
+      "blocking": "Sari mengintip dari luar garis B. Pak RT menata jeruk di belakang loket. Sari mengangkat dagu ke arah papan.",
+      "sound": "Jeruk menyentuh baki.",
+      "dialogue": [
+        {
+          "id": "S03_sari_01",
+          "speaker": "sari",
+          "voice_id": "sari_id_01",
+          "text": "Rak, itu ada yang jaga, lho.",
+          "delivery": "Pelan kepada Raka, tekankan “jaga” seperti sebuah petunjuk.",
+          "frames": [
+            150,
+            212
+          ],
+          "audio_asset_id": "S03_sari_01",
+          "lip_sync_target": "sari"
+        }
+      ]
+    },
+    {
+      "shot_id": "S04",
+      "frames": [
+        216,
+        288
+      ],
+      "mode": "evidence",
+      "visual_focus": "raka",
+      "blocking": "Mengikuti mata Raka. Sisipan depan B menampilkan TUTUP merah, lalu tatapan Raka mencari Pak RT.",
+      "sound": "Musik mengecil. Jaga huruf bebas takarir.",
+      "dialogue": [
+        {
+          "id": "S04_raka_01",
+          "speaker": "raka",
+          "voice_id": "raka_id_01",
+          "text": "Tapi, Pak… kok tutup?",
+          "delivery": "Ragu dulu, alihkan suara dari Sari ke penjaga.",
+          "frames": [
+            222,
+            279
+          ],
+          "audio_asset_id": "S04_raka_01",
+          "lip_sync_target": "raka"
+        }
+      ]
+    },
+    {
+      "shot_id": "S05",
+      "frames": [
+        288,
+        384
+      ],
+      "mode": "evidence",
+      "visual_focus": "pak_rt",
+      "blocking": "Dari belakang bahu penjaga, sisi dalam terbaca BUKA. Sisakan tepi papan dan poros dalam bingkai.",
+      "sound": "Suasana pasar tetap. Hentikan irama untuk jawaban.",
+      "dialogue": [
+        {
+          "id": "S05_pak_rt_01",
+          "speaker": "pak_rt",
+          "voice_id": "pak_rt_id_01",
+          "text": "Lho, dari sini tulisannya buka.",
+          "delivery": "Sungguh-sungguh bingung, tekan “sini”. Beri ruang untuk senyum.",
+          "frames": [
+            297,
+            373
+          ],
+          "audio_asset_id": "S05_pak_rt_01",
+          "lip_sync_target": "pak_rt"
+        }
+      ]
+    },
+    {
+      "shot_id": "S06",
+      "frames": [
+        384,
+        456
+      ],
+      "mode": "evidence",
+      "visual_focus": "raka",
+      "blocking": "Sudut samping. Raka bergerak setengah langkah supaya melihat kedua sisi secara bergantian, lalu menunjuk poros.",
+      "sound": "Gesek sepatu, tanpa efek komedi tambahan.",
+      "dialogue": [
+        {
+          "id": "S06_raka_01",
+          "speaker": "raka",
+          "voice_id": "raka_id_01",
+          "text": "Pak, coba putar papannya!",
+          "delivery": "Nada berubah dari ragu menjadi yakin. Tekankan “putar”.",
+          "frames": [
+            392,
+            447
+          ],
+          "audio_asset_id": "S06_raka_01",
+          "lip_sync_target": "raka"
+        }
+      ]
+    },
+    {
+      "shot_id": "S07",
+      "frames": [
+        456,
+        504
+      ],
+      "mode": "comparison",
+      "visual_focus": "pak_rt",
+      "blocking": "Detail tangan memutar papan B setengah putaran. TUTUP menjadi BUKA ke arah pembeli. Tahan sesaat.",
+      "sound": "Kontak pada 472, klik pada 492. Tanpa ucapan dan musik.",
+      "dialogue": []
+    },
+    {
+      "shot_id": "S08",
+      "frames": [
+        504,
+        576
+      ],
+      "mode": "ensemble",
+      "visual_focus": "bu_lina",
+      "blocking": "Bu Lina menatap empat murid terakhir dan memberi isyarat ke B. Murid terdekat menjawab dengan anggukan.",
+      "sound": "Musik kembali ringan.",
+      "dialogue": [
+        {
+          "id": "S08_bu_lina_01",
+          "speaker": "bu_lina",
+          "voice_id": "bu_lina_id_01",
+          "text": "Empat orang ke kanan, ya.",
+          "delivery": "Panggilan ramah yang menjangkau ujung barisan, jelas di “empat”.",
+          "frames": [
+            510,
+            566
+          ],
+          "audio_asset_id": "S08_bu_lina_01",
+          "lip_sync_target": "bu_lina"
+        }
+      ]
+    },
+    {
+      "shot_id": "S09",
+      "frames": [
+        576,
+        672
+      ],
+      "mode": "cutaway",
+      "visual_focus": "raka",
+      "blocking": "Ulangi denah yang sama. Murid 05–08 menyeberang lewat empat lintasan. Raka menepi dan mempersilakan. A dan B masing-masing empat.",
+      "sound": "Langkah bergantian, hapus panah setelah murid terakhir tiba.",
+      "dialogue": [
+        {
+          "id": "S09_raka_01",
+          "speaker": "raka",
+          "voice_id": "raka_id_01",
+          "text": "Silakan, duluan aja!",
+          "delivery": "Cepat, tulus, sedikit tersenyum. Sisakan waktu untuk melihat hasil.",
+          "frames": [
+            582,
+            631
+          ],
+          "audio_asset_id": "S09_raka_01",
+          "lip_sync_target": "raka"
+        }
+      ]
+    },
+    {
+      "shot_id": "S10",
+      "frames": [
+        672,
+        744
+      ],
+      "mode": "ensemble",
+      "visual_focus": "raka",
+      "blocking": "Raka masuk ke ujung B setelah empat murid. Sari tetap di luar jalur. Ia melihat antrean, lalu melihat Raka.",
+      "sound": "Berhenti sejenak sebelum pertanyaan.",
+      "dialogue": [
+        {
+          "id": "S10_raka_01",
+          "speaker": "raka",
+          "voice_id": "raka_id_01",
+          "text": "Lho, kok aku paling belakang?",
+          "delivery": "Tarik napas pendek. Pertanyaan tulus dengan akhir mengecil.",
+          "frames": [
+            682,
+            741
+          ],
+          "audio_asset_id": "S10_raka_01",
+          "lip_sync_target": "raka"
+        }
+      ]
+    },
+    {
+      "shot_id": "S11",
+      "frames": [
+        744,
+        816
+      ],
+      "mode": "ensemble",
+      "visual_focus": "sari",
+      "blocking": "Sari menirukan gerak tangan Raka sekali, tanpa menirukan suaranya. Raka baru sadar.",
+      "sound": "Turunkan musik, beri ruang pada dua kata terakhir.",
+      "dialogue": [
+        {
+          "id": "S11_sari_01",
+          "speaker": "sari",
+          "voice_id": "sari_id_01",
+          "text": "Tadi siapa yang bilang, “duluan aja”?",
+          "delivery": "Menahan tawa, lambat pada kutipan, lalu diam.",
+          "frames": [
+            749,
+            814
+          ],
+          "audio_asset_id": "S11_sari_01",
+          "lip_sync_target": "sari"
+        }
+      ]
+    },
+    {
+      "shot_id": "S12",
+      "frames": [
+        816,
+        864
+      ],
+      "mode": "ensemble",
+      "visual_focus": "raka",
+      "blocking": "Pandangan Raka jatuh ke tangannya sendiri. Ia pelan-pelan menariknya ke belakang, tersenyum malu. Dua loket tetap melayani.",
+      "sound": "Kertas kupon dan satu aksen pendek, tutup di ekspresi Raka.",
+      "dialogue": []
+    }
+  ],
+  "voice_directions": [
+    {
+      "cue_id": "S01_narator_01",
+      "track": "VO",
+      "spoken_text": "Dua loket. Kok yang dipakai cuma satu?",
+      "status": "planned"
+    },
+    {
+      "cue_id": "S02_narator_01",
+      "track": "VO",
+      "spoken_text": "Kiri, delapan anak. Kanan… kosong.",
+      "status": "planned"
+    },
+    {
+      "cue_id": "S03_sari_01",
+      "track": "DX",
+      "spoken_text": "Rak, itu ada yang jaga, lho.",
+      "status": "planned"
+    },
+    {
+      "cue_id": "S04_raka_01",
+      "track": "DX",
+      "spoken_text": "Tapi, Pak… kok tutup?",
+      "status": "planned"
+    },
+    {
+      "cue_id": "S05_pak_rt_01",
+      "track": "DX",
+      "spoken_text": "Lho, dari sini tulisannya buka.",
+      "status": "planned"
+    },
+    {
+      "cue_id": "S06_raka_01",
+      "track": "DX",
+      "spoken_text": "Pak, coba putar papannya!",
+      "status": "planned"
+    },
+    {
+      "cue_id": "S08_bu_lina_01",
+      "track": "DX",
+      "spoken_text": "Empat orang ke kanan, ya.",
+      "status": "planned"
+    },
+    {
+      "cue_id": "S09_raka_01",
+      "track": "DX",
+      "spoken_text": "Silakan, duluan aja!",
+      "status": "planned"
+    },
+    {
+      "cue_id": "S10_raka_01",
+      "track": "DX",
+      "spoken_text": "Lho, kok aku paling belakang?",
+      "status": "planned"
+    },
+    {
+      "cue_id": "S11_sari_01",
+      "track": "DX",
+      "spoken_text": "Tadi siapa yang bilang, “duluan aja”?",
+      "status": "planned"
+    }
+  ],
+  "audio_events": [
+    {
+      "track": "SFX",
+      "cue": "hand_on_sign",
+      "frame": 472
+    },
+    {
+      "track": "SFX",
+      "cue": "sign_click",
+      "frame": 492
+    }
+  ],
+  "continuity": [
+    {
+      "frame": 82,
+      "A": [
+        "murid_01",
+        "murid_02",
+        "murid_03",
+        "murid_04",
+        "murid_05",
+        "murid_06",
+        "murid_07",
+        "murid_08"
+      ],
+      "B": []
+    },
+    {
+      "frame": 671,
+      "A": [
+        "murid_01",
+        "murid_02",
+        "murid_03",
+        "murid_04"
+      ],
+      "B": [
+        "murid_05",
+        "murid_06",
+        "murid_07",
+        "murid_08"
+      ]
+    }
+  ]
+}

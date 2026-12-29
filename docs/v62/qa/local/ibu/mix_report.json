@@ -1,0 +1,276 @@
+{
+ "version": "6.2",
+ "audio_required": true,
+ "sample_rate": 48000,
+ "channels": 2,
+ "duration_ms": 30000,
+ "frames": 900,
+ "fps": 30,
+ "buses": {
+  "narrator": {
+   "peak_dbfs": -1.64,
+   "rms_dbfs": -33.54,
+   "samples": 1440000,
+   "stem": "narrator_stem.wav"
+  },
+  "actor": {
+   "peak_dbfs": -3.11,
+   "rms_dbfs": -24.19,
+   "samples": 1440000,
+   "stem": "actor_stem.wav"
+  },
+  "dialog": {
+   "peak_dbfs": -1.64,
+   "rms_dbfs": -23.71,
+   "samples": 1440000,
+   "stem": "dialog_stem.wav"
+  },
+  "sfx": {
+   "peak_dbfs": -5.88,
+   "rms_dbfs": -34.56,
+   "samples": 1440000,
+   "stem": "sfx_stem.wav"
+  },
+  "ambience": {
+   "peak_dbfs": 2.62,
+   "rms_dbfs": -31.21,
+   "samples": 1440000,
+   "stem": "ambience_stem.wav"
+  },
+  "music": null
+ },
+ "duck": {
+  "db": -8.4,
+  "ramp_ms": 140,
+  "trigger": "speech_spans"
+ },
+ "speech_schedule": [
+  {
+   "id": "s1_1",
+   "shot": "s1",
+   "speaker": "narrator",
+   "text_display": "Pagi ini Ibu mengejar waktu.",
+   "text_spoken": "Pagi ini Ibu mengejar waktu.",
+   "emotion": "hangat",
+   "voice_id": "M2",
+   "model": "Supertonic 3 M2",
+   "wav_ref": "dialogue/s1_1.wav",
+   "hash": "ae946f19dd0fd6a32475be7df37796f4d71327e2caabac30d1f6d13559c4d66d",
+   "start_ms": 200,
+   "end_ms": 1616,
+   "measured_ms": 1416,
+   "start_frame": 6,
+   "end_frame": 48,
+   "file_ok": true
+  },
+  {
+   "id": "s2_1",
+   "shot": "s2",
+   "speaker": "ibu",
+   "text_display": "Sebentar lagi sarapannya siap!",
+   "text_spoken": "Sebentar lagi sarapannya siap!",
+   "emotion": "netral",
+   "voice_id": "F2",
+   "model": "Supertonic 3 F2",
+   "wav_ref": "dialogue/s2_1.wav",
+   "hash": "9009d35374a52744ccfd13469bb7aaa368e7a1f7cb769906b1644e474ce78cac",
+   "start_ms": 3533,
+   "end_ms": 5005,
+   "measured_ms": 1472,
+   "start_frame": 106,
+   "end_frame": 150,
+   "file_ok": true
+  },
+  {
+   "id": "s3_1",
+   "shot": "s3",
+   "speaker": "raka",
+   "text_display": "Bu, kenapa wajannya berisik?",
+   "text_spoken": "Bu, kenapa wajannya berisik?",
+   "emotion": "ceria",
+   "voice_id": "M5",
+   "model": "Supertonic 3 M5",
+   "wav_ref": "dialogue/s3_1.wav",
+   "hash": "9806c2637a7c869a9badf20dff6383be5d1ac925dde3f47d603f00b757fd7c40",
+   "start_ms": 6867,
+   "end_ms": 8312,
+   "measured_ms": 1445,
+   "start_frame": 206,
+   "end_frame": 249,
+   "file_ok": true
+  },
+  {
+   "id": "s4_1",
+   "shot": "s4",
+   "speaker": "ibu",
+   "text_display": "Ini resep baru, langsung digoreng.",
+   "text_spoken": "Ini resep baru, langsung digoreng.",
+   "emotion": "netral",
+   "voice_id": "F2",
+   "model": "Supertonic 3 F2",
+   "wav_ref": "dialogue/s4_1.wav",
+   "hash": "3656d087148762140b78d40ce9f4941ef33370506e0729def4e12eb48cd96353",
+   "start_ms": 10200,
+   "end_ms": 11792,
+   "measured_ms": 1592,
+   "start_frame": 306,
+   "end_frame": 354,
+   "file_ok": true
+  },
+  {
+   "id": "s5_1",
+   "shot": "s5",
+   "speaker": "raka",
+   "text_display": "Lho, itu beras dari karung!",
+   "text_spoken": "Lho, itu beras dari karung!",
+   "emotion": "ceria",
+   "voice_id": "M5",
+   "model": "Supertonic 3 M5",
+   "wav_ref": "dialogue/s5_1.wav",
+   "hash": "4622bee1a6c55df7ba5a655d9b11c2a59abde46bd1f8aa3cafd17d77d4707dc3",
+   "start_ms": 13533,
+   "end_ms": 14982,
+   "measured_ms": 1449,
+   "start_frame": 406,
+   "end_frame": 449,
+   "file_ok": true
+  },
+  {
+   "id": "s6_1",
+   "shot": "s6",
+   "speaker": "ibu",
+   "text_display": "Iya, biar hemat waktu masak.",
+   "text_spoken": "Iya, biar hemat waktu masak.",
+   "emotion": "netral",
+   "voice_id": "F2",
+   "model": "Supertonic 3 F2",
+   "wav_ref": "dialogue/s6_1.wav",
+   "hash": "0f9bc0336a012371bec316affe01a1bce8f3ca62a719250154289200f0be2b3f",
+   "start_ms": 16867,
+   "end_ms": 17999,
+   "measured_ms": 1132,
+   "start_frame": 506,
+   "end_frame": 540,
+   "file_ok": true
+  },
+  {
+   "id": "s7_1",
+   "shot": "s7",
+   "speaker": "raka",
+   "text_display": "Nasinya sudah dimasak belum?",
+   "text_spoken": "Nasinya sudah dimasak belum?",
+   "emotion": "ceria",
+   "voice_id": "M5",
+   "model": "Supertonic 3 M5",
+   "wav_ref": "dialogue/s7_1.wav",
+   "hash": "b65dead1f87551d5a41cad8217bff6c4a3a6a887a442036d8832ffc69ddd14f4",
+   "start_ms": 20200,
+   "end_ms": 21587,
+   "measured_ms": 1387,
+   "start_frame": 606,
+   "end_frame": 648,
+   "file_ok": true
+  },
+  {
+   "id": "s8_1",
+   "shot": "s8",
+   "speaker": "ibu",
+   "text_display": "Aduh, Ibu lupa masak nasinya!",
+   "text_spoken": "Aduh, Ibu lupa masak nasinya!",
+   "emotion": "netral",
+   "voice_id": "F2",
+   "model": "Supertonic 3 F2",
+   "wav_ref": "dialogue/s8_1.wav",
+   "hash": "ba339302c16147f1bc97e098e8ff029d094700b78abeb57ae4707dc6341e5e54",
+   "start_ms": 23533,
+   "end_ms": 24851,
+   "measured_ms": 1318,
+   "start_frame": 706,
+   "end_frame": 746,
+   "file_ok": true
+  },
+  {
+   "id": "s9_1",
+   "shot": "s9",
+   "speaker": "raka",
+   "text_display": "Kalau begitu, namanya beras goreng!",
+   "text_spoken": "Kalau begitu, namanya beras goreng!",
+   "emotion": "ceria",
+   "voice_id": "M5",
+   "model": "Supertonic 3 M5",
+   "wav_ref": "dialogue/s9_1.wav",
+   "hash": "9469a54d6414b6d579dcfa9d83bb7d01b3c7462aecfc97821a2fc716e038b7b6",
+   "start_ms": 26867,
+   "end_ms": 28658,
+   "measured_ms": 1791,
+   "start_frame": 806,
+   "end_frame": 860,
+   "file_ok": true
+  }
+ ],
+ "sfx_cues": [
+  {
+   "sound": "desis",
+   "shot": "s1",
+   "at_ms": 2266,
+   "frame": 68
+  },
+  {
+   "sound": "desis",
+   "shot": "s3",
+   "at_ms": 8933,
+   "frame": 268
+  }
+ ],
+ "stems": [
+  "narrator_stem.wav",
+  "actor_stem.wav",
+  "dialog_stem.wav",
+  "sfx_stem.wav",
+  "ambience_stem.wav"
+ ],
+ "loudness": {
+  "target_lufs": -16.0,
+  "tolerance_lu": 2.0,
+  "true_peak_max_dbtp": -1.0,
+  "source_audio": {
+   "peak_dbfs": -1.01,
+   "measure": {
+    "input_i": -24.43,
+    "input_tp": -1.02,
+    "input_lra": 3.5,
+    "input_thresh": -36.28,
+    "target_offset": 0.68
+   }
+  },
+  "pre_limiter": {
+   "filter": "alimiter=limit=0.42:attack=2:release=40:level=false",
+   "file": "audio_norm_src.wav",
+   "measure": {
+    "input_i": -24.49,
+    "input_tp": -6.47,
+    "input_lra": 3.5,
+    "input_thresh": -36.34,
+    "target_offset": 0.65
+   }
+  },
+  "pass1": {
+   "integrated_lufs": -16.5,
+   "true_peak_dbtp": -3.7
+  },
+  "pass2_used": false,
+  "pass2_filter": null,
+  "final": {
+   "integrated_lufs": -16.5,
+   "true_peak_dbtp": -3.7
+  }
+ },
+ "silences_under_-45db_ge_1_2s": [],
+ "checks": {
+  "loudness_ok": true,
+  "sync_ok": true,
+  "all_speech_stems_present": true
+ },
+ "note": "Normalisasi dua tahap loudnorm (pass1 linear, pass2 bila perlu); peak diukur ulang dari MP4 AAC terdekode via ebur128.",
+ "generated_at": "2026-12-27T08:50:40+0700"
+}

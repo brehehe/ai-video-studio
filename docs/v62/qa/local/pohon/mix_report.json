@@ -1,0 +1,191 @@
+{
+ "version": "6.2",
+ "audio_required": true,
+ "sample_rate": 48000,
+ "channels": 2,
+ "duration_ms": 20000,
+ "frames": 600,
+ "fps": 30,
+ "buses": {
+  "narrator": {
+   "peak_dbfs": -1.64,
+   "rms_dbfs": -22.13,
+   "samples": 960000,
+   "stem": "narrator_stem.wav"
+  },
+  "actor": {
+   "peak_dbfs": -180.0,
+   "rms_dbfs": -180.0,
+   "samples": 960000,
+   "stem": "actor_stem.wav"
+  },
+  "dialog": {
+   "peak_dbfs": -1.64,
+   "rms_dbfs": -22.13,
+   "samples": 960000,
+   "stem": "dialog_stem.wav"
+  },
+  "sfx": {
+   "peak_dbfs": -180.0,
+   "rms_dbfs": -180.0,
+   "samples": 960000,
+   "stem": "sfx_stem.wav"
+  },
+  "ambience": {
+   "peak_dbfs": -3.96,
+   "rms_dbfs": -35.55,
+   "samples": 960000,
+   "stem": "ambience_stem.wav"
+  },
+  "music": null
+ },
+ "duck": {
+  "db": -8.4,
+  "ramp_ms": 140,
+  "trigger": "speech_spans"
+ },
+ "speech_schedule": [
+  {
+   "id": "s1_1",
+   "shot": "s1",
+   "speaker": "narrator",
+   "text_display": "Kenapa bayangan pohon bisa berpindah?",
+   "text_spoken": "Kenapa bayangan pohon bisa berpindah?",
+   "emotion": "hangat",
+   "voice_id": "M2",
+   "model": "Supertonic 3 M2",
+   "wav_ref": "dialogue/s1_1.wav",
+   "hash": "e2e9faeefc3357386f4dca54da1caf569c92a65bcccd77e653b0993836572c0c",
+   "start_ms": 280,
+   "end_ms": 1985,
+   "measured_ms": 1705,
+   "start_frame": 8,
+   "end_frame": 60,
+   "file_ok": true
+  },
+  {
+   "id": "s2_1",
+   "shot": "s2",
+   "speaker": "narrator",
+   "text_display": "Pagi hari, matahari rendah di timur. Bayangan pohon memanjang ke barat.",
+   "text_spoken": "Pagi hari, matahari rendah di timur. Bayangan pohon memanjang ke barat.",
+   "emotion": "hangat",
+   "voice_id": "M2",
+   "model": "Supertonic 3 M2",
+   "wav_ref": "dialogue/s2_1.wav",
+   "hash": "299d36e5edaf2b86869285a8b05e3eb56b3dd240c54e370ed7f942fed291b76e",
+   "start_ms": 2860,
+   "end_ms": 6860,
+   "measured_ms": 4000,
+   "start_frame": 86,
+   "end_frame": 206,
+   "file_ok": true
+  },
+  {
+   "id": "s3_1",
+   "shot": "s3",
+   "speaker": "narrator",
+   "text_display": "Siang hari, matahari tinggi di atas. Bayangan jadi pendek di dekat pohon.",
+   "text_spoken": "Siang hari, matahari tinggi di atas. Bayangan jadi pendek di dekat pohon.",
+   "emotion": "hangat",
+   "voice_id": "M2",
+   "model": "Supertonic 3 M2",
+   "wav_ref": "dialogue/s3_1.wav",
+   "hash": "d73d5e9dfd307c2d6665e84cfd08b5760958fad940c76402193190cace04440b",
+   "start_ms": 7160,
+   "end_ms": 11186,
+   "measured_ms": 4026,
+   "start_frame": 215,
+   "end_frame": 336,
+   "file_ok": true
+  },
+  {
+   "id": "s4_1",
+   "shot": "s4",
+   "speaker": "narrator",
+   "text_display": "Sore hari, matahari turun di barat. Bayangan memanjang ke timur.",
+   "text_spoken": "Sore hari, matahari turun di barat. Bayangan memanjang ke timur.",
+   "emotion": "hangat",
+   "voice_id": "M2",
+   "model": "Supertonic 3 M2",
+   "wav_ref": "dialogue/s4_1.wav",
+   "hash": "605978d6d9fae411ee7b34579e52734a181a9d16989f99c7cc6e8facf56eaffb",
+   "start_ms": 11460,
+   "end_ms": 15534,
+   "measured_ms": 4074,
+   "start_frame": 344,
+   "end_frame": 466,
+   "file_ok": true
+  },
+  {
+   "id": "s5_1",
+   "shot": "s5",
+   "speaker": "narrator",
+   "text_display": "Jadi, bayangan berpindah karena posisi matahari berubah.",
+   "text_spoken": "Jadi, bayangan berpindah karena posisi matahari berubah.",
+   "emotion": "hangat",
+   "voice_id": "M2",
+   "model": "Supertonic 3 M2",
+   "wav_ref": "dialogue/s5_1.wav",
+   "hash": "43ced0f649723a8fb89f2c2c9c978cdd722a5f0b5df34847b93a1ccb7c6bbfd9",
+   "start_ms": 16130,
+   "end_ms": 19467,
+   "measured_ms": 3337,
+   "start_frame": 484,
+   "end_frame": 584,
+   "file_ok": true
+  }
+ ],
+ "sfx_cues": [],
+ "stems": [
+  "narrator_stem.wav",
+  "actor_stem.wav",
+  "dialog_stem.wav",
+  "sfx_stem.wav",
+  "ambience_stem.wav"
+ ],
+ "loudness": {
+  "target_lufs": -16.0,
+  "tolerance_lu": 2.0,
+  "true_peak_max_dbtp": -1.0,
+  "source_audio": {
+   "peak_dbfs": -1.64,
+   "measure": {
+    "input_i": -21.9,
+    "input_tp": -1.64,
+    "input_lra": 2.7,
+    "input_thresh": -32.49,
+    "target_offset": 2.7
+   }
+  },
+  "pre_limiter": {
+   "filter": "alimiter=limit=0.42:attack=2:release=40:level=false",
+   "file": "audio_norm_src.wav",
+   "measure": {
+    "input_i": -23.42,
+    "input_tp": -6.48,
+    "input_lra": 1.7,
+    "input_thresh": -33.8,
+    "target_offset": 1.13
+   }
+  },
+  "pass1": {
+   "integrated_lufs": -16.9,
+   "true_peak_dbtp": -3.8
+  },
+  "pass2_used": false,
+  "pass2_filter": null,
+  "final": {
+   "integrated_lufs": -16.9,
+   "true_peak_dbtp": -3.8
+  }
+ },
+ "silences_under_-45db_ge_1_2s": [],
+ "checks": {
+  "loudness_ok": true,
+  "sync_ok": true,
+  "all_speech_stems_present": true
+ },
+ "note": "Normalisasi dua tahap loudnorm (pass1 linear, pass2 bila perlu); peak diukur ulang dari MP4 AAC terdekode via ebur128.",
+ "generated_at": "2026-12-27T08:58:17+0700"
+}

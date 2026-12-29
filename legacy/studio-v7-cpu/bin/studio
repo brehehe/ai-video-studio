@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+umask 027
+ROOT=$(CDPATH='' cd -- "$(dirname -- "$0")/.." && pwd)
+exec python3 -I -B "$ROOT/engine/cli.py" "$@"

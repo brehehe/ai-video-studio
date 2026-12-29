@@ -1,0 +1,84 @@
+{
+ "version": "6.2",
+ "engine": "v6.2",
+ "frames": 450,
+ "fps": 30,
+ "width": 720,
+ "height": 1280,
+ "duration_ms": 15000,
+ "bounds": [
+  0,
+  72,
+  171,
+  282,
+  366,
+  450
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "start_ms": 0,
+   "ms": 2400,
+   "start_frame": 0,
+   "end_exclusive": 72,
+   "camera": "detail_benda",
+   "set": "lapangan"
+  },
+  {
+   "id": "s2",
+   "start_ms": 2400,
+   "ms": 3300,
+   "start_frame": 72,
+   "end_exclusive": 171,
+   "camera": "dua_tokoh",
+   "set": "lapangan"
+  },
+  {
+   "id": "s3",
+   "start_ms": 5700,
+   "ms": 3700,
+   "start_frame": 171,
+   "end_exclusive": 282,
+   "camera": "dekat",
+   "set": "lapangan"
+  },
+  {
+   "id": "s4",
+   "start_ms": 9400,
+   "ms": 2800,
+   "start_frame": 282,
+   "end_exclusive": 366,
+   "camera": "dekat",
+   "set": "lapangan"
+  },
+  {
+   "id": "s5",
+   "start_ms": 12200,
+   "ms": 2800,
+   "start_frame": 366,
+   "end_exclusive": 450,
+   "camera": "gerak_mendekat",
+   "set": "lapangan"
+  }
+ ],
+ "height_arg": 1280,
+ "aa": 1,
+ "render_seconds": 64.21,
+ "rendered_chunks": 15,
+ "reused": false,
+ "resumed": true,
+ "chunk": 36,
+ "engine_bin_sha256": "b9c58a66bfcc1724fc7ca56ac430ba6617d7d716c6db2c3d12a5cedc5dada396",
+ "generated_at": "2026-12-27T08:55:33+0700",
+ "encoder": {
+  "video": "libx264 crf=19 preset=veryfast pix_fmt=yuv420p",
+  "audio": "aac 160k 48000 stereo",
+  "container": "mp4 faststart"
+ },
+ "overlays": {
+  "title": true,
+  "subtitle_burn": true,
+  "callouts": false,
+  "captions": 4
+ }
+}

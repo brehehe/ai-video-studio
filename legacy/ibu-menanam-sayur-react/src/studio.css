@@ -1,0 +1,358 @@
+.ks {
+  --dark: #162d26;
+  --muted: #60726b;
+  --edge: #d7dfd6;
+  --accent: #ed582e;
+  background: #f8f8f2;
+  color: var(--dark);
+  font:
+    16px/1.4 Inter,
+    'Segoe UI',
+    Arial,
+    sans-serif;
+  min-height: 100svh;
+  padding: 0 30px 36px;
+}
+.ks,
+.ks * {
+  box-sizing: border-box;
+}
+.ks button,
+.ks a,
+.ks input {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.ks button {
+  font: inherit;
+  color: inherit;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  padding: 0;
+  background: none;
+}
+.ks :focus-visible {
+  outline: 3px solid #e6a022;
+  outline-offset: 3px;
+}
+.ks button:disabled {
+  opacity: 0.46;
+  cursor: default;
+}
+.ks-top,
+.ks-layout {
+  width: min(1010px, 100%);
+  margin: auto;
+}
+.ks-top,
+.ks-brand,
+.ks-save,
+.ks-row,
+.ks-keys {
+  display: flex;
+  align-items: center;
+}
+.ks-top {
+  height: 86px;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--edge);
+  margin-bottom: 30px;
+}
+.ks-brand {
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  gap: 9px;
+}
+.ks-save {
+  background: var(--dark);
+  color: white;
+  font-size: 14px;
+  font-weight: 650;
+  gap: 8px;
+  padding: 12px 18px;
+  border-radius: 12px;
+  text-decoration: none;
+}
+.ks-save:hover {
+  background: #225445;
+}
+.ks-layout {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: clamp(30px, 4vw, 67px);
+  align-items: center;
+}
+.ks-stage {
+  border-radius: 23px;
+  background: #12241f;
+  overflow: hidden;
+  box-shadow: 0 8px 24px #1733250d;
+}
+.ks-view {
+  padding: 20px 0;
+  display: grid;
+  place-items: center;
+  background-color: #1c302b;
+  background-image: radial-gradient(#ffffff13 0.9px, transparent 1.1px);
+  background-size: 15px 15px;
+}
+.ks button.ks-visual {
+  position: relative;
+  width: min(96%, clamp(265px, calc((100svh - 280px) * 0.5625), 354px));
+  aspect-ratio: 9/16;
+  background: #172721;
+  overflow: hidden;
+  border-radius: 9px;
+  box-shadow: 0 4px 22px #071e195e;
+}
+.ks-visual > * {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+}
+.ks-hidden {
+  visibility: hidden;
+}
+.ks-bar {
+  padding: 13px 22px 16px;
+  color: white;
+}
+.ks-bar input {
+  display: block;
+  margin: 0;
+  width: 100%;
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  height: 16px;
+}
+.ks-bar input::-webkit-slider-runnable-track {
+  background: linear-gradient(to right, #ff7247 var(--timeline), #496059 var(--timeline));
+  height: 5px;
+  border-radius: 8px;
+}
+.ks-bar input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 13px;
+  height: 13px;
+  margin-top: -4px;
+  background: #ff7547;
+  border-radius: 50%;
+}
+.ks-bar input::-moz-range-track {
+  background: linear-gradient(to right, #ff7247 var(--timeline), #496059 var(--timeline));
+  height: 5px;
+  border-radius: 8px;
+}
+.ks-bar input::-moz-range-thumb {
+  background: #ff7547;
+  border: 0;
+  width: 13px;
+  height: 13px;
+}
+.ks-keys {
+  gap: 8px;
+  margin-top: 8px;
+}
+.ks button.ks-icon {
+  width: 33px;
+  height: 33px;
+  border-radius: 50%;
+}
+.ks button.ks-play {
+  background: #f1f5e9;
+  color: #163d2c;
+  margin-right: 6px;
+  width: 37px;
+  height: 37px;
+}
+.ks button.ks-icon:hover:not(:disabled) {
+  background: #ef623c;
+  color: white;
+}
+.ks-clock,
+.ks-row span,
+.ks-item time {
+  font-variant-numeric: tabular-nums;
+}
+.ks-clock {
+  font-size: 14px;
+  flex: 1;
+  padding-left: 6px;
+  font-weight: 600;
+}
+.ks-clock span {
+  color: #b0c0b9;
+  font-weight: 400;
+}
+.ks-kicker {
+  color: #b04521;
+  font-size: 12px;
+  letter-spacing: 1.8px;
+  font-weight: 750;
+  text-transform: uppercase;
+}
+.ks h1 {
+  font-size: clamp(31px, 3.35vw, 43px);
+  line-height: 1.14;
+  letter-spacing: -0.048em;
+  margin: 8px 0 10px;
+  font-weight: 800;
+}
+.ks-info {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+}
+.ks-info span {
+  color: #9aaba1;
+  margin: 0 6px;
+}
+.ks-switch {
+  display: flex;
+  gap: 5px;
+  border-radius: 13px;
+  background: #e9ede5;
+  padding: 5px;
+  margin: 24px 0 26px;
+}
+.ks-switch button {
+  flex: 1;
+  gap: 8px;
+  border-radius: 9px;
+  font-size: 14px;
+  line-height: 42px;
+  font-weight: 650;
+  color: #4b6156;
+}
+.ks-switch button[aria-pressed='true'] {
+  box-shadow: 0 1px 5px #13372c20;
+  background: white;
+  color: #12523f;
+}
+.ks-row {
+  justify-content: space-between;
+  margin: 0 0 10px;
+}
+.ks h2 {
+  font-size: 20px;
+  letter-spacing: -0.6px;
+  margin: 0;
+}
+.ks-row span,
+.ks-item time {
+  font-size: 13px;
+  color: var(--muted);
+}
+.ks-list {
+  display: grid;
+  gap: 6px;
+}
+.ks button.ks-item {
+  border-radius: 13px;
+  gap: 15px;
+  text-align: left;
+  justify-content: flex-start;
+  padding: 8px 14px 8px 8px;
+  border: 1.5px solid transparent;
+}
+.ks button.ks-item[aria-current='step'] {
+  background: #e0f0e5;
+  color: #195437;
+  border-color: #85ac94;
+}
+.ks button.ks-item:hover {
+  background: #e9eee7;
+}
+.ks-item img {
+  border-radius: 8px;
+  object-fit: cover;
+}
+.ks-item strong {
+  flex: 1;
+  font-size: 15px;
+  letter-spacing: -0.2px;
+}
+.ks-note {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--muted);
+  margin: 17px 0 0;
+  border-top: 1px solid var(--edge);
+  padding-top: 14px;
+}
+@media (max-width: 770px) {
+  .ks {
+    padding: 0 16px 28px;
+  }
+  .ks-top,
+  .ks-layout {
+    max-width: 490px;
+  }
+  .ks-top {
+    height: 68px;
+    margin-bottom: 18px;
+  }
+  .ks-brand {
+    font-size: 19px;
+    gap: 4px;
+  }
+  .ks-brand img {
+    width: 30px;
+  }
+  .ks-save {
+    font-size: 13px;
+    padding: 10px 13px;
+  }
+  .ks-layout {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .ks-inspector {
+    display: contents;
+  }
+  .ks-kicker {
+    display: none;
+  }
+  .ks h1 {
+    order: -3;
+    font-size: 30px;
+    margin: 0 0 4px;
+  }
+  .ks-info {
+    order: -2;
+    font-size: 14px;
+  }
+  .ks-switch {
+    order: -1;
+    margin: 14px 0;
+  }
+  .ks button.ks-visual {
+    width: min(98%, clamp(185px, calc((100svh - 345px) * 0.5625), 320px));
+  }
+  .ks-view {
+    padding: 12px 0;
+  }
+  .ks-stage {
+    border-radius: 16px;
+    margin-bottom: 20px;
+  }
+  .ks-bar {
+    padding: 10px 14px;
+  }
+  .ks-keys {
+    gap: 4px;
+  }
+  .ks-clock {
+    font-size: 13px;
+  }
+  .ks button.ks-item {
+    gap: 10px;
+  }
+}

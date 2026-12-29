@@ -1,0 +1,23 @@
+{
+  "title": "Beli Bakso Bawa Baskom Raksasa",
+  "visual_style": "human_realistic",
+  "narrative_raw": "Sore itu, Sari dan Jaka mendatangi gerobak bakso. Sari hanya minta Jaka membawa mangkuk, tetapi Jaka datang membawa baskom raksasa. Penjual bakso pun bingung.",
+  "characters": [
+    {"id": "GLOBAL_SARI_UUID", "name": "Sari", "age": 28, "gender": "perempuan", "voice_profile_id": "F1", "pitch": 1.02, "speed": 1.0},
+    {"id": "GLOBAL_JAKA_UUID", "name": "Jaka", "age": 32, "gender": "laki-laki", "voice_profile_id": "M2"},
+    {"id": "GLOBAL_PENJUAL_UUID", "name": "Penjual Bakso", "age": 56, "gender": "laki-laki", "voice_profile_id": "M1"}
+  ],
+  "narrator_voice": "F2",
+  "bgm": true,
+  "title_mode": "hook",
+  "illustration_mode": "global_reference",
+  "illustrations": ["backend/public/demo/v62/v62-uji-a-kuahnya-mana-poster.png"],
+  "scenes": [
+    {"scene_order": 1, "duration_sec": 9.0, "action_emotion": "tersenyum ramah", "character_ids": ["Sari", "Jaka", "Penjual Bakso"],
+     "narration_text": "Narator: Sore itu, Sari dan Jaka datang ke gerobak bakso di pinggir kampung. Sari: \"Jak, mangkuknya sudah dibawa?\" Jaka: \"Sudah dong! Biar banyak kuahnya.\""},
+    {"scene_order": 2, "duration_sec": 5.0, "action_emotion": "kaget", "character_ids": ["Sari", "Jaka"],
+     "narration_text": "Sari: \"(di depan gerobak bakso) Astaga, Jaka! Itu baskom buat nyuci baju!\""},
+    {"scene_order": 3, "duration_sec": 7.5, "action_emotion": "bingung", "character_ids": ["Sari", "Jaka", "Penjual Bakso"],
+     "narration_text": "Penjual Bakso: \"Mas, mau beli bakso atau pindahan gerobak?\" Jaka: \"Loh, katanya boleh bawa wadah sendiri, Pak?\""}
+  ]
+}

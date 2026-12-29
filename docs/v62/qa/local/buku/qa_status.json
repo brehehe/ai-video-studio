@@ -1,0 +1,99 @@
+{
+ "version": "6.2",
+ "status": "LOLOS_TEKNIS",
+ "ok": true,
+ "checks": [
+  {
+   "id": "video_codec",
+   "ok": true,
+   "detail": "h264 yuv420p"
+  },
+  {
+   "id": "resolution",
+   "ok": true,
+   "detail": "720x1280"
+  },
+  {
+   "id": "fps_native",
+   "ok": true,
+   "detail": "30 fps, avg_frame_rate 30/1"
+  },
+  {
+   "id": "frame_count",
+   "ok": true,
+   "detail": "900 frame"
+  },
+  {
+   "id": "audio_stream",
+   "ok": true,
+   "detail": "aac 48000 Hz stereo, durasi selaras <=100 ms"
+  },
+  {
+   "id": "audio_decode",
+   "ok": true,
+   "detail": "MP4 audio didekode tanpa galat"
+  },
+  {
+   "id": "loudness",
+   "ok": true,
+   "detail": "I=-16.1 LUFS, TP=-3.7 dBTP (target -16 +/-2 LU, TP <= -1)"
+  },
+  {
+   "id": "speech_stems",
+   "ok": true,
+   "detail": "8 baris ucapan, seluruh WAV ada & tidak senyap"
+  },
+  {
+   "id": "captions",
+   "ok": true,
+   "detail": "16 caption per frasa, burn=True, SRT tersedia"
+  },
+  {
+   "id": "caption_word_range",
+   "ok": true,
+   "detail": "semua 2-5 kata"
+  },
+  {
+   "id": "title_hook",
+   "ok": true,
+   "detail": "title_mode=hook, overlay=True"
+  },
+  {
+   "id": "no_extra_text_overlay",
+   "ok": true,
+   "detail": "callout nonaktif (tanpa label adegan/watermark)"
+  },
+  {
+   "id": "digital_silence_review",
+   "ok": true,
+   "detail": "tidak ada jeda < -45 dB >= 1,2 dtk"
+  },
+  {
+   "id": "lip_sync",
+   "ok": true,
+   "detail": "pendekatan amplitudo RMS (bukan viseme); perlu tinjauan visual"
+  },
+  {
+   "id": "property_contact",
+   "ok": true,
+   "detail": "kontak properti dihitung dari waktu aksi; perlu tinjauan visual"
+  }
+ ],
+ "measured": {
+  "lufs_i": -16.1,
+  "true_peak_dbtp": -3.7,
+  "frames": 900,
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "captions": 16,
+  "speech_lines": 8
+ },
+ "limits": "LOLOS_TEKNIS hanya berarti profil angka terpenuhi. Angka tidak membuktikan jumlah penutur, kata lengkap, kualitas gerak, kecocokan bibir, atau kelayakan tayang. Dengarkan dan tonton.",
+ "pending_review": [
+  "tonton ulang MP4 720p di layar ponsel",
+  "dengarkan dialog & efek lewat speaker/headphone (status: menunggu tinjauan dengar)",
+  "periksa kontak tetes 8,10 dtk & serah properti secara visual"
+ ],
+ "generated_at": "2026-12-27T09:14:30+0700"
+}

@@ -1,0 +1,95 @@
+{
+ "version": "NONU Studio v2.0",
+ "generated_at": "2026-12-28",
+ "tests": {
+  "python": {
+   "total": 74,
+   "ok": 74
+  },
+  "php": {
+   "passed": 25,
+   "assertions": 287,
+   "skipped": 20,
+   "total": 45
+  },
+  "npm_build": "ok"
+ },
+ "demo_queue": {
+  "project_id": "01a2ba97-bf55-7726-9b0f-eeaf6d1735d5",
+  "title": "Bakso Sore di Kampung",
+  "visual_style": "3d_cartoon",
+  "frames": 441,
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "duration_ms": 14700,
+  "loudness": {
+   "integrated_lufs": -16.73,
+   "true_peak_dbtp": -4.44
+  },
+  "cek_status": "LOLOS_TEKNIS",
+  "qa_status": "LOLOS_TEKNIS",
+  "speakers": [
+   "narrator M2",
+   "Sari F1",
+   "Penjual Bakso Keliling M1"
+  ],
+  "illustration_analysis": {
+   "light": "sore",
+   "mood": "sore hangat",
+   "horizon_ratio": 0.672,
+   "subject_side": "center",
+   "palette": {
+    "sky": "FFB45F",
+    "ground": "F4E08E",
+    "far": "E9B46B",
+    "grass": "F4E08E"
+   }
+  },
+  "bgm": "music_stem.wav (mode soft, music_bed)",
+  "sfx": true,
+  "music_rms_dbfs": -37.45,
+  "public_files": [
+   "public/demo/nonu-v2/nonu-v2-bakso-sore.mp4",
+   "public/demo/nonu-v2/nonu-v2-bakso-sore-poster.png",
+   "public/demo/nonu-v2/nonu-v2-bakso-sore.srt",
+   "public/demo/nonu-v2/nonu-v2-bakso-sore-bundle.zip"
+  ],
+  "qa_dir": "docs/v2/qa/"
+ },
+ "human_style_cli": {
+  "style": "human_realistic",
+  "height": 540,
+  "frames": 535,
+  "fps": 30,
+  "qa_status": "LOLOS_TEKNIS",
+  "lufs": -16.0,
+  "true_peak": -5.2,
+  "file": "docs/v2/qa/nonu-v2-human-540p.mp4"
+ },
+ "character_library": {
+  "global_seed": [
+   "Sari",
+   "Jaka",
+   "Penjual Bakso",
+   "Dika",
+   "Bu Guru"
+  ],
+  "saved_via_api": [
+   "Penjual Bakso Keliling"
+  ]
+ },
+ "limits": [
+  "lip-sync pendekatan amplitudo RMS",
+  "gaya human_realistic semi-realistis prosedural",
+  "analisis ilustrasi lokal berbasis palet/tepi (bukan semantic segmentation/depth neural)",
+  "KAGGLE_ENABLED=false default; payload Kaggle disiapkan untuk Fase 2",
+  "LOLOS_TEKNIS tidak menggantikan tinjauan dengar/tonton manusia"
+ ],
+ "db_recovery": {
+  "reconstructed_projects": 9,
+  "owner_recreated": true,
+  "sessions_invalidated": true,
+  "note": "insiden migrate:fresh manual saat pengujian; dipulihkan dari storage; .env.testing ditambahkan"
+ }
+}

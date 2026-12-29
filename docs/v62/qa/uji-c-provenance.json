@@ -1,0 +1,133 @@
+{
+ "version": "6.2",
+ "schema": "studio62",
+ "engine": "v6.2",
+ "created_at": "2026-12-27T08:25:59+0700",
+ "project": {
+  "title": "BAYANGAN BERPINDAH?",
+  "title_mode": "hook",
+  "idea": "Buat video edukasi 20 detik tentang mengapa bayangan pohon berubah arah dari pagi ke sore, dengan satu narator Indonesia dan demonstrasi di halaman rumah.",
+  "genre": "edukasi",
+  "ratio": "9:16",
+  "fps": 30,
+  "duration_ms": 20000,
+  "narrator_id": "M2",
+  "narration": "single_narrator"
+ },
+ "planner": {
+  "mode": "pattern",
+  "model": "pattern-v1",
+  "template": "bayangan"
+ },
+ "seed": 866472,
+ "assets": {
+  "cast": [],
+  "sets": [
+   "halaman"
+  ],
+  "props": [
+   "bayangan",
+   "matahari",
+   "pohon"
+  ],
+  "cameras": [
+   "halaman"
+  ],
+  "voices": [
+   "Supertonic 3 M2"
+  ]
+ },
+ "speech": {
+  "lines": 5,
+  "captions": 13,
+  "engine_order": [
+   "supertonic",
+   "piper",
+   "espeak"
+  ],
+  "failed_engines": {},
+  "lipsync": "rms_envelope_approx"
+ },
+ "runtime": {
+  "python": "3.12.3",
+  "platform": "Linux-6.8.0-155-generic-x86_64-with-glibc2.39",
+  "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "ffprobe": "ffprobe version 6.1.1-3ubuntu5 Copyright (c) 2007-2023 the FFmpeg developers"
+ },
+ "constraints": {
+  "cpu_only": true,
+  "no_paid_api": true,
+  "no_network_during_render": true,
+  "no_watermark": true,
+  "scene_labels": false,
+  "title_overlay": true,
+  "callouts": false
+ },
+ "files": {
+  "plan.json": {
+   "sha256": "00b402b964a27df5e8bca810c75d2cc6ad42b1cf251be0022392ae9108eca636",
+   "bytes": 7872
+  },
+  "voice.json": {
+   "sha256": "9c234ec6777cc9258b4ecf9e2e3bb18f387966d80f27748ebe101bd51358a90f",
+   "bytes": 13323
+  },
+  "teks.srt": {
+   "sha256": "1d4415547089c8fb14008ebfd3d97c7d5d505f47265ad2c3e5c621b55cf323d7",
+   "bytes": 738
+  },
+  "title.ass": {
+   "sha256": "cbb7d664ee2166bcea46421278f5a9be5a57a0242274ad8feaf7cf3d00e161c8",
+   "bytes": 773
+  },
+  "subs.ass": {
+   "sha256": "b16dad0927f87a020e98e81a810cbe88b1b6ba84a9eaef4fa2a3be9010dbd049",
+   "bytes": 2273
+  },
+  "audio.wav": {
+   "sha256": "75207a0b08a493c90fbb565cac90741fcc56b423a4c2d88a5be219c9b31dcdbd",
+   "bytes": 1920044
+  },
+  "dialog_stem.wav": {
+   "sha256": "d577b6f7e1103d6e0564ad6fa3b32e0b8190519fecfb4e186efd6df9b42e5945",
+   "bytes": 1920044
+  },
+  "narrator_stem.wav": {
+   "sha256": "d577b6f7e1103d6e0564ad6fa3b32e0b8190519fecfb4e186efd6df9b42e5945",
+   "bytes": 1920044
+  },
+  "actor_stem.wav": {
+   "sha256": "d85c8af3ff68fa7dec3d39d1b430293752de59f30da354b7ab30ea2be6c1c5f5",
+   "bytes": 1920044
+  },
+  "sfx_stem.wav": {
+   "sha256": "d85c8af3ff68fa7dec3d39d1b430293752de59f30da354b7ab30ea2be6c1c5f5",
+   "bytes": 1920044
+  },
+  "ambience_stem.wav": {
+   "sha256": "19dcdd711a1212dfee4d169d8edc95b7cefc646ec4eb43e551c7f0cfb033a853",
+   "bytes": 1920044
+  },
+  "video.mp4": {
+   "sha256": "bec1165f2ea9ca20b9a9b34ba1c406ffe641aff6f89c3b15a9ca5f2817ad4f2a",
+   "bytes": 1808086
+  },
+  "poster.png": {
+   "sha256": "8e02ba448ad758127e75e7d17a74299bc4f4efeef9dd6a98a4d5914d2e45ee9b",
+   "bytes": 338980
+  },
+  "mix_report.json": {
+   "sha256": "6898c4d7821094738ce06fd8af57fe7818569fbd6d07bae2352ea4aacbefe710",
+   "bytes": 4797
+  },
+  "render_report.json": {
+   "sha256": "a1eee1941aabdf7d3fd807479f0284e1bc323a7cfee93d7e2c6f2d7fab448fce",
+   "bytes": 1461
+  }
+ },
+ "overlays": {
+  "title": true,
+  "subtitle_burn": true,
+  "callout_burn": false
+ }
+}

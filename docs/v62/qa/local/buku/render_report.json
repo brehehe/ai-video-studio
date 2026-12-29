@@ -1,0 +1,114 @@
+{
+ "version": "6.2",
+ "engine": "v6.2",
+ "frames": 900,
+ "fps": 30,
+ "width": 720,
+ "height": 1280,
+ "duration_ms": 30000,
+ "bounds": [
+  0,
+  113,
+  225,
+  338,
+  450,
+  563,
+  675,
+  788,
+  900
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "start_ms": 0,
+   "ms": 3750,
+   "start_frame": 0,
+   "end_exclusive": 113,
+   "camera": "dekat",
+   "set": "kelas"
+  },
+  {
+   "id": "s2",
+   "start_ms": 3750,
+   "ms": 3750,
+   "start_frame": 113,
+   "end_exclusive": 225,
+   "camera": "dekat",
+   "set": "kelas"
+  },
+  {
+   "id": "s3",
+   "start_ms": 7500,
+   "ms": 3750,
+   "start_frame": 225,
+   "end_exclusive": 338,
+   "camera": "detail_benda",
+   "set": "kelas"
+  },
+  {
+   "id": "s4",
+   "start_ms": 11250,
+   "ms": 3750,
+   "start_frame": 338,
+   "end_exclusive": 450,
+   "camera": "dekat",
+   "set": "kelas"
+  },
+  {
+   "id": "s5",
+   "start_ms": 15000,
+   "ms": 3750,
+   "start_frame": 450,
+   "end_exclusive": 563,
+   "camera": "gerak_mendekat",
+   "set": "kelas"
+  },
+  {
+   "id": "s6",
+   "start_ms": 18750,
+   "ms": 3750,
+   "start_frame": 563,
+   "end_exclusive": 675,
+   "camera": "dekat",
+   "set": "kelas"
+  },
+  {
+   "id": "s7",
+   "start_ms": 22500,
+   "ms": 3750,
+   "start_frame": 675,
+   "end_exclusive": 788,
+   "camera": "gerak_mendekat",
+   "set": "kelas"
+  },
+  {
+   "id": "s8",
+   "start_ms": 26250,
+   "ms": 3750,
+   "start_frame": 788,
+   "end_exclusive": 900,
+   "camera": "dekat",
+   "set": "kelas"
+  }
+ ],
+ "height_arg": 1280,
+ "aa": 1,
+ "render_seconds": 154.86,
+ "rendered_chunks": 32,
+ "reused": false,
+ "resumed": true,
+ "chunk": 36,
+ "engine_bin_sha256": "b9c58a66bfcc1724fc7ca56ac430ba6617d7d716c6db2c3d12a5cedc5dada396",
+ "generated_at": "2026-12-27T09:14:30+0700",
+ "encoder": {
+  "video": "libx264 crf=19 preset=veryfast pix_fmt=yuv420p",
+  "audio": "aac 160k 48000 stereo",
+  "container": "mp4 faststart"
+ },
+ "overlays": {
+  "title": true,
+  "subtitle_burn": true,
+  "callouts": false,
+  "captions": 16
+ }
+}

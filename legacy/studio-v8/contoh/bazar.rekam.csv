@@ -1,0 +1,11 @@
+﻿shot,cue,jalur,suara,profil,masuk,keluar,teks,cara_baca,wav_target,status
+S01,S01_narator_01,VO,narator,narator_id_01,"00:00:00,083","00:00:02,958",Dua loket. Kok yang dipakai cuma satu?,"Penasaran, tahan sebentar setelah “loket”, naik tipis di “satu”.",S01_narator_01.wav,planned
+S02,S02_narator_01,VO,narator,narator_id_01,"00:00:03,125","00:00:05,833","Kiri, delapan anak. Kanan… kosong.","Lebih tenang, turunkan “kosong”, hindari suara iklan.",S02_narator_01.wav,planned
+S03,S03_sari_01,DX,sari,sari_id_01,"00:00:06,250","00:00:08,833","Rak, itu ada yang jaga, lho.","Pelan kepada Raka, tekankan “jaga” seperti sebuah petunjuk.",S03_sari_01.wav,planned
+S04,S04_raka_01,DX,raka,raka_id_01,"00:00:09,250","00:00:11,625","Tapi, Pak… kok tutup?","Ragu dulu, alihkan suara dari Sari ke penjaga.",S04_raka_01.wav,planned
+S05,S05_pak_rt_01,DX,pak_rt,pak_rt_id_01,"00:00:12,375","00:00:15,542","Lho, dari sini tulisannya buka.","Sungguh-sungguh bingung, tekan “sini”. Beri ruang untuk senyum.",S05_pak_rt_01.wav,planned
+S06,S06_raka_01,DX,raka,raka_id_01,"00:00:16,333","00:00:18,625","Pak, coba putar papannya!",Nada berubah dari ragu menjadi yakin. Tekankan “putar”.,S06_raka_01.wav,planned
+S08,S08_bu_lina_01,DX,bu_lina,bu_lina_id_01,"00:00:21,250","00:00:23,583","Empat orang ke kanan, ya.","Panggilan ramah yang menjangkau ujung barisan, jelas di “empat”.",S08_bu_lina_01.wav,planned
+S09,S09_raka_01,DX,raka,raka_id_01,"00:00:24,250","00:00:26,292","Silakan, duluan aja!","Cepat, tulus, sedikit tersenyum. Sisakan waktu untuk melihat hasil.",S09_raka_01.wav,planned
+S10,S10_raka_01,DX,raka,raka_id_01,"00:00:28,417","00:00:30,875","Lho, kok aku paling belakang?",Tarik napas pendek. Pertanyaan tulus dengan akhir mengecil.,S10_raka_01.wav,planned
+S11,S11_sari_01,DX,sari,sari_id_01,"00:00:31,208","00:00:33,917","Tadi siapa yang bilang, “duluan aja”?","Menahan tawa, lambat pada kutipan, lalu diam.",S11_sari_01.wav,planned

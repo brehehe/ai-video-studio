@@ -1,0 +1,51 @@
+1
+00:00:00,280 --> 00:00:01,985
+Kenapa bayangan pohon bisa berpindah?
+
+2
+00:00:02,860 --> 00:00:03,450
+Pagi hari,
+
+3
+00:00:03,450 --> 00:00:04,893
+matahari rendah di timur.
+
+4
+00:00:04,893 --> 00:00:06,860
+Bayangan pohon memanjang ke barat.
+
+5
+00:00:07,160 --> 00:00:07,809
+Siang hari,
+
+6
+00:00:07,809 --> 00:00:09,173
+matahari tinggi di atas.
+
+7
+00:00:09,173 --> 00:00:10,342
+Bayangan jadi pendek
+
+8
+00:00:10,342 --> 00:00:11,186
+di dekat pohon.
+
+9
+00:00:11,460 --> 00:00:12,127
+Sore hari,
+
+10
+00:00:12,127 --> 00:00:13,683
+matahari turun di barat.
+
+11
+00:00:13,683 --> 00:00:15,534
+Bayangan memanjang ke timur.
+
+12
+00:00:16,130 --> 00:00:17,999
+Jadi, bayangan berpindah karena
+
+13
+00:00:17,999 --> 00:00:19,467
+posisi matahari berubah.

@@ -1,0 +1,929 @@
+{
+ "version": "6.2",
+ "schema": "studio62",
+ "title": "POHON DUIT AYAH",
+ "title_mode": "hook",
+ "style": "kampung_3d",
+ "style_id": "kampung_3d",
+ "ratio": "9:16",
+ "width": 720,
+ "height": 1280,
+ "fps": 30,
+ "seed": 62,
+ "duration_ms": 30000,
+ "target_ms": 30000,
+ "idea": "Ayah Menanam Uang",
+ "premise": "Ayah Menanam Uang",
+ "genre": "komedi",
+ "narrator_id": "M2",
+ "narration": "hybrid",
+ "captions": "burned_and_srt",
+ "speaker_consistency": true,
+ "audio_required": true,
+ "camera": "story_driven",
+ "missing_assets": [],
+ "options": {
+  "duration_seconds": 30,
+  "ratio": "9:16",
+  "fps": 30,
+  "title_mode": "hook",
+  "callouts": false
+ },
+ "planner": {
+  "mode": "ollama_local",
+  "model": "qwen3:1.7b",
+  "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+  "seed": 62,
+  "profile": "cpu",
+  "prompt_version": "studio62-local-1",
+  "calls": [
+   {
+    "stage": "B1",
+    "retry": 0,
+    "seconds": 7.04,
+    "tokens": 44,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.01",
+    "retry": 0,
+    "seconds": 8.82,
+    "tokens": 37,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.02",
+    "retry": 0,
+    "seconds": 8.15,
+    "tokens": 35,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.03",
+    "retry": 0,
+    "seconds": 8.36,
+    "tokens": 38,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.04",
+    "retry": 0,
+    "seconds": 7.67,
+    "tokens": 36,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.05",
+    "retry": 0,
+    "seconds": 5.69,
+    "tokens": 38,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.06",
+    "retry": 0,
+    "seconds": 5.63,
+    "tokens": 37,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.07",
+    "retry": 0,
+    "seconds": 5.56,
+    "tokens": 37,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.08",
+    "retry": 0,
+    "seconds": 6.1,
+    "tokens": 39,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.09",
+    "retry": 0,
+    "seconds": 7.01,
+    "tokens": 43,
+    "size_vram": 0
+   }
+  ],
+  "revisions": 0,
+  "outline": {
+   "judul": "POHON DUIT AYAH",
+   "akhir": "Bunga bank bukan bunga pot",
+   "waktu": "siang"
+  },
+  "strategy": "uang"
+ },
+ "narrator": {
+  "voice": "M2",
+  "pitch": 1.0,
+  "speed": 1.0
+ },
+ "cast": [
+  {
+   "label": "Ayah",
+   "rig": "dewasa",
+   "shirt": "157F78",
+   "pants": "243952",
+   "hair": "jambul",
+   "hair_color": "322138",
+   "face": "kumis",
+   "voice": "M3",
+   "pitch": 0.98,
+   "speed": 1,
+   "id": "ayah"
+  },
+  {
+   "label": "Sari",
+   "rig": "anak",
+   "shirt": "2F7FC1",
+   "pants": "6E3550",
+   "hair": "kuncir",
+   "hair_color": "241D1C",
+   "voice": "F3",
+   "pitch": 1.12,
+   "speed": 1.05,
+   "id": "sari"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "ms": 3333,
+   "set": "kebun",
+   "light": "siang",
+   "cast": [
+    "ayah",
+    "sari"
+   ],
+   "props": [
+    "pot",
+    "uang",
+    "tunas"
+   ],
+   "camera": "dekat",
+   "actions": [
+    {
+     "who": "ayah",
+     "verb": "mengangguk",
+     "target": null,
+     "start_ms": 167,
+     "end_ms": 2866
+    },
+    {
+     "who": "sari",
+     "verb": "angkat_brow",
+     "target": null,
+     "start_ms": 1400,
+     "end_ms": 3233
+    }
+   ],
+   "speech": [
+    {
+     "id": "s1_1",
+     "speaker": "narrator",
+     "words": "Ayah punya cara baru menabung.",
+     "text_display": "Ayah punya cara baru menabung.",
+     "text_spoken": "Ayah punya cara baru menabung.",
+     "emotion": "hangat",
+     "locked": true,
+     "wav_ref": "dialogue/s1_1.wav",
+     "measured_ms": 1507,
+     "start_ms": 200,
+     "end_ms": 1707,
+     "voice": "M2",
+     "voice_id": "M2",
+     "source": "Supertonic 3 M2",
+     "hash": "44aae126172cd82cbe4bceec7cf3eb60fa0d8590580b9c16a9a022902b3ca0ef"
+    }
+   ],
+   "sfx": [],
+   "callout": null,
+   "direction": "awal",
+   "focus": "ayah",
+   "scene_id": "scene_1",
+   "shot_id": "s1",
+   "intent": "setup",
+   "subject_ids": [
+    "ayah",
+    "sari"
+   ],
+   "framing": "dekat",
+   "look_at": "subject",
+   "start_frame": 0,
+   "end_exclusive": 100,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   }
+  },
+  {
+   "id": "s2",
+   "ms": 3334,
+   "set": "kebun",
+   "light": "siang",
+   "cast": [
+    "ayah",
+    "sari"
+   ],
+   "props": [
+    "pot",
+    "uang",
+    "tunas"
+   ],
+   "camera": "dekat",
+   "actions": [
+    {
+     "who": "sari",
+     "verb": "mengangguk",
+     "target": null,
+     "start_ms": 167,
+     "end_ms": 2867
+    },
+    {
+     "who": "ayah",
+     "verb": "mengangguk",
+     "target": null,
+     "start_ms": 1400,
+     "end_ms": 3234
+    }
+   ],
+   "speech": [
+    {
+     "id": "s2_1",
+     "speaker": "sari",
+     "words": "Ayah mau menanam apa?",
+     "text_display": "Ayah mau menanam apa?",
+     "text_spoken": "Ayah mau menanam apa?",
+     "emotion": "ceria",
+     "locked": true,
+     "wav_ref": "dialogue/s2_1.wav",
+     "measured_ms": 1309,
+     "start_ms": 200,
+     "end_ms": 1509,
+     "voice": "F3",
+     "voice_id": "F3",
+     "source": "Supertonic 3 F3",
+     "hash": "3306a7ee9a082ffd51edd9e0747761672518382493cf8b48e84e5862f14caea8"
+    }
+   ],
+   "sfx": [],
+   "callout": null,
+   "direction": "aksi dan reaksi",
+   "focus": "sari",
+   "scene_id": "scene_1",
+   "shot_id": "s2",
+   "intent": "dialogue",
+   "subject_ids": [
+    "ayah",
+    "sari"
+   ],
+   "framing": "dekat",
+   "look_at": "subject",
+   "start_frame": 100,
+   "end_exclusive": 200,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   }
+  },
+  {
+   "id": "s3",
+   "ms": 3333,
+   "set": "kebun",
+   "light": "siang",
+   "cast": [
+    "ayah",
+    "sari"
+   ],
+   "props": [
+    "pot",
+    "uang",
+    "tunas"
+   ],
+   "camera": "detail_benda",
+   "actions": [
+    {
+     "who": "ayah",
+     "verb": "mengangguk",
+     "target": null,
+     "start_ms": 167,
+     "end_ms": 2866
+    },
+    {
+     "who": "sari",
+     "verb": "angkat_brow",
+     "target": null,
+     "start_ms": 1400,
+     "end_ms": 3233
+    },
+    {
+     "who": "ayah",
+     "verb": "tanam",
+     "target": "uang",
+     "start_ms": 0,
+     "end_ms": 3333
+    }
+   ],
+   "speech": [
+    {
+     "id": "s3_1",
+     "speaker": "ayah",
+     "words": "Ayah mau menanam uang.",
+     "text_display": "Ayah mau menanam uang.",
+     "text_spoken": "Ayah mau menanam uang.",
+     "emotion": "netral",
+     "locked": true,
+     "wav_ref": "dialogue/s3_1.wav",
+     "measured_ms": 974,
+     "start_ms": 200,
+     "end_ms": 1174,
+     "voice": "M3",
+     "voice_id": "M3",
+     "source": "Supertonic 3 M3",
+     "hash": "886df493ce46c310bfdc7c2f69988d5bf609b5f3fcb1b01e853c85e2306782bc"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "koin",
+     "at_ms": 2266
+    }
+   ],
+   "callout": null,
+   "direction": "aksi dan reaksi",
+   "focus": "ayah",
+   "scene_id": "scene_2",
+   "shot_id": "s3",
+   "intent": "detail",
+   "subject_ids": [
+    "ayah",
+    "sari"
+   ],
+   "framing": "detail_benda",
+   "look_at": "subject",
+   "start_frame": 200,
+   "end_exclusive": 300,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   }
+  },
+  {
+   "id": "s4",
+   "ms": 3333,
+   "set": "kebun",
+   "light": "siang",
+   "cast": [
+    "ayah",
+    "sari"
+   ],
+   "props": [
+    "pot",
+    "uang",
+    "tunas"
+   ],
+   "camera": "dua_tokoh",
+   "actions": [
+    {
+     "who": "sari",
+     "verb": "menggeleng",
+     "target": null,
+     "start_ms": 167,
+     "end_ms": 2866
+    },
+    {
+     "who": "ayah",
+     "verb": "mengangguk",
+     "target": null,
+     "start_ms": 1400,
+     "end_ms": 3233
+    }
+   ],
+   "speech": [
+    {
+     "id": "s4_1",
+     "speaker": "sari",
+     "words": "Uang ditanam di tanah?",
+     "text_display": "Uang ditanam di tanah?",
+     "text_spoken": "Uang ditanam di tanah?",
+     "emotion": "ceria",
+     "locked": true,
+     "wav_ref": "dialogue/s4_1.wav",
+     "measured_ms": 1180,
+     "start_ms": 200,
+     "end_ms": 1380,
+     "voice": "F3",
+     "voice_id": "F3",
+     "source": "Supertonic 3 F3",
+     "hash": "8dbfaa4b6c03d045587d2ac9a48618263430767b5185e9afac299bf515c8dcf7"
+    }
+   ],
+   "sfx": [],
+   "callout": null,
+   "direction": "aksi dan reaksi",
+   "focus": "sari",
+   "scene_id": "scene_2",
+   "shot_id": "s4",
+   "intent": "dialogue",
+   "subject_ids": [
+    "ayah",
+    "sari"
+   ],
+   "framing": "dua_tokoh",
+   "look_at": "subject",
+   "start_frame": 300,
+   "end_exclusive": 400,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   }
+  },
+  {
+   "id": "s5",
+   "ms": 3334,
+   "set": "kebun",
+   "light": "siang",
+   "cast": [
+    "ayah",
+    "sari"
+   ],
+   "props": [
+    "pot",
+    "uang",
+    "tunas"
+   ],
+   "camera": "dekat",
+   "actions": [
+    {
+     "who": "ayah",
+     "verb": "menggeleng",
+     "target": null,
+     "start_ms": 167,
+     "end_ms": 2867
+    },
+    {
+     "who": "sari",
+     "verb": "angkat_brow",
+     "target": null,
+     "start_ms": 1400,
+     "end_ms": 3234
+    }
+   ],
+   "speech": [
+    {
+     "id": "s5_1",
+     "speaker": "ayah",
+     "words": "Kata orang, uang bisa berbunga.",
+     "text_display": "Kata orang, uang bisa berbunga.",
+     "text_spoken": "Kata orang, uang bisa berbunga.",
+     "emotion": "netral",
+     "locked": true,
+     "wav_ref": "dialogue/s5_1.wav",
+     "measured_ms": 1445,
+     "start_ms": 200,
+     "end_ms": 1645,
+     "voice": "M3",
+     "voice_id": "M3",
+     "source": "Supertonic 3 M3",
+     "hash": "1b85092413763e6c0bb6d0822f08a1094a6b30ee295c05e2b79d8112b7aa4121"
+    }
+   ],
+   "sfx": [],
+   "callout": null,
+   "direction": "aksi dan reaksi",
+   "focus": "ayah",
+   "scene_id": "scene_3",
+   "shot_id": "s5",
+   "intent": "dialogue",
+   "subject_ids": [
+    "ayah",
+    "sari"
+   ],
+   "framing": "dekat",
+   "look_at": "subject",
+   "start_frame": 400,
+   "end_exclusive": 500,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   }
+  },
+  {
+   "id": "s6",
+   "ms": 3333,
+   "set": "kebun",
+   "light": "siang",
+   "cast": [
+    "ayah",
+    "sari"
+   ],
+   "props": [
+    "pot",
+    "uang",
+    "tunas"
+   ],
+   "camera": "dekat",
+   "actions": [
+    {
+     "who": "sari",
+     "verb": "menggeleng",
+     "target": null,
+     "start_ms": 167,
+     "end_ms": 2866
+    },
+    {
+     "who": "ayah",
+     "verb": "mengangguk",
+     "target": null,
+     "start_ms": 1400,
+     "end_ms": 3233
+    }
+   ],
+   "speech": [
+    {
+     "id": "s6_1",
+     "speaker": "sari",
+     "words": "Bunga uang itu di bank, Yah!",
+     "text_display": "Bunga uang itu di bank, Yah!",
+     "text_spoken": "Bunga uang itu di bank, Yah!",
+     "emotion": "ceria",
+     "locked": true,
+     "wav_ref": "dialogue/s6_1.wav",
+     "measured_ms": 1469,
+     "start_ms": 200,
+     "end_ms": 1669,
+     "voice": "F3",
+     "voice_id": "F3",
+     "source": "Supertonic 3 F3",
+     "hash": "cf8b8ef36bea16616bbb0d0146cef0cefdd5c7f228f0161bc61824ad5ed60559"
+    }
+   ],
+   "sfx": [],
+   "callout": null,
+   "direction": "aksi dan reaksi",
+   "focus": "sari",
+   "scene_id": "scene_3",
+   "shot_id": "s6",
+   "intent": "dialogue",
+   "subject_ids": [
+    "ayah",
+    "sari"
+   ],
+   "framing": "dekat",
+   "look_at": "subject",
+   "start_frame": 500,
+   "end_exclusive": 600,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   }
+  },
+  {
+   "id": "s7",
+   "ms": 3333,
+   "set": "kebun",
+   "light": "siang",
+   "cast": [
+    "ayah",
+    "sari"
+   ],
+   "props": [
+    "pot",
+    "uang",
+    "tunas"
+   ],
+   "camera": "detail_benda",
+   "actions": [
+    {
+     "who": "ayah",
+     "verb": "menggeleng",
+     "target": null,
+     "start_ms": 167,
+     "end_ms": 2866
+    },
+    {
+     "who": "sari",
+     "verb": "angkat_brow",
+     "target": null,
+     "start_ms": 1400,
+     "end_ms": 3233
+    }
+   ],
+   "speech": [
+    {
+     "id": "s7_1",
+     "speaker": "ayah",
+     "words": "Tapi ini sudah tumbuh, lho!",
+     "text_display": "Tapi ini sudah tumbuh, lho!",
+     "text_spoken": "Tapi ini sudah tumbuh, lho!",
+     "emotion": "netral",
+     "locked": true,
+     "wav_ref": "dialogue/s7_1.wav",
+     "measured_ms": 1224,
+     "start_ms": 200,
+     "end_ms": 1424,
+     "voice": "M3",
+     "voice_id": "M3",
+     "source": "Supertonic 3 M3",
+     "hash": "1e08f9b12fdd90d57b9f07d937ac36ca4d79ccbb04d5122402d94ffe1e90d50b"
+    }
+   ],
+   "sfx": [],
+   "callout": null,
+   "direction": "aksi dan reaksi",
+   "focus": "ayah",
+   "scene_id": "scene_4",
+   "shot_id": "s7",
+   "intent": "detail",
+   "subject_ids": [
+    "ayah",
+    "sari"
+   ],
+   "framing": "detail_benda",
+   "look_at": "subject",
+   "start_frame": 600,
+   "end_exclusive": 700,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   }
+  },
+  {
+   "id": "s8",
+   "ms": 3334,
+   "set": "kebun",
+   "light": "siang",
+   "cast": [
+    "ayah",
+    "sari"
+   ],
+   "props": [
+    "pot",
+    "uang",
+    "tunas"
+   ],
+   "camera": "dekat",
+   "actions": [
+    {
+     "who": "sari",
+     "verb": "menggeleng",
+     "target": null,
+     "start_ms": 167,
+     "end_ms": 2867
+    },
+    {
+     "who": "ayah",
+     "verb": "mengangguk",
+     "target": null,
+     "start_ms": 1400,
+     "end_ms": 3234
+    }
+   ],
+   "speech": [
+    {
+     "id": "s8_1",
+     "speaker": "sari",
+     "words": "Itu bibit cabai punyaku!",
+     "text_display": "Itu bibit cabai punyaku!",
+     "text_spoken": "Itu bibit cabai punyaku!",
+     "emotion": "ceria",
+     "locked": true,
+     "wav_ref": "dialogue/s8_1.wav",
+     "measured_ms": 1572,
+     "start_ms": 200,
+     "end_ms": 1772,
+     "voice": "F3",
+     "voice_id": "F3",
+     "source": "Supertonic 3 F3",
+     "hash": "f9be80cc98498a9b74c476fb2e32ab8af4128657e703199eab20dc4daee26f15"
+    }
+   ],
+   "sfx": [],
+   "callout": null,
+   "direction": "aksi dan reaksi",
+   "focus": "sari",
+   "scene_id": "scene_4",
+   "shot_id": "s8",
+   "intent": "dialogue",
+   "subject_ids": [
+    "ayah",
+    "sari"
+   ],
+   "framing": "dekat",
+   "look_at": "subject",
+   "start_frame": 700,
+   "end_exclusive": 800,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   }
+  },
+  {
+   "id": "s9",
+   "ms": 3333,
+   "set": "kebun",
+   "light": "siang",
+   "cast": [
+    "ayah",
+    "sari"
+   ],
+   "props": [
+    "pot",
+    "uang",
+    "tunas"
+   ],
+   "camera": "dua_tokoh",
+   "actions": [
+    {
+     "who": "ayah",
+     "verb": "tepuk_dahi",
+     "target": null,
+     "start_ms": 167,
+     "end_ms": 2866
+    },
+    {
+     "who": "sari",
+     "verb": "angkat_brow",
+     "target": null,
+     "start_ms": 1400,
+     "end_ms": 3233
+    }
+   ],
+   "speech": [
+    {
+     "id": "s9_1",
+     "speaker": "ayah",
+     "words": "Pantas, tabungan Ayah pedas sekali!",
+     "text_display": "Pantas, tabungan Ayah pedas sekali!",
+     "text_spoken": "Pantas, tabungan Ayah pedas sekali!",
+     "emotion": "netral",
+     "locked": true,
+     "wav_ref": "dialogue/s9_1.wav",
+     "measured_ms": 1729,
+     "start_ms": 200,
+     "end_ms": 1929,
+     "voice": "M3",
+     "voice_id": "M3",
+     "source": "Supertonic 3 M3",
+     "hash": "ce9a66a4b9ca7dabbea23fecb34a6c533ebb337a9bca33cb1ce8ef9a9652c1ee"
+    }
+   ],
+   "sfx": [],
+   "callout": null,
+   "direction": "balasan lucu",
+   "focus": "ayah",
+   "scene_id": "scene_5",
+   "shot_id": "s9",
+   "intent": "dialogue",
+   "subject_ids": [
+    "ayah",
+    "sari"
+   ],
+   "framing": "dua_tokoh",
+   "look_at": "subject",
+   "start_frame": 800,
+   "end_exclusive": 900,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   }
+  }
+ ],
+ "voice": {
+  "sample_rate": 48000,
+  "lines": 9,
+  "sources": [
+   "Supertonic 3 F3",
+   "Supertonic 3 M2",
+   "Supertonic 3 M3"
+  ],
+  "captions": 11,
+  "version": "6.2",
+  "lipsync": "rms_envelope_approx",
+  "engine_order": [
+   "supertonic",
+   "piper",
+   "espeak"
+  ]
+ }
+}

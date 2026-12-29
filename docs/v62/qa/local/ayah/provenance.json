@@ -1,0 +1,238 @@
+{
+ "version": "6.2",
+ "schema": "studio62",
+ "engine": "v6.2",
+ "created_at": "2026-12-27T08:45:19+0700",
+ "project": {
+  "title": "POHON DUIT AYAH",
+  "title_mode": "hook",
+  "idea": "Ayah Menanam Uang",
+  "genre": "komedi",
+  "ratio": "9:16",
+  "fps": 30,
+  "duration_ms": 30000,
+  "narrator_id": "M2",
+  "narration": "hybrid"
+ },
+ "planner": {
+  "mode": "ollama_local",
+  "model": "qwen3:1.7b",
+  "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+  "seed": 62,
+  "profile": "cpu",
+  "prompt_version": "studio62-local-1",
+  "calls": [
+   {
+    "stage": "B1",
+    "retry": 0,
+    "seconds": 7.04,
+    "tokens": 44,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.01",
+    "retry": 0,
+    "seconds": 8.82,
+    "tokens": 37,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.02",
+    "retry": 0,
+    "seconds": 8.15,
+    "tokens": 35,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.03",
+    "retry": 0,
+    "seconds": 8.36,
+    "tokens": 38,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.04",
+    "retry": 0,
+    "seconds": 7.67,
+    "tokens": 36,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.05",
+    "retry": 0,
+    "seconds": 5.69,
+    "tokens": 38,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.06",
+    "retry": 0,
+    "seconds": 5.63,
+    "tokens": 37,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.07",
+    "retry": 0,
+    "seconds": 5.56,
+    "tokens": 37,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.08",
+    "retry": 0,
+    "seconds": 6.1,
+    "tokens": 39,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.09",
+    "retry": 0,
+    "seconds": 7.01,
+    "tokens": 43,
+    "size_vram": 0
+   }
+  ],
+  "revisions": 0,
+  "outline": {
+   "judul": "POHON DUIT AYAH",
+   "akhir": "Bunga bank bukan bunga pot",
+   "waktu": "siang"
+  },
+  "strategy": "uang"
+ },
+ "seed": 62,
+ "assets": {
+  "cast": [
+   {
+    "id": "ayah",
+    "rig": "dewasa",
+    "shirt": "157F78",
+    "pants": "243952",
+    "voice": "M3",
+    "apron": null,
+    "face": "kumis"
+   },
+   {
+    "id": "sari",
+    "rig": "anak",
+    "shirt": "2F7FC1",
+    "pants": "6E3550",
+    "voice": "F3",
+    "apron": null,
+    "face": null
+   }
+  ],
+  "sets": [
+   "kebun"
+  ],
+  "props": [
+   "pot",
+   "tunas",
+   "uang"
+  ],
+  "cameras": [
+   "dekat",
+   "detail_benda",
+   "dua_tokoh"
+  ],
+  "voices": [
+   "Supertonic 3 F3",
+   "Supertonic 3 M2",
+   "Supertonic 3 M3"
+  ]
+ },
+ "speech": {
+  "lines": 9,
+  "captions": 11,
+  "engine_order": [
+   "supertonic",
+   "piper",
+   "espeak"
+  ],
+  "failed_engines": {},
+  "lipsync": "rms_envelope_approx"
+ },
+ "runtime": {
+  "python": "3.12.3",
+  "platform": "Linux-6.8.0-155-generic-x86_64-with-glibc2.39",
+  "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "ffprobe": "ffprobe version 6.1.1-3ubuntu5 Copyright (c) 2007-2023 the FFmpeg developers"
+ },
+ "constraints": {
+  "cpu_only": true,
+  "no_paid_api": true,
+  "no_network_during_render": true,
+  "no_watermark": true,
+  "scene_labels": false,
+  "title_overlay": true,
+  "callouts": false
+ },
+ "files": {
+  "plan.json": {
+   "sha256": "a866ba4f7dbbc18aa67860fe7482bae4c541cd4ba7612cffa5bea56bcc6a95f7",
+   "bytes": 16792
+  },
+  "voice.json": {
+   "sha256": "d432da1e1f08b645dcd996855a39fa2ace1a43a21f2ca060221d32e47eb1ca4f",
+   "bytes": 17480
+  },
+  "teks.srt": {
+   "sha256": "9d46ad28e271242aa2872fc3a555d6cef1fcf4536d04f3e1551b174301cfeedc",
+   "bytes": 613
+  },
+  "title.ass": {
+   "sha256": "0963e6d94acd21324f47cdb98ae599147a3e75ea54ff7c56b3b40cca03228698",
+   "bytes": 769
+  },
+  "subs.ass": {
+   "sha256": "38f2c2d17e71c4611b84e26e7864e29e4a50fb8b09d6099329d6992d32c1cd15",
+   "bytes": 1991
+  },
+  "audio.wav": {
+   "sha256": "051e3dd7521f9f74743e8abff3c620fb5441c768a141dd10ec2afec896100080",
+   "bytes": 2880044
+  },
+  "dialog_stem.wav": {
+   "sha256": "fa5fd3e14ee55fa8ff0d6601837d2af5681e67016ae1e186a459fc8e445862fa",
+   "bytes": 2880044
+  },
+  "narrator_stem.wav": {
+   "sha256": "21ed75f0019128bd266e1c59eaf141c8868158d4acb04ad3b5651fc6d3492509",
+   "bytes": 2880044
+  },
+  "actor_stem.wav": {
+   "sha256": "29ba6b618b799309396b9c4d73be16cc7c24a21da46b6de04a143e121946c11f",
+   "bytes": 2880044
+  },
+  "sfx_stem.wav": {
+   "sha256": "96e0c5908205e5185c877e946b1dd74cbf1377a2aafd03b25a8083eb9f2c6ed3",
+   "bytes": 2880044
+  },
+  "ambience_stem.wav": {
+   "sha256": "ef92dfc179b2b4d03722a1b6420458506878f5d6550abf43252547fe00cd216f",
+   "bytes": 2880044
+  },
+  "video.mp4": {
+   "sha256": "e4b127508163ea7d19418a5de6b38f752eb9f543e07ef2c9d75440ad04e18b9c",
+   "bytes": 8647941
+  },
+  "poster.png": {
+   "sha256": "8fe7b74485f2d08459e9a6edb8215d377cc36b8b52279053837a84ef8b4ecc9c",
+   "bytes": 688526
+  },
+  "mix_report.json": {
+   "sha256": "90a38d0dfced1901e1ebc011a7e9313e8e2b137abec06b5ac60b9bd6e86684ba",
+   "bytes": 6455
+  },
+  "render_report.json": {
+   "sha256": "2cabbaacd8dad7ce49318b14abc7af7a1c74b3feb2d04cbe3d3672ffcc7750c4",
+   "bytes": 2090
+  }
+ },
+ "overlays": {
+  "title": true,
+  "subtitle_burn": true,
+  "callout_burn": false
+ }
+}

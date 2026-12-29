@@ -1,0 +1,856 @@
+{
+ "version": "6.2",
+ "style": "kampung_3d",
+ "styles": {
+  "kampung_3d": "Kartun 3D sederhana: kepala bulat putih gading, mata oval hitam, badan pendek berwarna, latar kampung/sekolah hangat"
+ },
+ "sets": {
+  "gang": {
+   "label": "Gang kampung + teras + sudut warung",
+   "lights": [
+    "pagi",
+    "siang",
+    "mendung",
+    "sore"
+   ],
+   "keywords": [
+    "gang",
+    "kampung",
+    "warung",
+    "teras",
+    "rumah",
+    "tetangga",
+    "rt",
+    "bel"
+   ]
+  },
+  "kelas": {
+   "label": "Kelas sekolah",
+   "lights": [
+    "pagi",
+    "siang",
+    "mendung"
+   ],
+   "keywords": [
+    "kelas",
+    "guru",
+    "murid",
+    "sekolah",
+    "penghapus",
+    "papan tulis",
+    "buku",
+    "belajar"
+   ]
+  },
+  "lapangan": {
+   "label": "Lapangan sekolah",
+   "lights": [
+    "pagi",
+    "siang",
+    "mendung",
+    "sore"
+   ],
+   "keywords": [
+    "lapangan",
+    "olahraga",
+    "peluit",
+    "bola",
+    "sepatu",
+    "lari",
+    "upacara"
+   ]
+  },
+  "halaman": {
+   "label": "Halaman rumah",
+   "lights": [
+    "pagi",
+    "siang",
+    "sore"
+   ]
+  },
+  "dapur": {
+   "label": "Dapur keluarga",
+   "lights": [
+    "pagi",
+    "siang",
+    "sore"
+   ],
+   "keywords": [
+    "dapur",
+    "masak",
+    "menggoreng",
+    "beras"
+   ]
+  },
+  "kebun": {
+   "label": "Kebun rumah",
+   "lights": [
+    "pagi",
+    "siang",
+    "sore"
+   ],
+   "keywords": [
+    "kebun",
+    "menanam",
+    "tanaman",
+    "pot"
+   ]
+  }
+ },
+ "actors": {
+  "ketua": {
+   "label": "Pak RT",
+   "rig": "dewasa",
+   "shirt": "2F7F5F",
+   "pants": "27364A",
+   "hair": "pendek",
+   "hair_color": "241F1C",
+   "hat": "peci",
+   "face": "kumis",
+   "voice": "M1",
+   "pitch": 0.95,
+   "speed": 0.95
+  },
+  "bu_warung": {
+   "label": "Bu Warung",
+   "rig": "dewasa",
+   "shirt": "C0563B",
+   "pants": "42292A",
+   "hair": "hijab",
+   "hair_color": "B95C43",
+   "apron": "E8D9B8",
+   "voice": "F2",
+   "pitch": 1.0,
+   "speed": 1.0
+  },
+  "bu_guru": {
+   "label": "Bu Guru",
+   "rig": "dewasa",
+   "shirt": "6C4FA6",
+   "pants": "2F2B45",
+   "hair": "sanggul",
+   "hair_color": "2A201D",
+   "face": "kacamata",
+   "voice": "F1",
+   "pitch": 1.02,
+   "speed": 0.97
+  },
+  "raka": {
+   "label": "Raka",
+   "rig": "anak",
+   "shirt": "F08A24",
+   "pants": "2C3E5E",
+   "hair": "jambul",
+   "hair_color": "241D1C",
+   "voice": "F4",
+   "pitch": 1.125,
+   "speed": 1.0
+  },
+  "sari": {
+   "label": "Sari",
+   "rig": "anak",
+   "shirt": "2F7FC1",
+   "pants": "6E3550",
+   "hair": "kuncir",
+   "hair_color": "241D1C",
+   "voice": "F3",
+   "pitch": 1.12,
+   "speed": 1.05
+  },
+  "murid_1": {
+   "label": "Murid 1",
+   "rig": "anak",
+   "shirt": "3AA6A0",
+   "pants": "2E3F5C",
+   "hair": "cepak",
+   "hair_color": "201B1A",
+   "voice": "M4",
+   "pitch": 1.1,
+   "speed": 1.05
+  },
+  "murid_2": {
+   "label": "Murid 2",
+   "rig": "anak",
+   "shirt": "D9B23A",
+   "pants": "3B3F5C",
+   "hair": "kuncir",
+   "hair_color": "3A2A22",
+   "voice": "F4",
+   "pitch": 1.1,
+   "speed": 1.05
+  },
+  "dika": {
+   "label": "Dika",
+   "rig": "anak",
+   "shirt": "F2B824",
+   "pants": "2C3E5E",
+   "hair": "jambul",
+   "hair_color": "231C1B",
+   "voice": "M5",
+   "pitch": 1.08,
+   "speed": 1.05
+  },
+  "bang_udin": {
+   "label": "Bang Udin",
+   "rig": "dewasa",
+   "shirt": "E9DCC0",
+   "pants": "343B4A",
+   "hair": "pendek",
+   "hair_color": "221C1A",
+   "apron": "2F72B8",
+   "face": "kumis",
+   "voice": "M3",
+   "pitch": 0.94,
+   "speed": 0.94
+  },
+  "ibu": {
+   "label": "Ibu",
+   "rig": "dewasa",
+   "shirt": "C83950",
+   "pants": "422341",
+   "hair": "hijab",
+   "hair_color": "DB354A",
+   "apron": "F8AF37",
+   "voice": "F2",
+   "pitch": 1.0,
+   "speed": 1.0
+  },
+  "ayah": {
+   "label": "Ayah",
+   "rig": "dewasa",
+   "shirt": "157F78",
+   "pants": "243952",
+   "hair": "jambul",
+   "hair_color": "322138",
+   "face": "kumis",
+   "voice": "M1",
+   "pitch": 1.0,
+   "speed": 1.0
+  },
+  "kakek": {
+   "label": "Kakek",
+   "rig": "dewasa",
+   "shirt": "157F78",
+   "pants": "243952",
+   "hair": "jambul",
+   "hair_color": "322138",
+   "face": "kumis",
+   "voice": "M3",
+   "pitch": 0.94,
+   "speed": 1.0,
+   "canvas_only": true
+  },
+  "nenek": {
+   "label": "Nenek",
+   "rig": "dewasa",
+   "shirt": "C83950",
+   "pants": "422341",
+   "hair": "hijab",
+   "hair_color": "DB354A",
+   "apron": "F8AF37",
+   "voice": "F3",
+   "pitch": 0.96,
+   "speed": 1.0,
+   "canvas_only": true
+  }
+ },
+ "narrator": {
+  "id": "narrator",
+  "label": "Narator",
+  "voice": "M2",
+  "pitch": 1.0,
+  "speed": 1.0
+ },
+ "props": {
+  "bel": {
+   "label": "Bel",
+   "label_en": "bell",
+   "surface": "desk"
+  },
+  "mangkok": {
+   "label": "Mangkok",
+   "label_en": "bowl",
+   "surface": "floor"
+  },
+  "baskom": {
+   "label": "Baskom",
+   "label_en": "basin",
+   "surface": "floor"
+  },
+  "gerobak": {
+   "label": "Gerobak",
+   "label_en": "cart",
+   "surface": "floor"
+  },
+  "buku": {
+   "label": "Buku",
+   "label_en": "book",
+   "surface": "desk"
+  },
+  "penghapus": {
+   "label": "Penghapus",
+   "label_en": "eraser",
+   "surface": "desk"
+  },
+  "bola": {
+   "label": "Bola",
+   "label_en": "ball",
+   "surface": "floor"
+  },
+  "peluit": {
+   "label": "Peluit",
+   "label_en": "whistle",
+   "surface": "desk"
+  },
+  "sendok": {
+   "label": "Sendok sayur",
+   "label_en": "soup ladle",
+   "surface": "floor"
+  },
+  "tetes": {
+   "label": "Tetesan kuah",
+   "label_en": "soup drop",
+   "surface": "floor"
+  },
+  "tas": {
+   "label": "Tas sekolah",
+   "label_en": "school bag",
+   "surface": "floor"
+  },
+  "tali": {
+   "label": "Tali sepatu",
+   "label_en": "shoelaces",
+   "surface": "floor"
+  },
+  "pohon": {
+   "label": "Pohon",
+   "label_en": "tree",
+   "surface": "floor"
+  },
+  "matahari": {
+   "label": "Matahari",
+   "label_en": "sun",
+   "surface": "floor"
+  },
+  "bayangan": {
+   "label": "Bayangan pohon",
+   "label_en": "tree shadow",
+   "surface": "floor"
+  },
+  "sepatu": {
+   "label": "Sepatu olahraga",
+   "label_en": "sneakers",
+   "surface": "floor"
+  },
+  "wajan": {
+   "label": "Wajan",
+   "label_en": "wajan",
+   "surface": "desk"
+  },
+  "beras": {
+   "label": "Beras",
+   "label_en": "beras",
+   "surface": "desk"
+  },
+  "sutil": {
+   "label": "Sutil",
+   "label_en": "sutil",
+   "surface": "desk"
+  },
+  "pot": {
+   "label": "Pot",
+   "label_en": "pot",
+   "surface": "desk"
+  },
+  "uang": {
+   "label": "Uang",
+   "label_en": "uang",
+   "surface": "desk"
+  },
+  "tunas": {
+   "label": "Tunas",
+   "label_en": "tunas",
+   "surface": "desk"
+  }
+ },
+ "motions": {
+  "diam": {
+   "label": "Diam alami",
+   "target": false,
+   "aliases": [
+    "idle",
+    "still"
+   ]
+  },
+  "bicara": {
+   "label": "Bicara",
+   "target": false,
+   "aliases": [
+    "talk",
+    "speak"
+   ]
+  },
+  "tatap": {
+   "label": "Tatap / menoleh",
+   "target": false,
+   "aliases": [
+    "look",
+    "look_at",
+    "menoleh"
+   ]
+  },
+  "angkat_brow": {
+   "label": "Angkat alis",
+   "target": false,
+   "aliases": [
+    "raise_brow",
+    "raise_brows",
+    "kaget"
+   ]
+  },
+  "tunjuk": {
+   "label": "Menunjuk",
+   "target": true,
+   "aliases": [
+    "point"
+   ]
+  },
+  "jalan": {
+   "label": "Jalan",
+   "target": false,
+   "aliases": [
+    "walk"
+   ]
+  },
+  "lari": {
+   "label": "Lari",
+   "target": false,
+   "aliases": [
+    "run"
+   ]
+  },
+  "angkat": {
+   "label": "Angkat benda",
+   "target": true,
+   "aliases": [
+    "lift",
+    "pick_up",
+    "ambil"
+   ]
+  },
+  "tekan": {
+   "label": "Tekan tombol/bel",
+   "target": true,
+   "aliases": [
+    "press",
+    "pencet"
+   ]
+  },
+  "sodorkan": {
+   "label": "Sodorkan benda",
+   "target": true,
+   "aliases": [
+    "hand_over",
+    "give",
+    "serahkan"
+   ]
+  },
+  "mundur": {
+   "label": "Mundur",
+   "target": false,
+   "aliases": [
+    "step_back",
+    "back"
+   ]
+  },
+  "mengangguk": {
+   "label": "Mengangguk",
+   "target": false,
+   "aliases": [
+    "nod"
+   ]
+  },
+  "tertawa": {
+   "label": "Tertawa",
+   "target": false,
+   "aliases": [
+    "laugh"
+   ]
+  },
+  "lambai": {
+   "label": "Melambai",
+   "target": false,
+   "aliases": [
+    "wave"
+   ]
+  },
+  "pegang": {
+   "label": "Pegang benda",
+   "target": true,
+   "aliases": [
+    "hold"
+   ]
+  },
+  "taruh": {
+   "label": "Taruh benda",
+   "target": true,
+   "aliases": [
+    "put",
+    "put_down",
+    "letakkan"
+   ]
+  },
+  "kaget": {
+   "label": "Kaget / tersentak",
+   "target": false,
+   "aliases": [
+    "shock",
+    "terkejut",
+    "tengok_kaget",
+    "tersentak"
+   ]
+  },
+  "tepuk_dahi": {
+   "label": "Tepuk dahi",
+   "target": false,
+   "aliases": [
+    "facepalm",
+    "tepuk_jidat"
+   ]
+  },
+  "garuk_kepala": {
+   "label": "Garuk kepala (bingung)",
+   "target": false,
+   "aliases": [
+    "scratch_head",
+    "bingung"
+   ]
+  },
+  "menggeleng": {
+   "label": "Menggeleng",
+   "target": false,
+   "aliases": [
+    "shake_head",
+    "tidak"
+   ]
+  },
+  "angkat_bahu": {
+   "label": "Angkat bahu",
+   "target": false,
+   "aliases": [
+    "shrug"
+   ]
+  },
+  "menunduk": {
+   "label": "Menunduk / malu",
+   "target": false,
+   "aliases": [
+    "look_down",
+    "malu"
+   ]
+  },
+  "tepuk_tangan": {
+   "label": "Tepuk tangan",
+   "target": false,
+   "aliases": [
+    "clap"
+   ]
+  },
+  "terdiam": {
+   "label": "Terdiam / datar",
+   "target": false,
+   "aliases": [
+    "speechless",
+    "flat",
+    "beku"
+   ]
+  },
+  "makan": {
+   "label": "Makan (dari properti)",
+   "target": true,
+   "aliases": [
+    "eat",
+    "menyantap",
+    "santap",
+    "makan_bakso"
+   ]
+  },
+  "sedikit": {
+   "label": "Isyarat sedikit",
+   "target": false,
+   "aliases": [
+    "isyarat_kecil",
+    "pinch",
+    "isyarat"
+   ]
+  },
+  "teteskan": {
+   "label": "Meneteskan kuah",
+   "target": true,
+   "aliases": [
+    "meneteskan",
+    "tetes"
+   ]
+  },
+  "sembunyi": {
+   "label": "Sembunyikan di belakang",
+   "target": true,
+   "aliases": [
+    "hide",
+    "sembunyikan",
+    "menyembunyikan"
+   ]
+  },
+  "buka_tas": {
+   "label": "Buka tas",
+   "target": true,
+   "aliases": [
+    "unzip",
+    "buka_tas"
+   ]
+  },
+  "aduk": {
+   "label": "Aduk",
+   "target": true,
+   "aliases": []
+  },
+  "tanam": {
+   "label": "Tanam",
+   "target": true,
+   "aliases": []
+  }
+ },
+ "cameras": {
+  "lebar": {
+   "label": "Lebar",
+   "aliases": [
+    "wide"
+   ]
+  },
+  "dua_tokoh": {
+   "label": "Dua tokoh",
+   "aliases": [
+    "two_shot",
+    "medium"
+   ]
+  },
+  "dekat": {
+   "label": "Dekat",
+   "aliases": [
+    "close_up",
+    "closeup"
+   ]
+  },
+  "detail_benda": {
+   "label": "Detail benda",
+   "aliases": [
+    "insert",
+    "detail",
+    "close_prop"
+   ]
+  },
+  "reaksi": {
+   "label": "Reaksi",
+   "aliases": [
+    "reaction"
+   ]
+  },
+  "gerak_mendekat": {
+   "label": "Gerak mendekat",
+   "aliases": [
+    "push_in",
+    "dolly_in"
+   ]
+  },
+  "halaman": {
+   "label": "Halaman demo (kamera tetap)",
+   "aliases": [
+    "demo",
+    "edukasi"
+   ]
+  }
+ },
+ "sfx": {
+  "burung": {"label":"Kicau burung","aliases":[]},
+  "didih": {"label":"Kuah mendidih","aliases":[]},
+  "ketuk": {
+   "label": "Ketukan",
+   "aliases": [
+    "knock",
+    "tok"
+   ]
+  },
+  "bel": {
+   "label": "Bel berbunyi",
+   "aliases": [
+    "bell",
+    "ding"
+   ]
+  },
+  "langkah": {
+   "label": "Langkah kaki",
+   "aliases": [
+    "step"
+   ]
+  },
+  "peluit": {
+   "label": "Peluit",
+   "aliases": [
+    "whistle"
+   ]
+  },
+  "tepuk": {
+   "label": "Tepuk tangan",
+   "aliases": [
+    "clap"
+   ]
+  },
+  "jatuh": {
+   "label": "Benda jatuh",
+   "aliases": [
+    "thud",
+    "drop"
+   ]
+  },
+  "tetes": {
+   "label": "Tetesan air (pluk)",
+   "aliases": [
+    "pluk",
+    "drop",
+    "water"
+   ]
+  },
+  "sendok": {
+   "label": "Denting sendok logam",
+   "aliases": [
+    "clink",
+    "logam"
+   ]
+  },
+  "gesek": {
+   "label": "Gesekan kain",
+   "aliases": [
+    "rustle",
+    "kain"
+   ]
+  },
+  "ritsleting": {
+   "label": "Ritsleting tas",
+   "aliases": [
+    "zipper"
+   ]
+  },
+  "desis": {
+   "label": "Desis",
+   "aliases": []
+  },
+  "koin": {
+   "label": "Koin",
+   "aliases": []
+  },
+  "buka_pintu": {
+   "label": "Pintu dibuka",
+   "aliases": [
+    "pintu",
+    "open"
+   ]
+  },
+  "tutup_pintu": {
+   "label": "Pintu ditutup",
+   "aliases": [
+    "close"
+   ]
+  },
+  "motor": {
+   "label": "Sepeda motor lewat",
+   "aliases": [
+    "skuter",
+    "motorcycle"
+   ]
+  },
+  "beras_loncat": {
+   "label": "Beras memantul di wajan",
+   "aliases": [
+    "beras_lompat"
+   ]
+  },
+  "kaleng": {
+   "label": "Kaleng beras dikocok",
+   "aliases": [
+    "marakas"
+   ]
+  }
+ },
+ "voices": [
+  {
+   "key": "M1",
+   "engine": "supertonic",
+   "model": "M1",
+   "label": "Pria 1 · tenang",
+   "gender": "M"
+  },
+  {
+   "key": "M2",
+   "engine": "supertonic",
+   "model": "M2",
+   "label": "Pria 2 · narator",
+   "gender": "M"
+  },
+  {
+   "key": "M3",
+   "engine": "supertonic",
+   "model": "M3",
+   "label": "Pria 3 · ramah",
+   "gender": "M"
+  },
+  {
+   "key": "M4",
+   "engine": "supertonic",
+   "model": "M4",
+   "label": "Pria 4 · ceria",
+   "gender": "M"
+  },
+  {
+   "key": "M5",
+   "engine": "supertonic",
+   "model": "M5",
+   "label": "Pria 5 · anak",
+   "gender": "M"
+  },
+  {
+   "key": "F1",
+   "engine": "supertonic",
+   "model": "F1",
+   "label": "Wanita 1 · lembut",
+   "gender": "F"
+  },
+  {
+   "key": "F2",
+   "engine": "supertonic",
+   "model": "F2",
+   "label": "Wanita 2 · ramah",
+   "gender": "F"
+  },
+  {
+   "key": "F3",
+   "engine": "supertonic",
+   "model": "F3",
+   "label": "Wanita 3 · ceria",
+   "gender": "F"
+  },
+  {
+   "key": "F4",
+   "engine": "supertonic",
+   "model": "F4",
+   "label": "Wanita 4 · anak",
+   "gender": "F"
+  },
+  {
+   "key": "F5",
+   "engine": "supertonic",
+   "model": "F5",
+   "label": "Wanita 5 · tenang",
+   "gender": "F"
+  }
+ ]
+}

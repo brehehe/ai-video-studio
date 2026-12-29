@@ -1,0 +1,265 @@
+{
+ "version": "6.2",
+ "schema": "studio62",
+ "engine": "v6.2",
+ "created_at": "2026-12-27T09:14:30+0700",
+ "project": {
+  "title": "Raka dan Sari Berebut Buku",
+  "title_mode": "hook",
+  "idea": "Komedi Raka dan Sari berebut buku di kelas. Ternyata buku itu kosong. Tanpa narator.",
+  "genre": "komedi",
+  "ratio": "9:16",
+  "fps": 30,
+  "duration_ms": 30000,
+  "narrator_id": "M2",
+  "narration": "dialogue"
+ },
+ "planner": {
+  "mode": "ollama_local",
+  "model": "qwen3:1.7b",
+  "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+  "seed": 62,
+  "profile": "cpu",
+  "prompt_version": "studio62-local-1",
+  "calls": [
+   {
+    "stage": "B1",
+    "retry": 0,
+    "seconds": 19.94,
+    "tokens": 112,
+    "size_vram": 0
+   },
+   {
+    "stage": "B3",
+    "retry": 1,
+    "seconds": 17.04,
+    "tokens": 107,
+    "size_vram": 0
+   },
+   {
+    "stage": "B1.dialog",
+    "retry": 0,
+    "seconds": 43.73,
+    "tokens": 224,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.01",
+    "retry": 0,
+    "seconds": 13.45,
+    "tokens": 51,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.02",
+    "retry": 0,
+    "seconds": 10.54,
+    "tokens": 49,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.03",
+    "retry": 0,
+    "seconds": 23.56,
+    "tokens": 77,
+    "size_vram": 0
+   },
+   {
+    "stage": "B3",
+    "retry": 1,
+    "seconds": 21.57,
+    "tokens": 85,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.04",
+    "retry": 0,
+    "seconds": 11.24,
+    "tokens": 50,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.05",
+    "retry": 0,
+    "seconds": 13.55,
+    "tokens": 61,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.06",
+    "retry": 0,
+    "seconds": 11.44,
+    "tokens": 44,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.07",
+    "retry": 0,
+    "seconds": 22.8,
+    "tokens": 72,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.08",
+    "retry": 0,
+    "seconds": 9.32,
+    "tokens": 42,
+    "size_vram": 0
+   }
+  ],
+  "revisions": 2,
+  "outline": {
+   "lokasi": "kelas",
+   "utama": "raka",
+   "teman": "sari",
+   "benda": "buku",
+   "judul": "Raka dan Sari Berebut Buku",
+   "masalah": "Komedi Raka dan Sari berebut buku di kelas. Ternyata buku itu kosong",
+   "perubahan": "Komedi Raka dan Sari berebut buku di kelas. Ternyata buku itu kosong",
+   "akhir": "Ternyata buku itu kosong",
+   "genre": "komedi",
+   "penutup": "Ternyata buku itu kosong!"
+  },
+  "strategy": "free"
+ },
+ "seed": 62,
+ "assets": {
+  "cast": [
+   {
+    "id": "raka",
+    "rig": "anak",
+    "shirt": "F08A24",
+    "pants": "2C3E5E",
+    "voice": "M5",
+    "apron": null,
+    "face": null
+   },
+   {
+    "id": "sari",
+    "rig": "anak",
+    "shirt": "2F7FC1",
+    "pants": "6E3550",
+    "voice": "F3",
+    "apron": null,
+    "face": null
+   }
+  ],
+  "sets": [
+   "kelas"
+  ],
+  "props": [
+   "buku"
+  ],
+  "cameras": [
+   "dekat",
+   "detail_benda",
+   "gerak_mendekat"
+  ],
+  "voices": [
+   "Supertonic 3 F3",
+   "Supertonic 3 M5"
+  ]
+ },
+ "speech": {
+  "lines": 8,
+  "captions": 16,
+  "engine_order": [
+   "supertonic",
+   "piper",
+   "espeak"
+  ],
+  "failed_engines": {},
+  "lipsync": "rms_envelope_approx"
+ },
+ "renderers": {
+  "scene": "Blender",
+  "video": "raster_cpp_cpu",
+  "cover": "cycles_cpu"
+ },
+ "runtime": {
+  "python": "3.12.3",
+  "platform": "Linux-6.8.0-155-generic-x86_64-with-glibc2.39",
+  "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "ffprobe": "ffprobe version 6.1.1-3ubuntu5 Copyright (c) 2007-2023 the FFmpeg developers"
+ },
+ "constraints": {
+  "cpu_only": true,
+  "no_paid_api": true,
+  "no_network_during_render": true,
+  "no_watermark": true,
+  "scene_labels": false,
+  "title_overlay": true,
+  "callouts": false
+ },
+ "files": {
+  "plan.json": {
+   "sha256": "9e914f7e76ec4fe8d555f7286ec451e1dff2fcc8d597797fc17f5dab185038f3",
+   "bytes": 17458
+  },
+  "voice.json": {
+   "sha256": "0e1998881978f13cf7ee8674fc2f93322feb0b4838444f8de9185bc93b8fe2f4",
+   "bytes": 18789
+  },
+  "teks.srt": {
+   "sha256": "c4a61dc1a97444b62faad2a083d302100c4db2c61a2d3d50cd63e818c0789ab3",
+   "bytes": 915
+  },
+  "cover.png": {
+   "sha256": "cf701908feef85dec2a993b6c2edc7ce221b38320b5b40e530b9b3b7cac72a05",
+   "bytes": 979180
+  },
+  "title.ass": {
+   "sha256": "3df4ec8433ffd5e09ef84e536ee68aa99ef5fd892240032c4a149e72a7587b1d",
+   "bytes": 778
+  },
+  "subs.ass": {
+   "sha256": "76c82cbfa151558bf0d58f345256be8e59e68140224b04b13cfbcaacadbcc3a5",
+   "bytes": 2682
+  },
+  "audio.wav": {
+   "sha256": "0ca011473938fa5373bbd09928665a2f4e5a4e0d2a9ac1df732bfb282b550d6a",
+   "bytes": 2880044
+  },
+  "dialog_stem.wav": {
+   "sha256": "dc2c85e2da89cb8f40e0e05ccc76a69cc862d7454269ac20832ea0ca67969431",
+   "bytes": 2880044
+  },
+  "narrator_stem.wav": {
+   "sha256": "9d91855a0d77ffa59ca8453ed311cc833f011bfa0e21695de1a13b61a0312137",
+   "bytes": 2880044
+  },
+  "actor_stem.wav": {
+   "sha256": "dc2c85e2da89cb8f40e0e05ccc76a69cc862d7454269ac20832ea0ca67969431",
+   "bytes": 2880044
+  },
+  "sfx_stem.wav": {
+   "sha256": "9d91855a0d77ffa59ca8453ed311cc833f011bfa0e21695de1a13b61a0312137",
+   "bytes": 2880044
+  },
+  "ambience_stem.wav": {
+   "sha256": "2dd9bfbd804421721d1c0ff52c0b5b30a8822d31a497836dfa650402c86b75f3",
+   "bytes": 2880044
+  },
+  "video.mp4": {
+   "sha256": "226d1b203f28cc963f620741cac6293c2fa05523ecc63d1a3d19d9c82c9b21a5",
+   "bytes": 8397751
+  },
+  "poster.png": {
+   "sha256": "3c2ab6a88ef4c26d411f494540eb72f89d6656ae305d2bb0f3382a9b527ac4fe",
+   "bytes": 614100
+  },
+  "mix_report.json": {
+   "sha256": "9acc3ac9fd67db70c5de8cddfe82ae774bae705a73bb094536a4d04b60aea268",
+   "bytes": 6207
+  },
+  "render_report.json": {
+   "sha256": "90be6e51ee4ad2625e1958d8e46eeff1acbe149280030041d1251cad12205e79",
+   "bytes": 1937
+  }
+ },
+ "overlays": {
+  "title": true,
+  "subtitle_burn": true,
+  "callout_burn": false
+ }
+}

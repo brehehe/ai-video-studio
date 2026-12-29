@@ -1,0 +1,24 @@
+[Unit]
+Description=Studio V7 • worker animasi CPU
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/var/www/studio
+ExecStart=/usr/bin/php /var/www/studio/artisan studio:v7 work
+UMask=0027
+Nice=10
+CPUQuota=400%
+MemoryHigh=3500M
+MemoryMax=4500M
+Restart=always
+RestartSec=10s
+KillMode=mixed
+TimeoutStopSec=7250s
+PrivateTmp=true
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

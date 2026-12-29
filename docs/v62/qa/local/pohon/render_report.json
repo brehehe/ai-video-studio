@@ -1,0 +1,84 @@
+{
+ "version": "6.2",
+ "engine": "v6.2",
+ "frames": 600,
+ "fps": 30,
+ "width": 720,
+ "height": 1280,
+ "duration_ms": 20000,
+ "bounds": [
+  0,
+  84,
+  213,
+  342,
+  471,
+  600
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "start_ms": 0,
+   "ms": 2800,
+   "start_frame": 0,
+   "end_exclusive": 84,
+   "camera": "halaman",
+   "set": "halaman"
+  },
+  {
+   "id": "s2",
+   "start_ms": 2800,
+   "ms": 4300,
+   "start_frame": 84,
+   "end_exclusive": 213,
+   "camera": "halaman",
+   "set": "halaman"
+  },
+  {
+   "id": "s3",
+   "start_ms": 7100,
+   "ms": 4300,
+   "start_frame": 213,
+   "end_exclusive": 342,
+   "camera": "halaman",
+   "set": "halaman"
+  },
+  {
+   "id": "s4",
+   "start_ms": 11400,
+   "ms": 4300,
+   "start_frame": 342,
+   "end_exclusive": 471,
+   "camera": "halaman",
+   "set": "halaman"
+  },
+  {
+   "id": "s5",
+   "start_ms": 15700,
+   "ms": 4300,
+   "start_frame": 471,
+   "end_exclusive": 600,
+   "camera": "halaman",
+   "set": "halaman"
+  }
+ ],
+ "height_arg": 1280,
+ "aa": 1,
+ "render_seconds": 61.43,
+ "rendered_chunks": 19,
+ "reused": false,
+ "resumed": true,
+ "chunk": 36,
+ "engine_bin_sha256": "b9c58a66bfcc1724fc7ca56ac430ba6617d7d716c6db2c3d12a5cedc5dada396",
+ "generated_at": "2026-12-27T08:58:17+0700",
+ "encoder": {
+  "video": "libx264 crf=19 preset=veryfast pix_fmt=yuv420p",
+  "audio": "aac 160k 48000 stereo",
+  "container": "mp4 faststart"
+ },
+ "overlays": {
+  "title": true,
+  "subtitle_burn": true,
+  "callouts": false,
+  "captions": 13
+ }
+}

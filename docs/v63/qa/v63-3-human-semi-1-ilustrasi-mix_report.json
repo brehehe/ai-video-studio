@@ -1,0 +1,241 @@
+{
+ "version": "6.2",
+ "audio_required": true,
+ "sample_rate": 48000,
+ "channels": 2,
+ "duration_ms": 21500,
+ "frames": 645,
+ "fps": 30,
+ "buses": {
+  "narrator": {
+   "peak_dbfs": -4.52,
+   "rms_dbfs": -27.69,
+   "samples": 1032000,
+   "stem": "narrator_stem.wav"
+  },
+  "actor": {
+   "peak_dbfs": -1.64,
+   "rms_dbfs": -23.62,
+   "samples": 1032000,
+   "stem": "actor_stem.wav"
+  },
+  "dialog": {
+   "peak_dbfs": -1.64,
+   "rms_dbfs": -22.19,
+   "samples": 1032000,
+   "stem": "dialog_stem.wav"
+  },
+  "sfx": {
+   "peak_dbfs": -21.71,
+   "rms_dbfs": -50.41,
+   "samples": 1032000,
+   "stem": "sfx_stem.wav"
+  },
+  "ambience": {
+   "peak_dbfs": -33.75,
+   "rms_dbfs": -58.79,
+   "samples": 1032000,
+   "stem": "ambience_stem.wav"
+  },
+  "music": {
+   "peak_dbfs": -19.33,
+   "rms_dbfs": -38.0,
+   "samples": 1032000,
+   "mode": "soft",
+   "stem": "music_stem.wav"
+  }
+ },
+ "duck": {
+  "db": -7.3,
+  "ramp_ms": 290,
+  "trigger": "speech_spans"
+ },
+ "speech_schedule": [
+  {
+   "id": "s1_1",
+   "shot": "s1",
+   "speaker": "narrator",
+   "text_display": "Sore itu, Sari dan Jaka datang ke gerobak bakso di pinggir kampung.",
+   "text_spoken": "Sore itu, Sari dan Jaka datang ke gerobak bakso di pinggir kampung.",
+   "emotion": "hangat",
+   "voice_id": "F2",
+   "model": "Supertonic 3 F2",
+   "wav_ref": "dialogue/s1_1.wav",
+   "hash": "1d70aab6526bd49d777700e9d04966001bc55658379b63b4560e0e4b7584e48f",
+   "start_ms": 720,
+   "end_ms": 4429,
+   "measured_ms": 3709,
+   "start_frame": 22,
+   "end_frame": 133,
+   "file_ok": true
+  },
+  {
+   "id": "s1_2",
+   "shot": "s1",
+   "speaker": "nc_e50e70e8ce",
+   "text_display": "Jak, mangkuknya sudah dibawa?",
+   "text_spoken": "Jak, mangkuknya sudah dibawa?",
+   "emotion": "penasaran",
+   "voice_id": "F1",
+   "model": "Supertonic 3 F1",
+   "wav_ref": "dialogue/s1_2.wav",
+   "hash": "17c76c212c147ab09b9c73e2c4c2344efd7705062d543624da543eec159153cd",
+   "start_ms": 4559,
+   "end_ms": 6045,
+   "measured_ms": 1486,
+   "start_frame": 137,
+   "end_frame": 181,
+   "file_ok": true
+  },
+  {
+   "id": "s1_3",
+   "shot": "s1",
+   "speaker": "nc_773a1c9a53",
+   "text_display": "Sudah dong! Biar banyak kuahnya.",
+   "text_spoken": "Sudah dong! Biar banyak kuahnya.",
+   "emotion": "terkejut",
+   "voice_id": "M2",
+   "model": "Supertonic 3 M2",
+   "wav_ref": "dialogue/s1_3.wav",
+   "hash": "ed0078c8afcef76ff67c643b8e849b5a82a9796313dddc91f330ee7198bdbe45",
+   "start_ms": 6175,
+   "end_ms": 8153,
+   "measured_ms": 1978,
+   "start_frame": 185,
+   "end_frame": 245,
+   "file_ok": true
+  },
+  {
+   "id": "s2_1",
+   "shot": "s2",
+   "speaker": "nc_e50e70e8ce",
+   "text_display": "Astaga, Jaka! Itu baskom buat nyuci baju!",
+   "text_spoken": "Astaga, Jaka! Itu baskom buat nyuci baju!",
+   "emotion": "terkejut",
+   "voice_id": "F1",
+   "model": "Supertonic 3 F1",
+   "wav_ref": "dialogue/s2_1.wav",
+   "hash": "dc91f2f2eea92f3da383b7cef4c3552f268058d66cb9cb01dc6fa0ef390ec9ed",
+   "start_ms": 9400,
+   "end_ms": 12678,
+   "measured_ms": 3278,
+   "start_frame": 282,
+   "end_frame": 380,
+   "file_ok": true
+  },
+  {
+   "id": "s3_1",
+   "shot": "s3",
+   "speaker": "nc_7e3a7b8a4a",
+   "text_display": "Mas, mau beli bakso atau pindahan gerobak?",
+   "text_spoken": "Mas, mau beli bakso atau pindahan gerobak?",
+   "emotion": "penasaran",
+   "voice_id": "M1",
+   "model": "Supertonic 3 M1",
+   "wav_ref": "dialogue/s3_1.wav",
+   "hash": "5bfdc3f6e3b8c09118afe4de57ffaf9935c8e16280536f9b9ad9fdb16b3dd042",
+   "start_ms": 14600,
+   "end_ms": 16962,
+   "measured_ms": 2362,
+   "start_frame": 438,
+   "end_frame": 509,
+   "file_ok": true
+  },
+  {
+   "id": "s3_2",
+   "shot": "s3",
+   "speaker": "nc_773a1c9a53",
+   "text_display": "Loh, katanya boleh bawa wadah sendiri, Pak?",
+   "text_spoken": "Loh, katanya boleh bawa wadah sendiri, Pak?",
+   "emotion": "penasaran",
+   "voice_id": "M2",
+   "model": "Supertonic 3 M2",
+   "wav_ref": "dialogue/s3_2.wav",
+   "hash": "5d2b7a251cf801fe4488db4744ffdc20522c2368896845b476d6c15a666fd7ea",
+   "start_ms": 17750,
+   "end_ms": 20027,
+   "measured_ms": 2277,
+   "start_frame": 533,
+   "end_frame": 601,
+   "file_ok": true
+  }
+ ],
+ "sfx_cues": [
+  {
+   "sound": "langkah",
+   "shot": "s1",
+   "at_ms": 1620,
+   "frame": 49
+  },
+  {
+   "sound": "sendok",
+   "shot": "s1",
+   "at_ms": 2250,
+   "frame": 68
+  },
+  {
+   "sound": "sendok",
+   "shot": "s2",
+   "at_ms": 10250,
+   "frame": 308
+  },
+  {
+   "sound": "sendok",
+   "shot": "s3",
+   "at_ms": 15875,
+   "frame": 476
+  }
+ ],
+ "stems": [
+  "narrator_stem.wav",
+  "actor_stem.wav",
+  "dialog_stem.wav",
+  "sfx_stem.wav",
+  "ambience_stem.wav",
+  "music_stem.wav"
+ ],
+ "loudness": {
+  "target_lufs": -16.0,
+  "tolerance_lu": 2.0,
+  "true_peak_max_dbtp": -1.0,
+  "source_audio": {
+   "peak_dbfs": -1.57,
+   "measure": {
+    "input_i": -21.12,
+    "input_tp": -1.56,
+    "input_lra": 3.6,
+    "input_thresh": -32.38,
+    "target_offset": 1.1
+   }
+  },
+  "pre_limiter": {
+   "filter": "alimiter=limit=0.42:attack=2:release=40:level=false",
+   "file": "audio_norm_src.wav",
+   "measure": {
+    "input_i": -21.7,
+    "input_tp": -7.46,
+    "input_lra": 4.4,
+    "input_thresh": -32.95,
+    "target_offset": 0.57
+   }
+  },
+  "pass1": {
+   "integrated_lufs": -16.1,
+   "true_peak_dbtp": -4.6
+  },
+  "pass2_used": false,
+  "pass2_filter": null,
+  "final": {
+   "integrated_lufs": -16.1,
+   "true_peak_dbtp": -4.6
+  }
+ },
+ "silences_under_-45db_ge_1_2s": [],
+ "checks": {
+  "loudness_ok": true,
+  "sync_ok": true,
+  "all_speech_stems_present": true
+ },
+ "note": "Normalisasi dua tahap loudnorm (pass1 linear, pass2 bila perlu); peak diukur ulang dari MP4 AAC terdekode via ebur128.",
+ "generated_at": "2026-12-28T10:19:46+0700"
+}

@@ -1,0 +1,204 @@
+{
+ "version": "6.2",
+ "audio_required": true,
+ "sample_rate": 48000,
+ "channels": 2,
+ "duration_ms": 15000,
+ "frames": 450,
+ "fps": 30,
+ "buses": {
+  "narrator": {
+   "peak_dbfs": -1.64,
+   "rms_dbfs": -32.15,
+   "samples": 720000,
+   "stem": "narrator_stem.wav"
+  },
+  "actor": {
+   "peak_dbfs": -1.75,
+   "rms_dbfs": -26.21,
+   "samples": 720000,
+   "stem": "actor_stem.wav"
+  },
+  "dialog": {
+   "peak_dbfs": -1.64,
+   "rms_dbfs": -25.23,
+   "samples": 720000,
+   "stem": "dialog_stem.wav"
+  },
+  "sfx": {
+   "peak_dbfs": -7.01,
+   "rms_dbfs": -33.39,
+   "samples": 720000,
+   "stem": "sfx_stem.wav"
+  },
+  "ambience": {
+   "peak_dbfs": -0.37,
+   "rms_dbfs": -31.27,
+   "samples": 720000,
+   "stem": "ambience_stem.wav"
+  },
+  "music": null
+ },
+ "duck": {
+  "db": -8.4,
+  "ramp_ms": 140,
+  "trigger": "speech_spans"
+ },
+ "speech_schedule": [
+  {
+   "id": "s1_1",
+   "shot": "s1",
+   "speaker": "narrator",
+   "text_display": "Dika cuma minta sedikit kuah.",
+   "text_spoken": "Dika cuma minta sedikit kuah.",
+   "emotion": "hangat",
+   "voice_id": "M2",
+   "model": "Supertonic 3 M2",
+   "wav_ref": "dialogue/s1_1.wav",
+   "hash": "32e48f8628793e2d51950ff65f4cff82658a79f13a28469bd2ad4321612cba6a",
+   "start_ms": 255,
+   "end_ms": 1527,
+   "measured_ms": 1272,
+   "start_frame": 8,
+   "end_frame": 46,
+   "file_ok": true
+  },
+  {
+   "id": "s2_1",
+   "shot": "s2",
+   "speaker": "dika",
+   "text_display": "Sedikit aja ya, Bang.",
+   "text_spoken": "Sedikit aja ya, Bang.",
+   "emotion": "ingin_tahu",
+   "voice_id": "M5",
+   "model": "Supertonic 3 M5",
+   "wav_ref": "dialogue/s2_1.wav",
+   "hash": "757da2707611a02fd75d1c764c2255e2d12807b862220043b528f3135f03503b",
+   "start_ms": 2775,
+   "end_ms": 3908,
+   "measured_ms": 1133,
+   "start_frame": 83,
+   "end_frame": 117,
+   "file_ok": true
+  },
+  {
+   "id": "s3_1",
+   "shot": "s3",
+   "speaker": "bang_udin",
+   "text_display": "Siap. Sedikit.",
+   "text_spoken": "Siap. Sedikit.",
+   "emotion": "datar",
+   "voice_id": "M3",
+   "model": "Supertonic 3 M3",
+   "wav_ref": "dialogue/s3_1.wav",
+   "hash": "1a84d3681d82507ae1c99ac98dc0d2f1671e12609c7736c1cb553e8742482f86",
+   "start_ms": 4955,
+   "end_ms": 5941,
+   "measured_ms": 986,
+   "start_frame": 149,
+   "end_frame": 178,
+   "file_ok": true
+  },
+  {
+   "id": "s6_1",
+   "shot": "s6",
+   "speaker": "dika",
+   "text_display": "Bang, itu kuah apa obat mata?",
+   "text_spoken": "Bang, itu kuah apa obat mata?",
+   "emotion": "ingin_tahu",
+   "voice_id": "M5",
+   "model": "Supertonic 3 M5",
+   "wav_ref": "dialogue/s6_1.wav",
+   "hash": "b3e8f8c790c6da68716fec0e53fbc9e0df5909974ab83d3b2e69f3ae31b3f907",
+   "start_ms": 10128,
+   "end_ms": 11648,
+   "measured_ms": 1520,
+   "start_frame": 304,
+   "end_frame": 349,
+   "file_ok": true
+  }
+ ],
+ "sfx_cues": [
+  {
+   "sound": "sendok",
+   "shot": "s1",
+   "at_ms": 765,
+   "frame": 23
+  },
+  {
+   "sound": "sendok",
+   "shot": "s3",
+   "at_ms": 5761,
+   "frame": 173
+  },
+  {
+   "sound": "tetes",
+   "shot": "s4",
+   "at_ms": 8101,
+   "frame": 243
+  },
+  {
+   "sound": "gesek",
+   "shot": "s7",
+   "at_ms": 13740,
+   "frame": 412
+  },
+  {
+   "sound": "sendok",
+   "shot": "s7",
+   "at_ms": 14190,
+   "frame": 426
+  }
+ ],
+ "stems": [
+  "narrator_stem.wav",
+  "actor_stem.wav",
+  "dialog_stem.wav",
+  "sfx_stem.wav",
+  "ambience_stem.wav"
+ ],
+ "loudness": {
+  "target_lufs": -16.0,
+  "tolerance_lu": 2.0,
+  "true_peak_max_dbtp": -1.0,
+  "source_audio": {
+   "peak_dbfs": -1.01,
+   "measure": {
+    "input_i": -21.78,
+    "input_tp": -1.03,
+    "input_lra": 2.9,
+    "input_thresh": -34.53,
+    "target_offset": 2.03
+   }
+  },
+  "pre_limiter": {
+   "filter": "alimiter=limit=0.42:attack=2:release=40:level=false",
+   "file": "audio_norm_src.wav",
+   "measure": {
+    "input_i": -22.52,
+    "input_tp": -6.47,
+    "input_lra": 3.3,
+    "input_thresh": -35.16,
+    "target_offset": 0.96
+   }
+  },
+  "pass1": {
+   "integrated_lufs": -16.8,
+   "true_peak_dbtp": -4.0
+  },
+  "pass2_used": false,
+  "pass2_filter": null,
+  "final": {
+   "integrated_lufs": -16.8,
+   "true_peak_dbtp": -4.0
+  }
+ },
+ "silences_under_-45db_ge_1_2s": [],
+ "checks": {
+  "loudness_ok": true,
+  "sync_ok": true,
+  "all_speech_stems_present": true
+ },
+ "note": "Normalisasi dua tahap loudnorm (pass1 linear, pass2 bila perlu); peak diukur ulang dari MP4 AAC terdekode via ebur128.",
+ "generated_at": "2026-12-27T08:53:05+0700"
+}

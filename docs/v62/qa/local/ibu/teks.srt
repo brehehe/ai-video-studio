@@ -1,0 +1,43 @@
+1
+00:00:00,200 --> 00:00:01,616
+Pagi ini Ibu mengejar waktu.
+
+2
+00:00:03,533 --> 00:00:05,005
+Sebentar lagi sarapannya siap!
+
+3
+00:00:06,867 --> 00:00:08,312
+Bu, kenapa wajannya berisik?
+
+4
+00:00:10,200 --> 00:00:10,890
+Ini resep baru,
+
+5
+00:00:10,890 --> 00:00:11,792
+langsung digoreng.
+
+6
+00:00:13,533 --> 00:00:14,982
+Lho, itu beras dari karung!
+
+7
+00:00:16,867 --> 00:00:17,999
+Iya, biar hemat waktu masak.
+
+8
+00:00:20,200 --> 00:00:21,587
+Nasinya sudah dimasak belum?
+
+9
+00:00:23,533 --> 00:00:24,851
+Aduh, Ibu lupa masak nasinya!
+
+10
+00:00:26,867 --> 00:00:27,560
+Kalau begitu,
+
+11
+00:00:27,560 --> 00:00:28,658
+namanya beras goreng!

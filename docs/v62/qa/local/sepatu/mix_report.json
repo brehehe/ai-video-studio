@@ -1,0 +1,174 @@
+{
+ "version": "6.2",
+ "audio_required": true,
+ "sample_rate": 48000,
+ "channels": 2,
+ "duration_ms": 15000,
+ "frames": 450,
+ "fps": 30,
+ "buses": {
+  "narrator": {
+   "peak_dbfs": -1.64,
+   "rms_dbfs": -30.35,
+   "samples": 720000,
+   "stem": "narrator_stem.wav"
+  },
+  "actor": {
+   "peak_dbfs": -3.1,
+   "rms_dbfs": -26.79,
+   "samples": 720000,
+   "stem": "actor_stem.wav"
+  },
+  "dialog": {
+   "peak_dbfs": -1.64,
+   "rms_dbfs": -25.21,
+   "samples": 720000,
+   "stem": "dialog_stem.wav"
+  },
+  "sfx": {
+   "peak_dbfs": -1.05,
+   "rms_dbfs": -28.75,
+   "samples": 720000,
+   "stem": "sfx_stem.wav"
+  },
+  "ambience": {
+   "peak_dbfs": -0.37,
+   "rms_dbfs": -29.89,
+   "samples": 720000,
+   "stem": "ambience_stem.wav"
+  },
+  "music": null
+ },
+ "duck": {
+  "db": -8.4,
+  "ramp_ms": 140,
+  "trigger": "speech_spans"
+ },
+ "speech_schedule": [
+  {
+   "id": "s1_1",
+   "shot": "s1",
+   "speaker": "narrator",
+   "text_display": "Hari ini Raka tampil beda.",
+   "text_spoken": "Hari ini Raka tampil beda.",
+   "emotion": "hangat",
+   "voice_id": "M2",
+   "model": "Supertonic 3 M2",
+   "wav_ref": "dialogue/s1_1.wav",
+   "hash": "bc9b31bf389337b47a8b96d83a5cdc9f573f0fc917e1ad1d3bda1cc6204ac4d4",
+   "start_ms": 240,
+   "end_ms": 1770,
+   "measured_ms": 1530,
+   "start_frame": 7,
+   "end_frame": 53,
+   "file_ok": true
+  },
+  {
+   "id": "s2_1",
+   "shot": "s2",
+   "speaker": "bu_guru",
+   "text_display": "Raka, sepatumu mana?",
+   "text_spoken": "Raka, sepatumu mana?",
+   "emotion": "lembut",
+   "voice_id": "F1",
+   "model": "Supertonic 3 F1",
+   "wav_ref": "dialogue/s2_1.wav",
+   "hash": "a1edc9dbfcc7be00f3acacdf834b39714e5d564dab764c2e13dd88b970810983",
+   "start_ms": 2730,
+   "end_ms": 3887,
+   "measured_ms": 1157,
+   "start_frame": 82,
+   "end_frame": 117,
+   "file_ok": true
+  },
+  {
+   "id": "s3_1",
+   "shot": "s3",
+   "speaker": "raka",
+   "text_display": "Tertinggal, Bu. Talinya ikut saya.",
+   "text_spoken": "Tertinggal, Bu. Talinya ikut saya.",
+   "emotion": "ceria",
+   "voice_id": "M5",
+   "model": "Supertonic 3 M5",
+   "wav_ref": "dialogue/s3_1.wav",
+   "hash": "9c2462fa90ad50a62f3ef258d51fb5023387d4848ddb7fe831d9617d1fdda875",
+   "start_ms": 5848,
+   "end_ms": 7873,
+   "measured_ms": 2025,
+   "start_frame": 175,
+   "end_frame": 236,
+   "file_ok": true
+  }
+ ],
+ "sfx_cues": [
+  {
+   "sound": "ketuk",
+   "shot": "s2",
+   "at_ms": 2565,
+   "frame": 77
+  },
+  {
+   "sound": "ritsleting",
+   "shot": "s3",
+   "at_ms": 6921,
+   "frame": 208
+  },
+  {
+   "sound": "peluit",
+   "shot": "s4",
+   "at_ms": 11752,
+   "frame": 353
+  }
+ ],
+ "stems": [
+  "narrator_stem.wav",
+  "actor_stem.wav",
+  "dialog_stem.wav",
+  "sfx_stem.wav",
+  "ambience_stem.wav"
+ ],
+ "loudness": {
+  "target_lufs": -16.0,
+  "tolerance_lu": 2.0,
+  "true_peak_max_dbtp": -1.0,
+  "source_audio": {
+   "peak_dbfs": -1.01,
+   "measure": {
+    "input_i": -20.19,
+    "input_tp": -1.03,
+    "input_lra": 4.4,
+    "input_thresh": -32.62,
+    "target_offset": -0.21
+   }
+  },
+  "pre_limiter": {
+   "filter": "alimiter=limit=0.42:attack=2:release=40:level=false",
+   "file": "audio_norm_src.wav",
+   "measure": {
+    "input_i": -20.4,
+    "input_tp": -6.47,
+    "input_lra": 4.8,
+    "input_thresh": -32.92,
+    "target_offset": -0.88
+   }
+  },
+  "pass1": {
+   "integrated_lufs": -16.3,
+   "true_peak_dbtp": -5.7
+  },
+  "pass2_used": false,
+  "pass2_filter": null,
+  "final": {
+   "integrated_lufs": -16.3,
+   "true_peak_dbtp": -5.7
+  }
+ },
+ "silences_under_-45db_ge_1_2s": [],
+ "checks": {
+  "loudness_ok": true,
+  "sync_ok": true,
+  "all_speech_stems_present": true
+ },
+ "note": "Normalisasi dua tahap loudnorm (pass1 linear, pass2 bila perlu); peak diukur ulang dari MP4 AAC terdekode via ebur128.",
+ "generated_at": "2026-12-27T08:55:33+0700"
+}

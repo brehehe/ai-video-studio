@@ -1,0 +1,557 @@
+{
+ "version": "6.2",
+ "schema": "studio62",
+ "title": "SEPATUNYA MANA?!",
+ "title_mode": "hook",
+ "style": "kampung_3d",
+ "style_id": "kampung_3d",
+ "ratio": "9:16",
+ "width": 720,
+ "height": 1280,
+ "fps": 30,
+ "seed": 62,
+ "duration_ms": 15000,
+ "target_ms": 15000,
+ "idea": "Raka lupa sepatu olahraga di lapangan dan hanya membawa tali sepatu di tas, Bu Guru terkejut.",
+ "premise": "Raka lupa membawa sepatu, tetapi talinya ikut terbawa di tas.",
+ "genre": "sehari",
+ "narrator_id": "M2",
+ "narration": "hybrid",
+ "captions": "burned_and_srt",
+ "speaker_consistency": true,
+ "audio_required": true,
+ "camera": "story_driven",
+ "missing_assets": [],
+ "options": {
+  "duration_seconds": 15,
+  "ratio": "9:16",
+  "fps": 30,
+  "title_mode": "hook",
+  "callouts": false
+ },
+ "planner": {
+  "mode": "ollama_local",
+  "model": "qwen3:1.7b",
+  "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+  "seed": 62,
+  "profile": "cpu",
+  "prompt_version": "studio62-local-1",
+  "calls": [
+   {
+    "stage": "B1",
+    "retry": 0,
+    "seconds": 17.93,
+    "tokens": 45,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.01",
+    "retry": 0,
+    "seconds": 6.0,
+    "tokens": 20,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.02",
+    "retry": 0,
+    "seconds": 4.68,
+    "tokens": 23,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.03",
+    "retry": 0,
+    "seconds": 3.97,
+    "tokens": 19,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.04",
+    "retry": 0,
+    "seconds": 3.58,
+    "tokens": 18,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.05",
+    "retry": 0,
+    "seconds": 4.62,
+    "tokens": 27,
+    "size_vram": 0
+   }
+  ],
+  "revisions": 0,
+  "outline": {
+   "judul": "SEPATUNYA MANA?!",
+   "akhir": "Raka hanya membawa tali",
+   "waktu": "sore"
+  },
+  "strategy": "sepatu"
+ },
+ "narrator": {
+  "voice": "M2",
+  "pitch": 1.0,
+  "speed": 1.0
+ },
+ "cast": [
+  {
+   "label": "Sari",
+   "rig": "anak",
+   "shirt": "2F7FC1",
+   "pants": "6E3550",
+   "hair": "kuncir",
+   "hair_color": "241D1C",
+   "voice": "F3",
+   "pitch": 1.12,
+   "speed": 1.05,
+   "id": "sari"
+  },
+  {
+   "label": "Raka",
+   "rig": "anak",
+   "shirt": "F08A24",
+   "pants": "2C3E5E",
+   "hair": "jambul",
+   "hair_color": "241D1C",
+   "voice": "M5",
+   "pitch": 1.12,
+   "speed": 1.06,
+   "id": "raka"
+  },
+  {
+   "label": "Bu Guru",
+   "rig": "dewasa",
+   "shirt": "6C4FA6",
+   "pants": "2F2B45",
+   "hair": "sanggul",
+   "hair_color": "2A201D",
+   "face": "kacamata",
+   "voice": "F1",
+   "pitch": 1.02,
+   "speed": 0.97,
+   "id": "bu_guru"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "ms": 2400,
+   "set": "lapangan",
+   "light": "pagi",
+   "cast": [
+    "sari"
+   ],
+   "props": [
+    "sepatu"
+   ],
+   "camera": "detail_benda",
+   "actions": [],
+   "speech": [
+    {
+     "id": "s1_1",
+     "speaker": "narrator",
+     "words": "Hari ini Raka tampil beda.",
+     "text_display": "Hari ini Raka tampil beda.",
+     "text_spoken": "Hari ini Raka tampil beda.",
+     "emotion": "hangat",
+     "locked": true,
+     "wav_ref": "dialogue/s1_1.wav",
+     "measured_ms": 1530,
+     "start_ms": 240,
+     "end_ms": 1770,
+     "voice": "M2",
+     "voice_id": "M2",
+     "source": "Supertonic 3 M2",
+     "hash": "bc9b31bf389337b47a8b96d83a5cdc9f573f0fc917e1ad1d3bda1cc6204ac4d4"
+    }
+   ],
+   "sfx": [],
+   "callout": null,
+   "scene_id": "scene_1",
+   "shot_id": "s1",
+   "intent": "detail",
+   "subject_ids": [
+    "sari"
+   ],
+   "framing": "detail_benda",
+   "look_at": "subject",
+   "start_frame": 0,
+   "end_exclusive": 72,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   },
+   "direction": "senang"
+  },
+  {
+   "id": "s2",
+   "ms": 3300,
+   "set": "lapangan",
+   "light": "pagi",
+   "cast": [
+    "raka",
+    "bu_guru"
+   ],
+   "props": [
+    "tas"
+   ],
+   "camera": "dua_tokoh",
+   "actions": [
+    {
+     "who": "bu_guru",
+     "verb": "menunduk",
+     "target": null,
+     "start_ms": 264,
+     "end_ms": 1122
+    },
+    {
+     "who": "bu_guru",
+     "verb": "tunjuk",
+     "target": "tas",
+     "start_ms": 1188,
+     "end_ms": 2046
+    },
+    {
+     "who": "raka",
+     "verb": "garuk_kepala",
+     "target": null,
+     "start_ms": 825,
+     "end_ms": 2046
+    }
+   ],
+   "speech": [
+    {
+     "id": "s2_1",
+     "speaker": "bu_guru",
+     "words": "Raka, sepatumu mana?",
+     "text_display": "Raka, sepatumu mana?",
+     "text_spoken": "Raka, sepatumu mana?",
+     "emotion": "lembut",
+     "locked": true,
+     "wav_ref": "dialogue/s2_1.wav",
+     "measured_ms": 1157,
+     "start_ms": 330,
+     "end_ms": 1487,
+     "voice": "F1",
+     "voice_id": "F1",
+     "source": "Supertonic 3 F1",
+     "hash": "a1edc9dbfcc7be00f3acacdf834b39714e5d564dab764c2e13dd88b970810983"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "ketuk",
+     "at_ms": 165
+    }
+   ],
+   "callout": null,
+   "scene_id": "scene_1",
+   "shot_id": "s2",
+   "intent": "dialogue",
+   "subject_ids": [
+    "raka",
+    "bu_guru"
+   ],
+   "framing": "dua_tokoh",
+   "look_at": "subject",
+   "start_frame": 72,
+   "end_exclusive": 171,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   },
+   "direction": "senang"
+  },
+  {
+   "id": "s3",
+   "ms": 3700,
+   "set": "lapangan",
+   "light": "pagi",
+   "cast": [
+    "raka"
+   ],
+   "props": [
+    "tas",
+    "tali"
+   ],
+   "camera": "dekat",
+   "actions": [
+    {
+     "who": "raka",
+     "verb": "buka_tas",
+     "target": "tas",
+     "start_ms": 370,
+     "end_ms": 1258
+    },
+    {
+     "who": "raka",
+     "verb": "angkat",
+     "target": "tali",
+     "start_ms": 1628,
+     "end_ms": 2738
+    },
+    {
+     "who": "raka",
+     "verb": "angkat_bahu",
+     "target": null,
+     "start_ms": 2812,
+     "end_ms": 3478
+    }
+   ],
+   "speech": [
+    {
+     "id": "s3_1",
+     "speaker": "raka",
+     "words": "Tertinggal, Bu. Talinya ikut saya.",
+     "text_display": "Tertinggal, Bu. Talinya ikut saya.",
+     "text_spoken": "Tertinggal, Bu. Talinya ikut saya.",
+     "emotion": "ceria",
+     "locked": true,
+     "wav_ref": "dialogue/s3_1.wav",
+     "measured_ms": 2025,
+     "start_ms": 148,
+     "end_ms": 2173,
+     "voice": "M5",
+     "voice_id": "M5",
+     "source": "Supertonic 3 M5",
+     "hash": "9c2462fa90ad50a62f3ef258d51fb5023387d4848ddb7fe831d9617d1fdda875"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "ritsleting",
+     "at_ms": 1221
+    }
+   ],
+   "callout": null,
+   "scene_id": "scene_2",
+   "shot_id": "s3",
+   "intent": "dialogue",
+   "subject_ids": [
+    "raka"
+   ],
+   "framing": "dekat",
+   "look_at": "subject",
+   "start_frame": 171,
+   "end_exclusive": 282,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   },
+   "direction": "senang"
+  },
+  {
+   "id": "s4",
+   "ms": 2800,
+   "set": "lapangan",
+   "light": "pagi",
+   "cast": [
+    "bu_guru"
+   ],
+   "props": [
+    "peluit"
+   ],
+   "camera": "dekat",
+   "actions": [
+    {
+     "who": "bu_guru",
+     "verb": "angkat_brow",
+     "target": null,
+     "start_ms": 168,
+     "end_ms": 616
+    },
+    {
+     "who": "bu_guru",
+     "verb": "pegang",
+     "target": "peluit",
+     "start_ms": 448,
+     "end_ms": 2576
+    },
+    {
+     "who": "bu_guru",
+     "verb": "tertawa",
+     "target": null,
+     "start_ms": 840,
+     "end_ms": 2016
+    },
+    {
+     "who": "bu_guru",
+     "verb": "mengangguk",
+     "target": null,
+     "start_ms": 2072,
+     "end_ms": 2576
+    }
+   ],
+   "speech": [],
+   "sfx": [
+    {
+     "sound": "peluit",
+     "at_ms": 2352
+    }
+   ],
+   "callout": null,
+   "scene_id": "scene_2",
+   "shot_id": "s4",
+   "intent": "reaction",
+   "subject_ids": [
+    "bu_guru"
+   ],
+   "framing": "dekat",
+   "look_at": "subject",
+   "start_frame": 282,
+   "end_exclusive": 366,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   },
+   "direction": "senang"
+  },
+  {
+   "id": "s5",
+   "ms": 2800,
+   "set": "lapangan",
+   "light": "pagi",
+   "cast": [
+    "raka",
+    "bu_guru"
+   ],
+   "props": [
+    "tas",
+    "tali",
+    "peluit"
+   ],
+   "camera": "gerak_mendekat",
+   "actions": [
+    {
+     "who": "raka",
+     "verb": "lambai",
+     "target": null,
+     "start_ms": 392,
+     "end_ms": 1456
+    },
+    {
+     "who": "raka",
+     "verb": "angkat_bahu",
+     "target": null,
+     "start_ms": 1512,
+     "end_ms": 2296
+    },
+    {
+     "who": "bu_guru",
+     "verb": "tertawa",
+     "target": null,
+     "start_ms": 560,
+     "end_ms": 2128
+    },
+    {
+     "who": "bu_guru",
+     "verb": "mengangguk",
+     "target": null,
+     "start_ms": 840,
+     "end_ms": 1680
+    }
+   ],
+   "speech": [],
+   "sfx": [],
+   "callout": null,
+   "scene_id": "scene_3",
+   "shot_id": "s5",
+   "intent": "reaction",
+   "subject_ids": [
+    "raka",
+    "bu_guru"
+   ],
+   "framing": "gerak_mendekat",
+   "look_at": "subject",
+   "start_frame": 366,
+   "end_exclusive": 450,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   },
+   "direction": "netral"
+  }
+ ],
+ "voice": {
+  "sample_rate": 48000,
+  "lines": 3,
+  "sources": [
+   "Supertonic 3 F1",
+   "Supertonic 3 M2",
+   "Supertonic 3 M5"
+  ],
+  "captions": 4,
+  "version": "6.2",
+  "lipsync": "rms_envelope_approx",
+  "engine_order": [
+   "supertonic",
+   "piper",
+   "espeak"
+  ]
+ }
+}

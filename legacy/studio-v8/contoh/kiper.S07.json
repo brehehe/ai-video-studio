@@ -1,0 +1,22 @@
+{
+  "shot_id": "S07",
+  "frames": [
+    384,
+    480
+  ],
+  "dialogue": [
+    {
+      "id": "S07_raka_01",
+      "speaker": "raka",
+      "voice_id": "raka_id_01",
+      "text": "Pak! Mau jadi kiper tim kami?",
+      "delivery": "bersemangat, sedikit terengah",
+      "frames": [
+        400,
+        472
+      ],
+      "audio_asset_id": "S07_raka_01",
+      "lip_sync_target": "raka"
+    }
+  ]
+}

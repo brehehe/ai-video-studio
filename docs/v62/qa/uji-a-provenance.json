@@ -1,0 +1,158 @@
+{
+ "version": "6.2",
+ "schema": "studio62",
+ "engine": "v6.2",
+ "created_at": "2026-12-27T08:19:02+0700",
+ "project": {
+  "title": "KUAHNYA MANA?!",
+  "title_mode": "hook",
+  "idea": "Buat animasi kartun 3D vertikal 15 detik berjudul \"KUAHNYA MANA?!\" di gerobak bakso Indonesia pada sore yang hangat. Dika berjaket kuning meminta sedikit kuah. Bang Udin bercelemek biru menuruti permintaannya terlalu harfiah dan hanya menjatuhkan satu tetes dari sendok sayur besar. Dika melirik mangkuk, menatap pedagang dan bertanya polos, \"Bang, itu kuah apa obat mata?\" Hadirkan narator Indonesia yang hangat, suara Dika dan Bang Udin yang berbeda, bunyi satu tetes serta reaksi pedagang yang pelan-pelan menyembunyikan sendok. Mulai dengan judul putih-kuning bergaris gelap di atas aksi. Gunakan tiga adegan, beberapa sudut kamera, detail tetes dan close-up wajah. Subtitle per frasa, tanpa label adegan, tanpa watermark. Render 720 x 1280 pada 30 fps asli, lalu jalankan pemeriksaan suara dan video.",
+  "genre": "sehari",
+  "ratio": "9:16",
+  "fps": 30,
+  "duration_ms": 15000,
+  "narrator_id": "M2",
+  "narration": "hybrid"
+ },
+ "planner": {
+  "mode": "pattern",
+  "model": "pattern-v1",
+  "template": "kuah"
+ },
+ "seed": 993834,
+ "assets": {
+  "cast": [
+   {
+    "id": "dika",
+    "rig": "anak",
+    "shirt": "F2B824",
+    "pants": "2C3E5E",
+    "voice": "M5",
+    "apron": null,
+    "face": null
+   },
+   {
+    "id": "bang_udin",
+    "rig": "dewasa",
+    "shirt": "E9DCC0",
+    "pants": "343B4A",
+    "voice": "M3",
+    "apron": "2F72B8",
+    "face": "kumis"
+   }
+  ],
+  "sets": [
+   "gang"
+  ],
+  "props": [
+   "gerobak",
+   "mangkok",
+   "sendok",
+   "tetes"
+  ],
+  "cameras": [
+   "dekat",
+   "detail_benda",
+   "dua_tokoh",
+   "reaksi"
+  ],
+  "voices": [
+   "Supertonic 3 M2",
+   "Supertonic 3 M3",
+   "Supertonic 3 M5"
+  ]
+ },
+ "speech": {
+  "lines": 4,
+  "captions": 5,
+  "engine_order": [
+   "supertonic",
+   "piper",
+   "espeak"
+  ],
+  "failed_engines": {},
+  "lipsync": "rms_envelope_approx"
+ },
+ "runtime": {
+  "python": "3.12.3",
+  "platform": "Linux-6.8.0-155-generic-x86_64-with-glibc2.39",
+  "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "ffprobe": "ffprobe version 6.1.1-3ubuntu5 Copyright (c) 2007-2023 the FFmpeg developers"
+ },
+ "constraints": {
+  "cpu_only": true,
+  "no_paid_api": true,
+  "no_network_during_render": true,
+  "no_watermark": true,
+  "scene_labels": false,
+  "title_overlay": true,
+  "callouts": false
+ },
+ "files": {
+  "plan.json": {
+   "sha256": "7ed22afa3a8e1ba46fec2bf5b17cce882c58f6440d5ddfe337f7cc199f851346",
+   "bytes": 12037
+  },
+  "voice.json": {
+   "sha256": "68f4a43c8a646159996b3b836a99bf6d115bf0965ecc075fca518019b38c42ea",
+   "bytes": 6776
+  },
+  "teks.srt": {
+   "sha256": "9c4e52100cab7d8b53c4686c86c545d5744e81e18118b5cda3f94b8f422f09c6",
+   "bytes": 261
+  },
+  "title.ass": {
+   "sha256": "6e7a5341b1b74bf9e0e7e1832168cbf2639835aeba9509eba46ac28daa7040bd",
+   "bytes": 768
+  },
+  "subs.ass": {
+   "sha256": "dae55ab8f3b8c81e95e1793a676db33d4bb7adee7a514d0d5d7553556c50f6e0",
+   "bytes": 1186
+  },
+  "audio.wav": {
+   "sha256": "323e2db79f259db26174a4454289175d9eedc0ee5226fd1ed0aae2a5f64b8f11",
+   "bytes": 1440044
+  },
+  "dialog_stem.wav": {
+   "sha256": "f5bf26dbaaad0ea240d552caf99a7666814ed07c38feea559430a2bd589b6644",
+   "bytes": 1440044
+  },
+  "narrator_stem.wav": {
+   "sha256": "001f1a2654f98b2fa0935a99fa632229e83aa4cac124cfb5894ec4cdc7b96a37",
+   "bytes": 1440044
+  },
+  "actor_stem.wav": {
+   "sha256": "c4286903f672980148fcd0b3b5693caf10ae3df5f7924e6ff5a72178af397ae9",
+   "bytes": 1440044
+  },
+  "sfx_stem.wav": {
+   "sha256": "4c7e468e42c06a6817a03f192416917babd4afff669e6b9c075e006138334bf9",
+   "bytes": 1440044
+  },
+  "ambience_stem.wav": {
+   "sha256": "25d7b38585f113536e659629f1be78f7130da875eac6ff90098576b7c6c4df4d",
+   "bytes": 1440044
+  },
+  "video.mp4": {
+   "sha256": "0114a3ed02399a0d500130c2ee8365323d38189c7b21723daa9c8508a74dcaa2",
+   "bytes": 3777900
+  },
+  "poster.png": {
+   "sha256": "40e27245b9c869742f916268cf6d3c8131361f1d7eaedffafc103785cf61de8a",
+   "bytes": 524655
+  },
+  "mix_report.json": {
+   "sha256": "19ca024195330fa5cb3f66d3074b76b405111034718f32daf93182d23cd3dcb2",
+   "bytes": 4357
+  },
+  "render_report.json": {
+   "sha256": "4dc3996536896d57c3f686dd5951948bee44251255801cda0b34f6d4ec9dab15",
+   "bytes": 1759
+  }
+ },
+ "overlays": {
+  "title": true,
+  "subtitle_burn": true,
+  "callout_burn": false
+ }
+}

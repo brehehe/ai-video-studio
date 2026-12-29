@@ -1,0 +1,197 @@
+{
+ "version": "2.0",
+ "style": "human_realistic",
+ "scenes": [
+  {
+   "scene_order": 1,
+   "kind": null,
+   "analysis": {
+    "file": "scene_01_y1ycgx.png",
+    "width": 48,
+    "height": 64,
+    "brightness": 0.729,
+    "saturation": 0.414,
+    "warmth": 0.395,
+    "green_bottom": 0.089,
+    "horizon_ratio": 0.672,
+    "subject_side": "center",
+    "side_scores": {
+     "left": 0.33,
+     "center": 0.35,
+     "right": 0.32
+    },
+    "light": "sore",
+    "mood": "sore hangat",
+    "camera_hint": "lebar",
+    "palette": {
+     "sky": "F5BB6E",
+     "ground": "EBE9A5",
+     "far": "E0BC7C",
+     "grass": "EBE9A5"
+    },
+    "dominant_colors": [
+     "FDE6A6",
+     "F4A963",
+     "9D5837",
+     "B3C0BA"
+    ],
+    "method": "local-cpu-ffmpeg-numpy",
+    "note": "Ilustrasi dipakai sebagai acuan palet, suasana cahaya, komposisi/blocking, dan saran kamera; elemen akhir dirender seragam mengikuti gaya proyek."
+   },
+   "set": "gang",
+   "light": "sore",
+   "camera": "lebar",
+   "cast": [
+    "nc_773a1c9a53",
+    "nc_7e3a7b8a4a",
+    "nc_e50e70e8ce"
+   ],
+   "speech": [
+    {
+     "speaker": "narrator",
+     "words": "Sore itu, Sari dan Jaka datang ke gerobak bakso di pinggir kampung."
+    },
+    {
+     "speaker": "nc_e50e70e8ce",
+     "words": "Jak, mangkuknya sudah dibawa?"
+    },
+    {
+     "speaker": "nc_773a1c9a53",
+     "words": "Sudah dong! Biar banyak kuahnya."
+    }
+   ],
+   "palette_override": {
+    "sky": "FFB45F",
+    "ground": "F4E08E",
+    "far": "E9B46B",
+    "grass": "F4E08E"
+   },
+   "blocking": null
+  },
+  {
+   "scene_order": 2,
+   "kind": null,
+   "analysis": {
+    "file": "scene_02_uz3ya8.png",
+    "width": 48,
+    "height": 64,
+    "brightness": 0.729,
+    "saturation": 0.414,
+    "warmth": 0.395,
+    "green_bottom": 0.089,
+    "horizon_ratio": 0.672,
+    "subject_side": "center",
+    "side_scores": {
+     "left": 0.33,
+     "center": 0.35,
+     "right": 0.32
+    },
+    "light": "sore",
+    "mood": "sore hangat",
+    "camera_hint": "lebar",
+    "palette": {
+     "sky": "F5BB6E",
+     "ground": "EBE9A5",
+     "far": "E0BC7C",
+     "grass": "EBE9A5"
+    },
+    "dominant_colors": [
+     "FDE6A6",
+     "F4A963",
+     "9D5837",
+     "B3C0BA"
+    ],
+    "method": "local-cpu-ffmpeg-numpy",
+    "note": "Ilustrasi dipakai sebagai acuan palet, suasana cahaya, komposisi/blocking, dan saran kamera; elemen akhir dirender seragam mengikuti gaya proyek."
+   },
+   "set": "gang",
+   "light": "sore",
+   "camera": "dua_tokoh",
+   "cast": [
+    "nc_773a1c9a53",
+    "nc_e50e70e8ce"
+   ],
+   "speech": [
+    {
+     "speaker": "nc_e50e70e8ce",
+     "words": "Astaga, Jaka! Itu baskom buat nyuci baju!"
+    }
+   ],
+   "palette_override": {
+    "sky": "FFB45F",
+    "ground": "F4E08E",
+    "far": "E9B46B",
+    "grass": "F4E08E"
+   },
+   "blocking": {
+    "nc_773a1c9a53": -0.42,
+    "nc_e50e70e8ce": 0.42
+   }
+  },
+  {
+   "scene_order": 3,
+   "kind": null,
+   "analysis": {
+    "file": "scene_03_frri7n.png",
+    "width": 48,
+    "height": 64,
+    "brightness": 0.729,
+    "saturation": 0.414,
+    "warmth": 0.395,
+    "green_bottom": 0.089,
+    "horizon_ratio": 0.672,
+    "subject_side": "center",
+    "side_scores": {
+     "left": 0.33,
+     "center": 0.35,
+     "right": 0.32
+    },
+    "light": "sore",
+    "mood": "sore hangat",
+    "camera_hint": "lebar",
+    "palette": {
+     "sky": "F5BB6E",
+     "ground": "EBE9A5",
+     "far": "E0BC7C",
+     "grass": "EBE9A5"
+    },
+    "dominant_colors": [
+     "FDE6A6",
+     "F4A963",
+     "9D5837",
+     "B3C0BA"
+    ],
+    "method": "local-cpu-ffmpeg-numpy",
+    "note": "Ilustrasi dipakai sebagai acuan palet, suasana cahaya, komposisi/blocking, dan saran kamera; elemen akhir dirender seragam mengikuti gaya proyek."
+   },
+   "set": "gang",
+   "light": "sore",
+   "camera": "gerak_mendekat",
+   "cast": [
+    "nc_773a1c9a53",
+    "nc_7e3a7b8a4a",
+    "nc_e50e70e8ce"
+   ],
+   "speech": [
+    {
+     "speaker": "nc_7e3a7b8a4a",
+     "words": "Mas, mau beli bakso atau pindahan gerobak?"
+    },
+    {
+     "speaker": "nc_773a1c9a53",
+     "words": "Loh, katanya boleh bawa wadah sendiri, Pak?"
+    }
+   ],
+   "palette_override": {
+    "sky": "FFB45F",
+    "ground": "F4E08E",
+    "far": "E9B46B",
+    "grass": "F4E08E"
+   },
+   "blocking": null
+  }
+ ],
+ "title": "Beli Bakso Bawa Baskom Raksasa",
+ "total_ms": 21500,
+ "fps": 30
+}

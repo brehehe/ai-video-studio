@@ -1,0 +1,3 @@
+{"version":7,"title":"Dua sahabat","cast":{"nia":{},"ayu":{"color":"D85665","hair":"693521","skin":"B76842"}},"scenes":[
+{"location":"garden","duration":2,"camera":"static","actors":[{"id":"nia","x":-0.51,"action":"wave"},{"id":"ayu","x":0.50,"action":"idle"}],"speaker":"nia","caption":"Hai, Ayu!"},
+{"location":"garden","duration":2,"camera":"static","actors":[{"id":"nia","x":-0.51,"action":"idle"},{"id":"ayu","x":0.50,"action":"nod"}],"speaker":"ayu","caption":"Selamat pagi, Nia."}]}

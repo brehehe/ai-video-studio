@@ -1,0 +1,46 @@
+# ===== Secrets & environment =====
+.env
+.env.*
+!.env.example
+/backend/.env
+/backend/.env.*
+!/backend/.env.example
+/backend/auth.json
+/auth.json
+
+# ===== Dependencies & build output =====
+**/node_modules/
+/backend/vendor/
+/backend/public/build/
+/backend/public/hot
+/backend/public/storage
+/backend/bootstrap/cache/*
+!/backend/bootstrap/cache/.gitignore
+
+# ===== Laravel runtime / storage (data produksi tidak di-commit) =====
+/backend/storage/
+
+# ===== Logs & caches =====
+*.log
+/backend/.phpunit.result.cache
+/backend/.phpunit.cache/
+/backend/.phpunit.result.cache
+.phpunit.result.cache
+**/__pycache__/
+*.py[cod]
+*.sqlite*
+!/backend/database/.gitignore
+
+# ===== Legacy / generated heavy media =====
+/studio62/*.mp4
+/studio62/film/
+/docs/v2/qa/
+/backend/tools/v61/voice-tests/
+
+# ===== OS / editor / misc =====
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+/backend/Totiyono

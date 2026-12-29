@@ -1,0 +1,15 @@
+{
+  "version": 7,
+  "title": "Nia dan bunga pagi",
+  "cast": {"nia": {"color":"13858A","hair":"3C2231","skin":"ECA06F"}},
+  "scenes": [
+    {"location":"bedroom","duration":3,"camera":"push",
+     "actors":[{"id":"nia","x":0,"action":"wave"}],
+     "speaker":"nia","caption":"Selamat pagi! Aku Nia."},
+    {"location":"garden","duration":2,"camera":"follow",
+     "actors":[{"id":"nia","x":-0.55,"to":0.25,"action":"walk"}]},
+    {"location":"garden","duration":3,"camera":"push",
+     "actors":[{"id":"nia","x":0.25,"action":"nod"}],
+     "speaker":"nia","caption":"Lihat! Bunganya sudah mekar."}
+  ]
+}

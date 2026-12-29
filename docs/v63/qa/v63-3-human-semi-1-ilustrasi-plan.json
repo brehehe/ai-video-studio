@@ -1,0 +1,759 @@
+{
+ "version": "6.2",
+ "schema": "nonu_v2",
+ "source": "nonu_v2",
+ "title": "Beli Bakso Bawa Baskom Raksasa",
+ "title_mode": "hook",
+ "style": "human_realistic",
+ "style_id": "human_realistic",
+ "ratio": "9:16",
+ "width": 720,
+ "height": 1280,
+ "fps": 30,
+ "seed": 1278430413,
+ "duration_ms": 21500,
+ "target_ms": 21500,
+ "idea": "Sore itu, Sari dan Jaka mendatangi gerobak bakso. Sari hanya minta Jaka membawa mangkuk, tetapi Jaka datang membawa baskom raksasa. Penjual bakso pun bingung.",
+ "premise": "Sore itu, Sari dan Jaka mendatangi gerobak bakso. Sari hanya minta Jaka membawa mangkuk, tetapi Jaka datang membawa baskom raksasa. Penjual bakso pun bingung.",
+ "genre": "cerita",
+ "narrator_id": "F2",
+ "narration": "hybrid",
+ "captions": "burned_and_srt",
+ "speaker_consistency": true,
+ "audio_required": true,
+ "camera": "story_driven",
+ "missing_assets": [],
+ "options": {
+  "duration_seconds": 22,
+  "ratio": "9:16",
+  "fps": 30,
+  "title_mode": "hook",
+  "callouts": false,
+  "background": "soft",
+  "audio_profile": "clear",
+  "bgm": true,
+  "source": "nonu_v2"
+ },
+ "planner": {
+  "mode": "nonu-hybrid",
+  "model": "parser-lokal+image-analysis"
+ },
+ "narrator": {
+  "voice": "F2",
+  "pitch": 1.0,
+  "speed": 1.0
+ },
+ "cast": [
+  {
+   "id": "nc_773a1c9a53",
+   "character_id": "773a1c9a-536d-48eb-9d44-f0c45cbf48ce",
+   "label": "Jaka",
+   "name": "Jaka",
+   "rig": "dewasa",
+   "shirt": "3F7F5F",
+   "pants": "2C3550",
+   "hair": "pendek",
+   "hair_color": "201A18",
+   "face": "",
+   "apron": "",
+   "skin": "E3B088",
+   "style_type": "human_realistic",
+   "voice": "M2",
+   "pitch": 0.98,
+   "speed": 0.98,
+   "age": 32,
+   "gender": "laki-laki",
+   "custom": true,
+   "aliases": [
+    "jaka",
+    "@jaka"
+   ],
+   "prompt_dna": "Jaka, 32 tahun, gaya kartun 3D, laki-laki, pakaian 3F7F5F."
+  },
+  {
+   "id": "nc_7e3a7b8a4a",
+   "character_id": "7e3a7b8a-4a6a-426a-ba50-d63f1f2dc684",
+   "label": "Penjual Bakso",
+   "name": "Penjual Bakso",
+   "rig": "dewasa",
+   "shirt": "E9DCC0",
+   "pants": "343B4A",
+   "hair": "pendek",
+   "hair_color": "2A2320",
+   "face": "kumis",
+   "apron": "",
+   "skin": "E3B088",
+   "style_type": "human_realistic",
+   "voice": "M1",
+   "pitch": 0.9,
+   "speed": 0.92,
+   "age": 56,
+   "gender": "laki-laki",
+   "custom": true,
+   "aliases": [
+    "penjual bakso",
+    "@penjualbakso",
+    "penjualbakso"
+   ],
+   "prompt_dna": "Penjual Bakso, 56 tahun, gaya kartun 3D, laki-laki, pakaian E9DCC0."
+  },
+  {
+   "id": "nc_e50e70e8ce",
+   "character_id": "e50e70e8-ce13-412d-9e01-b7aced712e9c",
+   "label": "Sari",
+   "name": "Sari",
+   "rig": "dewasa",
+   "shirt": "2F7FC1",
+   "pants": "6E3550",
+   "hair": "kuncir",
+   "hair_color": "241D1C",
+   "face": "",
+   "apron": "",
+   "skin": "E3B088",
+   "style_type": "human_realistic",
+   "voice": "F1",
+   "pitch": 1.02,
+   "speed": 1.02,
+   "age": 28,
+   "gender": "perempuan",
+   "custom": true,
+   "aliases": [
+    "sari",
+    "@sari"
+   ],
+   "prompt_dna": "Sari, 28 tahun, gaya kartun 3D, perempuan, pakaian 2F7FC1."
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "ms": 9000,
+   "set": "gang",
+   "light": "sore",
+   "cast": [
+    "nc_773a1c9a53",
+    "nc_7e3a7b8a4a",
+    "nc_e50e70e8ce"
+   ],
+   "props": [
+    "gerobak",
+    "mangkok",
+    "sendok"
+   ],
+   "camera": "lebar",
+   "actions": [
+    {
+     "who": "nc_773a1c9a53",
+     "verb": "tertawa",
+     "target": null,
+     "start_ms": 1620,
+     "end_ms": 7560
+    },
+    {
+     "who": "nc_773a1c9a53",
+     "verb": "mengangguk",
+     "target": null,
+     "start_ms": 4140,
+     "end_ms": 6480
+    },
+    {
+     "who": "nc_7e3a7b8a4a",
+     "verb": "tertawa",
+     "target": null,
+     "start_ms": 1980,
+     "end_ms": 7560
+    },
+    {
+     "who": "nc_7e3a7b8a4a",
+     "verb": "mengangguk",
+     "target": null,
+     "start_ms": 4500,
+     "end_ms": 6480
+    },
+    {
+     "who": "nc_e50e70e8ce",
+     "verb": "tertawa",
+     "target": null,
+     "start_ms": 2340,
+     "end_ms": 7560
+    },
+    {
+     "who": "nc_e50e70e8ce",
+     "verb": "mengangguk",
+     "target": null,
+     "start_ms": 4860,
+     "end_ms": 6480
+    }
+   ],
+   "speech": [
+    {
+     "id": "s1_1",
+     "speaker": "narrator",
+     "words": "Sore itu, Sari dan Jaka datang ke gerobak bakso di pinggir kampung.",
+     "text_display": "Sore itu, Sari dan Jaka datang ke gerobak bakso di pinggir kampung.",
+     "text_spoken": "Sore itu, Sari dan Jaka datang ke gerobak bakso di pinggir kampung.",
+     "emotion": "hangat",
+     "locked": true,
+     "wav_ref": "dialogue/s1_1.wav",
+     "measured_ms": 3709,
+     "start_ms": 720,
+     "end_ms": 4429,
+     "voice": "F2",
+     "voice_id": "F2",
+     "source": "Supertonic 3 F2",
+     "hash": "1d70aab6526bd49d777700e9d04966001bc55658379b63b4560e0e4b7584e48f"
+    },
+    {
+     "id": "s1_2",
+     "speaker": "nc_e50e70e8ce",
+     "words": "Jak, mangkuknya sudah dibawa?",
+     "text_display": "Jak, mangkuknya sudah dibawa?",
+     "text_spoken": "Jak, mangkuknya sudah dibawa?",
+     "emotion": "penasaran",
+     "locked": true,
+     "wav_ref": "dialogue/s1_2.wav",
+     "measured_ms": 1486,
+     "start_ms": 4559,
+     "end_ms": 6045,
+     "voice": "F1",
+     "voice_id": "F1",
+     "source": "Supertonic 3 F1",
+     "hash": "17c76c212c147ab09b9c73e2c4c2344efd7705062d543624da543eec159153cd"
+    },
+    {
+     "id": "s1_3",
+     "speaker": "nc_773a1c9a53",
+     "words": "Sudah dong! Biar banyak kuahnya.",
+     "text_display": "Sudah dong! Biar banyak kuahnya.",
+     "text_spoken": "Sudah dong! Biar banyak kuahnya.",
+     "emotion": "terkejut",
+     "locked": true,
+     "wav_ref": "dialogue/s1_3.wav",
+     "measured_ms": 1978,
+     "start_ms": 6175,
+     "end_ms": 8153,
+     "voice": "M2",
+     "voice_id": "M2",
+     "source": "Supertonic 3 M2",
+     "hash": "ed0078c8afcef76ff67c643b8e849b5a82a9796313dddc91f330ee7198bdbe45"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "langkah",
+     "at_ms": 1620
+    },
+    {
+     "sound": "sendok",
+     "at_ms": 2250
+    }
+   ],
+   "callout": null,
+   "scene_order": 1,
+   "kind": "scene",
+   "start_frame": 0,
+   "end_exclusive": 270,
+   "palette": {
+    "sky": "FFB45F",
+    "ground": "F4E08E",
+    "far": "E9B46B",
+    "grass": "F4E08E"
+   },
+   "action_emotion": "tersenyum ramah",
+   "has_illustration": true,
+   "scene_id": "scene_1",
+   "shot_id": "s1",
+   "intent": "dialogue",
+   "subject_ids": [
+    "nc_773a1c9a53",
+    "nc_7e3a7b8a4a",
+    "nc_e50e70e8ce"
+   ],
+   "framing": "lebar",
+   "look_at": "subject",
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   }
+  },
+  {
+   "id": "s2",
+   "ms": 5000,
+   "set": "gang",
+   "light": "sore",
+   "cast": [
+    "nc_773a1c9a53",
+    "nc_e50e70e8ce"
+   ],
+   "props": [
+    "gerobak",
+    "mangkok",
+    "baskom"
+   ],
+   "camera": "dua_tokoh",
+   "actions": [
+    {
+     "who": "nc_773a1c9a53",
+     "verb": "kaget",
+     "target": null,
+     "start_ms": 900,
+     "end_ms": 4200
+    },
+    {
+     "who": "nc_773a1c9a53",
+     "verb": "angkat_brow",
+     "target": null,
+     "start_ms": 2300,
+     "end_ms": 3600
+    },
+    {
+     "who": "nc_e50e70e8ce",
+     "verb": "kaget",
+     "target": null,
+     "start_ms": 1100,
+     "end_ms": 4200
+    },
+    {
+     "who": "nc_e50e70e8ce",
+     "verb": "angkat_brow",
+     "target": null,
+     "start_ms": 2500,
+     "end_ms": 3600
+    }
+   ],
+   "speech": [
+    {
+     "id": "s2_1",
+     "speaker": "nc_e50e70e8ce",
+     "words": "Astaga, Jaka! Itu baskom buat nyuci baju!",
+     "text_display": "Astaga, Jaka! Itu baskom buat nyuci baju!",
+     "text_spoken": "Astaga, Jaka! Itu baskom buat nyuci baju!",
+     "emotion": "terkejut",
+     "locked": true,
+     "wav_ref": "dialogue/s2_1.wav",
+     "measured_ms": 3278,
+     "start_ms": 400,
+     "end_ms": 3678,
+     "voice": "F1",
+     "voice_id": "F1",
+     "source": "Supertonic 3 F1",
+     "hash": "dc91f2f2eea92f3da383b7cef4c3552f268058d66cb9cb01dc6fa0ef390ec9ed"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "sendok",
+     "at_ms": 1250
+    }
+   ],
+   "callout": null,
+   "scene_order": 2,
+   "kind": "scene",
+   "start_frame": 270,
+   "end_exclusive": 420,
+   "palette": {
+    "sky": "FFB45F",
+    "ground": "F4E08E",
+    "far": "E9B46B",
+    "grass": "F4E08E"
+   },
+   "blocking": {
+    "nc_773a1c9a53": -0.42,
+    "nc_e50e70e8ce": 0.42
+   },
+   "action_emotion": "kaget",
+   "has_illustration": true,
+   "scene_id": "scene_2",
+   "shot_id": "s2",
+   "intent": "dialogue",
+   "subject_ids": [
+    "nc_773a1c9a53",
+    "nc_e50e70e8ce"
+   ],
+   "framing": "dua_tokoh",
+   "look_at": "subject",
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   }
+  },
+  {
+   "id": "s3",
+   "ms": 7500,
+   "set": "gang",
+   "light": "sore",
+   "cast": [
+    "nc_773a1c9a53",
+    "nc_7e3a7b8a4a",
+    "nc_e50e70e8ce"
+   ],
+   "props": [
+    "gerobak",
+    "mangkok"
+   ],
+   "camera": "gerak_mendekat",
+   "actions": [
+    {
+     "who": "nc_773a1c9a53",
+     "verb": "garuk_kepala",
+     "target": null,
+     "start_ms": 1350,
+     "end_ms": 6300
+    },
+    {
+     "who": "nc_773a1c9a53",
+     "verb": "angkat_bahu",
+     "target": null,
+     "start_ms": 3450,
+     "end_ms": 5400
+    },
+    {
+     "who": "nc_7e3a7b8a4a",
+     "verb": "garuk_kepala",
+     "target": null,
+     "start_ms": 1650,
+     "end_ms": 6300
+    },
+    {
+     "who": "nc_7e3a7b8a4a",
+     "verb": "angkat_bahu",
+     "target": null,
+     "start_ms": 3750,
+     "end_ms": 5400
+    },
+    {
+     "who": "nc_e50e70e8ce",
+     "verb": "garuk_kepala",
+     "target": null,
+     "start_ms": 1950,
+     "end_ms": 6300
+    },
+    {
+     "who": "nc_e50e70e8ce",
+     "verb": "angkat_bahu",
+     "target": null,
+     "start_ms": 4050,
+     "end_ms": 5400
+    }
+   ],
+   "speech": [
+    {
+     "id": "s3_1",
+     "speaker": "nc_7e3a7b8a4a",
+     "words": "Mas, mau beli bakso atau pindahan gerobak?",
+     "text_display": "Mas, mau beli bakso atau pindahan gerobak?",
+     "text_spoken": "Mas, mau beli bakso atau pindahan gerobak?",
+     "emotion": "penasaran",
+     "locked": true,
+     "wav_ref": "dialogue/s3_1.wav",
+     "measured_ms": 2362,
+     "start_ms": 600,
+     "end_ms": 2962,
+     "voice": "M1",
+     "voice_id": "M1",
+     "source": "Supertonic 3 M1",
+     "hash": "5bfdc3f6e3b8c09118afe4de57ffaf9935c8e16280536f9b9ad9fdb16b3dd042"
+    },
+    {
+     "id": "s3_2",
+     "speaker": "nc_773a1c9a53",
+     "words": "Loh, katanya boleh bawa wadah sendiri, Pak?",
+     "text_display": "Loh, katanya boleh bawa wadah sendiri, Pak?",
+     "text_spoken": "Loh, katanya boleh bawa wadah sendiri, Pak?",
+     "emotion": "penasaran",
+     "locked": true,
+     "wav_ref": "dialogue/s3_2.wav",
+     "measured_ms": 2277,
+     "start_ms": 3750,
+     "end_ms": 6027,
+     "voice": "M2",
+     "voice_id": "M2",
+     "source": "Supertonic 3 M2",
+     "hash": "5d2b7a251cf801fe4488db4744ffdc20522c2368896845b476d6c15a666fd7ea"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "sendok",
+     "at_ms": 1875
+    }
+   ],
+   "callout": null,
+   "scene_order": 3,
+   "kind": "scene",
+   "start_frame": 420,
+   "end_exclusive": 645,
+   "palette": {
+    "sky": "FFB45F",
+    "ground": "F4E08E",
+    "far": "E9B46B",
+    "grass": "F4E08E"
+   },
+   "action_emotion": "bingung",
+   "has_illustration": true,
+   "scene_id": "scene_3",
+   "shot_id": "s3",
+   "intent": "dialogue",
+   "subject_ids": [
+    "nc_773a1c9a53",
+    "nc_7e3a7b8a4a",
+    "nc_e50e70e8ce"
+   ],
+   "framing": "gerak_mendekat",
+   "look_at": "subject",
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   }
+  }
+ ],
+ "nonu": {
+  "project_id": "01a2baa4-beff-7326-aad3-bf3ad297275c",
+  "visual_style": "human_realistic",
+  "analyses": [
+   {
+    "scene_order": 1,
+    "kind": null,
+    "analysis": {
+     "file": "scene_01_y1ycgx.png",
+     "width": 48,
+     "height": 64,
+     "brightness": 0.729,
+     "saturation": 0.414,
+     "warmth": 0.395,
+     "green_bottom": 0.089,
+     "horizon_ratio": 0.672,
+     "subject_side": "center",
+     "side_scores": {
+      "left": 0.33,
+      "center": 0.35,
+      "right": 0.32
+     },
+     "light": "sore",
+     "mood": "sore hangat",
+     "camera_hint": "lebar",
+     "palette": {
+      "sky": "F5BB6E",
+      "ground": "EBE9A5",
+      "far": "E0BC7C",
+      "grass": "EBE9A5"
+     },
+     "dominant_colors": [
+      "FDE6A6",
+      "F4A963",
+      "9D5837",
+      "B3C0BA"
+     ],
+     "method": "local-cpu-ffmpeg-numpy",
+     "note": "Ilustrasi dipakai sebagai acuan palet, suasana cahaya, komposisi/blocking, dan saran kamera; elemen akhir dirender seragam mengikuti gaya proyek."
+    },
+    "set": "gang",
+    "light": "sore",
+    "camera": "lebar",
+    "cast": [
+     "nc_773a1c9a53",
+     "nc_7e3a7b8a4a",
+     "nc_e50e70e8ce"
+    ],
+    "speech": [
+     {
+      "speaker": "narrator",
+      "words": "Sore itu, Sari dan Jaka datang ke gerobak bakso di pinggir kampung."
+     },
+     {
+      "speaker": "nc_e50e70e8ce",
+      "words": "Jak, mangkuknya sudah dibawa?"
+     },
+     {
+      "speaker": "nc_773a1c9a53",
+      "words": "Sudah dong! Biar banyak kuahnya."
+     }
+    ],
+    "palette_override": {
+     "sky": "FFB45F",
+     "ground": "F4E08E",
+     "far": "E9B46B",
+     "grass": "F4E08E"
+    },
+    "blocking": null
+   },
+   {
+    "scene_order": 2,
+    "kind": null,
+    "analysis": {
+     "file": "scene_02_uz3ya8.png",
+     "width": 48,
+     "height": 64,
+     "brightness": 0.729,
+     "saturation": 0.414,
+     "warmth": 0.395,
+     "green_bottom": 0.089,
+     "horizon_ratio": 0.672,
+     "subject_side": "center",
+     "side_scores": {
+      "left": 0.33,
+      "center": 0.35,
+      "right": 0.32
+     },
+     "light": "sore",
+     "mood": "sore hangat",
+     "camera_hint": "lebar",
+     "palette": {
+      "sky": "F5BB6E",
+      "ground": "EBE9A5",
+      "far": "E0BC7C",
+      "grass": "EBE9A5"
+     },
+     "dominant_colors": [
+      "FDE6A6",
+      "F4A963",
+      "9D5837",
+      "B3C0BA"
+     ],
+     "method": "local-cpu-ffmpeg-numpy",
+     "note": "Ilustrasi dipakai sebagai acuan palet, suasana cahaya, komposisi/blocking, dan saran kamera; elemen akhir dirender seragam mengikuti gaya proyek."
+    },
+    "set": "gang",
+    "light": "sore",
+    "camera": "dua_tokoh",
+    "cast": [
+     "nc_773a1c9a53",
+     "nc_e50e70e8ce"
+    ],
+    "speech": [
+     {
+      "speaker": "nc_e50e70e8ce",
+      "words": "Astaga, Jaka! Itu baskom buat nyuci baju!"
+     }
+    ],
+    "palette_override": {
+     "sky": "FFB45F",
+     "ground": "F4E08E",
+     "far": "E9B46B",
+     "grass": "F4E08E"
+    },
+    "blocking": {
+     "nc_773a1c9a53": -0.42,
+     "nc_e50e70e8ce": 0.42
+    }
+   },
+   {
+    "scene_order": 3,
+    "kind": null,
+    "analysis": {
+     "file": "scene_03_frri7n.png",
+     "width": 48,
+     "height": 64,
+     "brightness": 0.729,
+     "saturation": 0.414,
+     "warmth": 0.395,
+     "green_bottom": 0.089,
+     "horizon_ratio": 0.672,
+     "subject_side": "center",
+     "side_scores": {
+      "left": 0.33,
+      "center": 0.35,
+      "right": 0.32
+     },
+     "light": "sore",
+     "mood": "sore hangat",
+     "camera_hint": "lebar",
+     "palette": {
+      "sky": "F5BB6E",
+      "ground": "EBE9A5",
+      "far": "E0BC7C",
+      "grass": "EBE9A5"
+     },
+     "dominant_colors": [
+      "FDE6A6",
+      "F4A963",
+      "9D5837",
+      "B3C0BA"
+     ],
+     "method": "local-cpu-ffmpeg-numpy",
+     "note": "Ilustrasi dipakai sebagai acuan palet, suasana cahaya, komposisi/blocking, dan saran kamera; elemen akhir dirender seragam mengikuti gaya proyek."
+    },
+    "set": "gang",
+    "light": "sore",
+    "camera": "gerak_mendekat",
+    "cast": [
+     "nc_773a1c9a53",
+     "nc_7e3a7b8a4a",
+     "nc_e50e70e8ce"
+    ],
+    "speech": [
+     {
+      "speaker": "nc_7e3a7b8a4a",
+      "words": "Mas, mau beli bakso atau pindahan gerobak?"
+     },
+     {
+      "speaker": "nc_773a1c9a53",
+      "words": "Loh, katanya boleh bawa wadah sendiri, Pak?"
+     }
+    ],
+    "palette_override": {
+     "sky": "FFB45F",
+     "ground": "F4E08E",
+     "far": "E9B46B",
+     "grass": "F4E08E"
+    },
+    "blocking": null
+   }
+  ]
+ },
+ "voice": {
+  "sample_rate": 48000,
+  "lines": 6,
+  "sources": [
+   "Supertonic 3 F1",
+   "Supertonic 3 F2",
+   "Supertonic 3 M1",
+   "Supertonic 3 M2"
+  ],
+  "captions": 13,
+  "version": "6.2",
+  "lipsync": "rms_envelope_approx",
+  "engine_order": [
+   "supertonic"
+  ]
+ }
+}

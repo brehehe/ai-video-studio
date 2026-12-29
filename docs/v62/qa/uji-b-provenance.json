@@ -1,0 +1,168 @@
+{
+ "version": "6.2",
+ "schema": "studio62",
+ "engine": "v6.2",
+ "created_at": "2026-12-27T08:22:28+0700",
+ "project": {
+  "title": "SEPATUNYA MANA?!",
+  "title_mode": "hook",
+  "idea": "Buat komedi sekolah 15 detik berjudul \"SEPATUNYA MANA?!\" dengan Raka berbaju oranye dan Bu Guru berkacamata di lapangan. Buka dari sepatu teman-temannya lalu geser ke kaus kaki Raka yang belang. Narator berkata, \"Hari ini Raka tampil beda.\" Bu Guru menunduk dan bertanya, \"Raka, sepatumu mana?\" Raka mencari di tas, mengeluarkan dua tali sepatu dan menjawab, \"Tertinggal, Bu. Talinya ikut saya.\" Potong dari tali ke wajah guru yang menahan tawa sambil menurunkan peluit. Bunyi ritsleting harus tepat saat tas terbuka. Ikuti gerak tokoh, jangan tinggalkan lapangan kosong. Pertahankan warna kaus kaki, posisi tas dan sambungan kaki di setiap frame. Akhiri dalam suasana lapangan tanpa teks penjelas.",
+  "genre": "komedi",
+  "ratio": "9:16",
+  "fps": 30,
+  "duration_ms": 15000,
+  "narrator_id": "M2",
+  "narration": "hybrid"
+ },
+ "planner": {
+  "mode": "pattern",
+  "model": "pattern-v1",
+  "template": "sepatu"
+ },
+ "seed": 944051,
+ "assets": {
+  "cast": [
+   {
+    "id": "sari",
+    "rig": "anak",
+    "shirt": "2F7FC1",
+    "pants": "6E3550",
+    "voice": "F3",
+    "apron": null,
+    "face": null
+   },
+   {
+    "id": "raka",
+    "rig": "anak",
+    "shirt": "F08A24",
+    "pants": "2C3E5E",
+    "voice": "M5",
+    "apron": null,
+    "face": null
+   },
+   {
+    "id": "bu_guru",
+    "rig": "dewasa",
+    "shirt": "6C4FA6",
+    "pants": "2F2B45",
+    "voice": "F1",
+    "apron": null,
+    "face": "kacamata"
+   }
+  ],
+  "sets": [
+   "lapangan"
+  ],
+  "props": [
+   "peluit",
+   "sepatu",
+   "tali",
+   "tas"
+  ],
+  "cameras": [
+   "dekat",
+   "detail_benda",
+   "dua_tokoh",
+   "gerak_mendekat",
+   "reaksi"
+  ],
+  "voices": [
+   "Supertonic 3 F1",
+   "Supertonic 3 M2",
+   "Supertonic 3 M5"
+  ]
+ },
+ "speech": {
+  "lines": 3,
+  "captions": 4,
+  "engine_order": [
+   "supertonic",
+   "piper",
+   "espeak"
+  ],
+  "failed_engines": {},
+  "lipsync": "rms_envelope_approx"
+ },
+ "runtime": {
+  "python": "3.12.3",
+  "platform": "Linux-6.8.0-155-generic-x86_64-with-glibc2.39",
+  "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "ffprobe": "ffprobe version 6.1.1-3ubuntu5 Copyright (c) 2007-2023 the FFmpeg developers"
+ },
+ "constraints": {
+  "cpu_only": true,
+  "no_paid_api": true,
+  "no_network_during_render": true,
+  "no_watermark": true,
+  "scene_labels": false,
+  "title_overlay": true,
+  "callouts": false
+ },
+ "files": {
+  "plan.json": {
+   "sha256": "8ca5ebdcd58404d4373a996ab02d2840df888983f61b257ca7cc3256ce363073",
+   "bytes": 9410
+  },
+  "voice.json": {
+   "sha256": "6f2c88a8c38f8e335e1cbf9aa78d406b7c39fd86eb6dd534440292ed5d8135fc",
+   "bytes": 5853
+  },
+  "teks.srt": {
+   "sha256": "6dc060b373b3c720d8186d7f3c60be622dc29aa3e5e106ed1789db542560561f",
+   "bytes": 214
+  },
+  "title.ass": {
+   "sha256": "a6377a9bbd606cb55258b9fce4b6f38782ff0bbf3a86f06765689dbdaab956d0",
+   "bytes": 770
+  },
+  "subs.ass": {
+   "sha256": "b29b851c86a38acfe2fbb263e6a7b535ee231de0e4e9b8f3dea2b9392bedf789",
+   "bytes": 1065
+  },
+  "audio.wav": {
+   "sha256": "9a2563abbedca66d8ce777f776910801e34c286e1a65df23443635c488589ec3",
+   "bytes": 1440044
+  },
+  "dialog_stem.wav": {
+   "sha256": "16d9de8c02c9183a22c4d3dfc7a68ffbfe108d8436de31638f6988c2dac560e5",
+   "bytes": 1440044
+  },
+  "narrator_stem.wav": {
+   "sha256": "975b1c4808406244feafd1c32e4b03e998eb7ebbad2c6d4bfb65c0530922faf6",
+   "bytes": 1440044
+  },
+  "actor_stem.wav": {
+   "sha256": "e84e40d94474bffd4911956fce826a39a167e143f4a865ecc3f55a21780b1595",
+   "bytes": 1440044
+  },
+  "sfx_stem.wav": {
+   "sha256": "d3e248694aaed55deb4016a607315bcc466b967fe461bd881a292e8bb2f95868",
+   "bytes": 1440044
+  },
+  "ambience_stem.wav": {
+   "sha256": "8de46e119146809e702249618db6e0b69a913b4891beb5e63f0a27668e256e04",
+   "bytes": 1440044
+  },
+  "video.mp4": {
+   "sha256": "53b1d6c310a9ca8ac55fedb9e177bf96a82450558fa4658ff69bc47945da8e30",
+   "bytes": 8494987
+  },
+  "poster.png": {
+   "sha256": "a35aef81520a03a4c1fc47c2b5997f7c870ff9ed85bfa89dcc6f583b4984c209",
+   "bytes": 640025
+  },
+  "mix_report.json": {
+   "sha256": "802c41d2d7d026e0bc228ede7812304314c84117d855b75c8e362f635e9bc85e",
+   "bytes": 3729
+  },
+  "render_report.json": {
+   "sha256": "31fff538c716097fd6d7d4f89cac615e309e9af208fe9fe9e4c4339eafdf6103",
+   "bytes": 1475
+  }
+ },
+ "overlays": {
+  "title": true,
+  "subtitle_burn": true,
+  "callout_burn": false
+ }
+}

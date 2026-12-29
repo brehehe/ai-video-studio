@@ -1,0 +1,893 @@
+{
+ "version": "6.2",
+ "schema": "studio62",
+ "title": "Raka dan Sari Berebut Buku",
+ "title_mode": "hook",
+ "style": "kampung_3d",
+ "style_id": "kampung_3d",
+ "ratio": "9:16",
+ "width": 720,
+ "height": 1280,
+ "fps": 30,
+ "seed": 62,
+ "duration_ms": 30000,
+ "target_ms": 30000,
+ "idea": "Komedi Raka dan Sari berebut buku di kelas. Ternyata buku itu kosong. Tanpa narator.",
+ "premise": "Komedi Raka dan Sari berebut buku di kelas. Ternyata buku itu kosong",
+ "genre": "komedi",
+ "narrator_id": "M2",
+ "narration": "dialogue",
+ "captions": "burned_and_srt",
+ "speaker_consistency": true,
+ "audio_required": true,
+ "camera": "story_driven",
+ "missing_assets": [],
+ "options": {
+  "duration_seconds": 30,
+  "ratio": "9:16",
+  "fps": 30,
+  "title_mode": "hook",
+  "callouts": false
+ },
+ "planner": {
+  "mode": "ollama_local",
+  "model": "qwen3:1.7b",
+  "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+  "seed": 62,
+  "profile": "cpu",
+  "prompt_version": "studio62-local-1",
+  "calls": [
+   {
+    "stage": "B1",
+    "retry": 0,
+    "seconds": 19.94,
+    "tokens": 112,
+    "size_vram": 0
+   },
+   {
+    "stage": "B3",
+    "retry": 1,
+    "seconds": 17.04,
+    "tokens": 107,
+    "size_vram": 0
+   },
+   {
+    "stage": "B1.dialog",
+    "retry": 0,
+    "seconds": 43.73,
+    "tokens": 224,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.01",
+    "retry": 0,
+    "seconds": 13.45,
+    "tokens": 51,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.02",
+    "retry": 0,
+    "seconds": 10.54,
+    "tokens": 49,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.03",
+    "retry": 0,
+    "seconds": 23.56,
+    "tokens": 77,
+    "size_vram": 0
+   },
+   {
+    "stage": "B3",
+    "retry": 1,
+    "seconds": 21.57,
+    "tokens": 85,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.04",
+    "retry": 0,
+    "seconds": 11.24,
+    "tokens": 50,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.05",
+    "retry": 0,
+    "seconds": 13.55,
+    "tokens": 61,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.06",
+    "retry": 0,
+    "seconds": 11.44,
+    "tokens": 44,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.07",
+    "retry": 0,
+    "seconds": 22.8,
+    "tokens": 72,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.08",
+    "retry": 0,
+    "seconds": 9.32,
+    "tokens": 42,
+    "size_vram": 0
+   }
+  ],
+  "revisions": 2,
+  "outline": {
+   "lokasi": "kelas",
+   "utama": "raka",
+   "teman": "sari",
+   "benda": "buku",
+   "judul": "Raka dan Sari Berebut Buku",
+   "masalah": "Komedi Raka dan Sari berebut buku di kelas. Ternyata buku itu kosong",
+   "perubahan": "Komedi Raka dan Sari berebut buku di kelas. Ternyata buku itu kosong",
+   "akhir": "Ternyata buku itu kosong",
+   "genre": "komedi",
+   "penutup": "Ternyata buku itu kosong!"
+  },
+  "strategy": "free"
+ },
+ "narrator": {
+  "voice": "M2",
+  "pitch": 1.0,
+  "speed": 1.0
+ },
+ "cast": [
+  {
+   "label": "Raka",
+   "rig": "anak",
+   "shirt": "F08A24",
+   "pants": "2C3E5E",
+   "hair": "jambul",
+   "hair_color": "241D1C",
+   "voice": "M5",
+   "pitch": 1.12,
+   "speed": 1.06,
+   "id": "raka"
+  },
+  {
+   "label": "Sari",
+   "rig": "anak",
+   "shirt": "2F7FC1",
+   "pants": "6E3550",
+   "hair": "kuncir",
+   "hair_color": "241D1C",
+   "voice": "F3",
+   "pitch": 1.12,
+   "speed": 1.05,
+   "id": "sari"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "ms": 3750,
+   "set": "kelas",
+   "light": "pagi",
+   "cast": [
+    "raka",
+    "sari"
+   ],
+   "props": [
+    "buku"
+   ],
+   "camera": "dekat",
+   "actions": [
+    {
+     "who": "raka",
+     "verb": "menggeleng",
+     "target": null,
+     "start_ms": 188,
+     "end_ms": 3225
+    },
+    {
+     "who": "sari",
+     "verb": "angkat_brow",
+     "target": null,
+     "start_ms": 1575,
+     "end_ms": 3638
+    },
+    {
+     "who": "raka",
+     "verb": "pegang",
+     "target": "buku",
+     "start_ms": 0,
+     "end_ms": 3750
+    }
+   ],
+   "speech": [
+    {
+     "id": "s1_1",
+     "speaker": "raka",
+     "words": "Raka sedang memperhatikan buku di meja belajar.",
+     "text_display": "Raka sedang memperhatikan buku di meja belajar.",
+     "text_spoken": "Raka sedang memperhatikan buku di meja belajar.",
+     "emotion": "ceria",
+     "locked": true,
+     "wav_ref": "dialogue/s1_1.wav",
+     "measured_ms": 2488,
+     "start_ms": 225,
+     "end_ms": 2713,
+     "voice": "M5",
+     "voice_id": "M5",
+     "source": "Supertonic 3 M5",
+     "hash": "44b385963ade59dc8e5d41b6082a095191571b55a739d09835a9ac78071ef5d5"
+    }
+   ],
+   "sfx": [],
+   "callout": null,
+   "direction": "masalah, bagian 1. Komedi Raka dan Sari berebut buku di kelas. Ternyata buku itu kosong",
+   "focus": "raka",
+   "scene_id": "scene_1",
+   "shot_id": "s1",
+   "intent": "dialogue",
+   "subject_ids": [
+    "raka",
+    "sari"
+   ],
+   "framing": "dekat",
+   "look_at": "subject",
+   "start_frame": 0,
+   "end_exclusive": 113,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   }
+  },
+  {
+   "id": "s2",
+   "ms": 3750,
+   "set": "kelas",
+   "light": "pagi",
+   "cast": [
+    "raka",
+    "sari"
+   ],
+   "props": [
+    "buku"
+   ],
+   "camera": "dekat",
+   "actions": [
+    {
+     "who": "sari",
+     "verb": "menggeleng",
+     "target": null,
+     "start_ms": 188,
+     "end_ms": 3225
+    },
+    {
+     "who": "raka",
+     "verb": "mengangguk",
+     "target": null,
+     "start_ms": 1575,
+     "end_ms": 3638
+    },
+    {
+     "who": "raka",
+     "verb": "pegang",
+     "target": "buku",
+     "start_ms": 0,
+     "end_ms": 3750
+    }
+   ],
+   "speech": [
+    {
+     "id": "s2_1",
+     "speaker": "sari",
+     "words": "Sari langsung berjalan ke meja belajar tanpa mengingat.",
+     "text_display": "Sari langsung berjalan ke meja belajar tanpa mengingat.",
+     "text_spoken": "Sari langsung berjalan ke meja belajar tanpa mengingat.",
+     "emotion": "ceria",
+     "locked": true,
+     "wav_ref": "dialogue/s2_1.wav",
+     "measured_ms": 3247,
+     "start_ms": 225,
+     "end_ms": 3472,
+     "voice": "F3",
+     "voice_id": "F3",
+     "source": "Supertonic 3 F3",
+     "hash": "45b9822154b3240d43b907b3dc93e84fedd0c7fcfc8d19af1ce38956f9e824c3"
+    }
+   ],
+   "sfx": [],
+   "callout": null,
+   "direction": "masalah, bagian 2. Komedi Raka dan Sari berebut buku di kelas. Ternyata buku itu kosong",
+   "focus": "sari",
+   "scene_id": "scene_1",
+   "shot_id": "s2",
+   "intent": "dialogue",
+   "subject_ids": [
+    "raka",
+    "sari"
+   ],
+   "framing": "dekat",
+   "look_at": "subject",
+   "start_frame": 113,
+   "end_exclusive": 225,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   }
+  },
+  {
+   "id": "s3",
+   "ms": 3750,
+   "set": "kelas",
+   "light": "pagi",
+   "cast": [
+    "raka",
+    "sari"
+   ],
+   "props": [
+    "buku"
+   ],
+   "camera": "detail_benda",
+   "actions": [
+    {
+     "who": "raka",
+     "verb": "menggeleng",
+     "target": null,
+     "start_ms": 188,
+     "end_ms": 3225
+    },
+    {
+     "who": "sari",
+     "verb": "angkat_brow",
+     "target": null,
+     "start_ms": 1575,
+     "end_ms": 3638
+    },
+    {
+     "who": "raka",
+     "verb": "pegang",
+     "target": "buku",
+     "start_ms": 0,
+     "end_ms": 3750
+    }
+   ],
+   "speech": [
+    {
+     "id": "s3_1",
+     "speaker": "raka",
+     "words": "Raka sedang memperhatikan buku di meja belajar, Sari langsud",
+     "text_display": "Raka sedang memperhatikan buku di meja belajar, Sari langsud",
+     "text_spoken": "Raka sedang memperhatikan buku di meja belajar, Sari langsud",
+     "emotion": "ceria",
+     "locked": true,
+     "wav_ref": "dialogue/s3_1.wav",
+     "measured_ms": 3510,
+     "start_ms": 60,
+     "end_ms": 3570,
+     "voice": "M5",
+     "voice_id": "M5",
+     "source": "Supertonic 3 M5",
+     "hash": "1d1c37737018a0f37c146fefff53e1ad0ea2e0d816b62c2ebcfabb8f70844af0"
+    }
+   ],
+   "sfx": [],
+   "callout": null,
+   "direction": "masalah, bagian 3. Komedi Raka dan Sari berebut buku di kelas. Ternyata buku itu kosong",
+   "focus": "raka",
+   "scene_id": "scene_2",
+   "shot_id": "s3",
+   "intent": "detail",
+   "subject_ids": [
+    "raka",
+    "sari"
+   ],
+   "framing": "detail_benda",
+   "look_at": "subject",
+   "start_frame": 225,
+   "end_exclusive": 338,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   }
+  },
+  {
+   "id": "s4",
+   "ms": 3750,
+   "set": "kelas",
+   "light": "pagi",
+   "cast": [
+    "raka",
+    "sari"
+   ],
+   "props": [
+    "buku"
+   ],
+   "camera": "dekat",
+   "actions": [
+    {
+     "who": "sari",
+     "verb": "menggeleng",
+     "target": null,
+     "start_ms": 188,
+     "end_ms": 3225
+    },
+    {
+     "who": "raka",
+     "verb": "mengangguk",
+     "target": null,
+     "start_ms": 1575,
+     "end_ms": 3638
+    },
+    {
+     "who": "raka",
+     "verb": "pegang",
+     "target": "buku",
+     "start_ms": 0,
+     "end_ms": 3750
+    }
+   ],
+   "speech": [
+    {
+     "id": "s4_1",
+     "speaker": "sari",
+     "words": "Sari terkejut, 'Apa itu buku yang kosong?",
+     "text_display": "Sari terkejut, 'Apa itu buku yang kosong?",
+     "text_spoken": "Sari terkejut, 'Apa itu buku yang kosong?",
+     "emotion": "ceria",
+     "locked": true,
+     "wav_ref": "dialogue/s4_1.wav",
+     "measured_ms": 1933,
+     "start_ms": 225,
+     "end_ms": 2158,
+     "voice": "F3",
+     "voice_id": "F3",
+     "source": "Supertonic 3 F3",
+     "hash": "703a3f19a4b59a7a3c53a03ae8618d58f3771e06e75932f0685ffb91f59e7a99"
+    }
+   ],
+   "sfx": [],
+   "callout": null,
+   "direction": "perubahan, bagian 4. Komedi Raka dan Sari berebut buku di kelas. Ternyata buku itu kosong",
+   "focus": "sari",
+   "scene_id": "scene_2",
+   "shot_id": "s4",
+   "intent": "dialogue",
+   "subject_ids": [
+    "raka",
+    "sari"
+   ],
+   "framing": "dekat",
+   "look_at": "subject",
+   "start_frame": 338,
+   "end_exclusive": 450,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   }
+  },
+  {
+   "id": "s5",
+   "ms": 3750,
+   "set": "kelas",
+   "light": "pagi",
+   "cast": [
+    "raka",
+    "sari"
+   ],
+   "props": [
+    "buku"
+   ],
+   "camera": "gerak_mendekat",
+   "actions": [
+    {
+     "who": "raka",
+     "verb": "menggeleng",
+     "target": null,
+     "start_ms": 188,
+     "end_ms": 3225
+    },
+    {
+     "who": "sari",
+     "verb": "angkat_brow",
+     "target": null,
+     "start_ms": 1575,
+     "end_ms": 3638
+    },
+    {
+     "who": "raka",
+     "verb": "pegang",
+     "target": "buku",
+     "start_ms": 0,
+     "end_ms": 3750
+    }
+   ],
+   "speech": [
+    {
+     "id": "s5_1",
+     "speaker": "raka",
+     "words": "Raka menggenggam buku, 'Ini buku yang kosong, Sari.",
+     "text_display": "Raka menggenggam buku, 'Ini buku yang kosong, Sari.",
+     "text_spoken": "Raka menggenggam buku, 'Ini buku yang kosong, Sari.",
+     "emotion": "ceria",
+     "locked": true,
+     "wav_ref": "dialogue/s5_1.wav",
+     "measured_ms": 2537,
+     "start_ms": 225,
+     "end_ms": 2762,
+     "voice": "M5",
+     "voice_id": "M5",
+     "source": "Supertonic 3 M5",
+     "hash": "81e997cf799074b5a83244643b20856e565ce04960cfe9b3f95a6340ce70c6bb"
+    }
+   ],
+   "sfx": [],
+   "callout": null,
+   "direction": "perubahan, bagian 5. Komedi Raka dan Sari berebut buku di kelas. Ternyata buku itu kosong",
+   "focus": "raka",
+   "scene_id": "scene_3",
+   "shot_id": "s5",
+   "intent": "dialogue",
+   "subject_ids": [
+    "raka",
+    "sari"
+   ],
+   "framing": "gerak_mendekat",
+   "look_at": "subject",
+   "start_frame": 450,
+   "end_exclusive": 563,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   }
+  },
+  {
+   "id": "s6",
+   "ms": 3750,
+   "set": "kelas",
+   "light": "pagi",
+   "cast": [
+    "raka",
+    "sari"
+   ],
+   "props": [
+    "buku"
+   ],
+   "camera": "dekat",
+   "actions": [
+    {
+     "who": "sari",
+     "verb": "menggeleng",
+     "target": null,
+     "start_ms": 188,
+     "end_ms": 3225
+    },
+    {
+     "who": "raka",
+     "verb": "mengangguk",
+     "target": null,
+     "start_ms": 1575,
+     "end_ms": 3638
+    },
+    {
+     "who": "raka",
+     "verb": "pegang",
+     "target": "buku",
+     "start_ms": 0,
+     "end_ms": 3750
+    }
+   ],
+   "speech": [
+    {
+     "id": "s6_1",
+     "speaker": "sari",
+     "words": "Sari menggenggam buku, 'Aku tidak tahu, Raka.",
+     "text_display": "Sari menggenggam buku, 'Aku tidak tahu, Raka.",
+     "text_spoken": "Sari menggenggam buku, 'Aku tidak tahu, Raka.",
+     "emotion": "ceria",
+     "locked": true,
+     "wav_ref": "dialogue/s6_1.wav",
+     "measured_ms": 2474,
+     "start_ms": 225,
+     "end_ms": 2699,
+     "voice": "F3",
+     "voice_id": "F3",
+     "source": "Supertonic 3 F3",
+     "hash": "c7a44d5ba65e3b2f8cfb1513b54905e3b5169da0196a4693225b7b33e52d483c"
+    }
+   ],
+   "sfx": [],
+   "callout": null,
+   "direction": "perubahan, bagian 6. Komedi Raka dan Sari berebut buku di kelas. Ternyata buku itu kosong",
+   "focus": "sari",
+   "scene_id": "scene_3",
+   "shot_id": "s6",
+   "intent": "dialogue",
+   "subject_ids": [
+    "raka",
+    "sari"
+   ],
+   "framing": "dekat",
+   "look_at": "subject",
+   "start_frame": 563,
+   "end_exclusive": 675,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   }
+  },
+  {
+   "id": "s7",
+   "ms": 3750,
+   "set": "kelas",
+   "light": "pagi",
+   "cast": [
+    "raka",
+    "sari"
+   ],
+   "props": [
+    "buku"
+   ],
+   "camera": "gerak_mendekat",
+   "actions": [
+    {
+     "who": "raka",
+     "verb": "menunduk",
+     "target": null,
+     "start_ms": 188,
+     "end_ms": 3225
+    },
+    {
+     "who": "sari",
+     "verb": "angkat_brow",
+     "target": null,
+     "start_ms": 1575,
+     "end_ms": 3638
+    },
+    {
+     "who": "raka",
+     "verb": "pegang",
+     "target": "buku",
+     "start_ms": 0,
+     "end_ms": 3750
+    }
+   ],
+   "speech": [
+    {
+     "id": "s7_1",
+     "speaker": "raka",
+     "words": "Sari menggenggam buku, 'Apa itu buku yang kosong?",
+     "text_display": "Sari menggenggam buku, 'Apa itu buku yang kosong?",
+     "text_spoken": "Sari menggenggam buku, 'Apa itu buku yang kosong?",
+     "emotion": "ceria",
+     "locked": true,
+     "wav_ref": "dialogue/s7_1.wav",
+     "measured_ms": 2190,
+     "start_ms": 225,
+     "end_ms": 2415,
+     "voice": "M5",
+     "voice_id": "M5",
+     "source": "Supertonic 3 M5",
+     "hash": "633fcb1f5ecd818cf1c4d32dd8a662ff720dae0125131298f9f51f145e08d236"
+    }
+   ],
+   "sfx": [],
+   "callout": null,
+   "direction": "akhir, bagian 7. Ternyata buku itu kosong",
+   "focus": "raka",
+   "scene_id": "scene_4",
+   "shot_id": "s7",
+   "intent": "dialogue",
+   "subject_ids": [
+    "raka",
+    "sari"
+   ],
+   "framing": "gerak_mendekat",
+   "look_at": "subject",
+   "start_frame": 675,
+   "end_exclusive": 788,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   }
+  },
+  {
+   "id": "s8",
+   "ms": 3750,
+   "set": "kelas",
+   "light": "pagi",
+   "cast": [
+    "raka",
+    "sari"
+   ],
+   "props": [
+    "buku"
+   ],
+   "camera": "dekat",
+   "actions": [
+    {
+     "who": "sari",
+     "verb": "menggeleng",
+     "target": null,
+     "start_ms": 188,
+     "end_ms": 3225
+    },
+    {
+     "who": "raka",
+     "verb": "mengangguk",
+     "target": null,
+     "start_ms": 1575,
+     "end_ms": 3638
+    },
+    {
+     "who": "raka",
+     "verb": "pegang",
+     "target": "buku",
+     "start_ms": 0,
+     "end_ms": 3750
+    }
+   ],
+   "speech": [
+    {
+     "id": "s8_1",
+     "speaker": "sari",
+     "words": "Ternyata buku itu kosong!",
+     "text_display": "Ternyata buku itu kosong!",
+     "text_spoken": "Ternyata buku itu kosong!",
+     "emotion": "ceria",
+     "locked": true,
+     "wav_ref": "dialogue/s8_1.wav",
+     "measured_ms": 1589,
+     "start_ms": 225,
+     "end_ms": 1814,
+     "voice": "F3",
+     "voice_id": "F3",
+     "source": "Supertonic 3 F3",
+     "hash": "b9f2929c719d1932c79f56d9d0b0db99272818ecfc1c8fcda33b7fe15ec663b6"
+    }
+   ],
+   "sfx": [],
+   "callout": null,
+   "direction": "akhir, bagian 8. Ternyata buku itu kosong",
+   "focus": "sari",
+   "scene_id": "scene_4",
+   "shot_id": "s8",
+   "intent": "dialogue",
+   "subject_ids": [
+    "raka",
+    "sari"
+   ],
+   "framing": "dekat",
+   "look_at": "subject",
+   "start_frame": 788,
+   "end_exclusive": 900,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   }
+  }
+ ],
+ "voice": {
+  "sample_rate": 48000,
+  "lines": 8,
+  "sources": [
+   "Supertonic 3 F3",
+   "Supertonic 3 M5"
+  ],
+  "captions": 16,
+  "version": "6.2",
+  "lipsync": "rms_envelope_approx",
+  "engine_order": [
+   "supertonic",
+   "piper",
+   "espeak"
+  ]
+ }
+}

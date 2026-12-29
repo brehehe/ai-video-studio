@@ -1,0 +1,153 @@
+{
+ "version": "6.2",
+ "generated_at": "2026-12-27",
+ "items": {
+  "A": {
+   "file": "backend/public/demo/v62/v62-uji-a-kuahnya-mana.mp4",
+   "bytes": 3777900,
+   "duration_s": 15.0,
+   "width": 720,
+   "height": 1280,
+   "fps": 30.0,
+   "frames": 450,
+   "identik_berurutan_tambahan": 0,
+   "video": "h264",
+   "piksel": "yuv420p",
+   "audio": "aac",
+   "audio_sample_rate": 48000,
+   "audio_channels": 2,
+   "LUFS_I": -17.14,
+   "dBTP": -4.7,
+   "hening_mulai_s": [],
+   "cek_status": "LOLOS_TEKNIS",
+   "qa_status": "LOLOS_TEKNIS",
+   "captions": 5,
+   "speech_lines": 4,
+   "loudness_pass2_used": false,
+   "buses_rms_dbfs": {
+    "narrator": -32.46,
+    "actor": -26.21,
+    "dialog": -25.29,
+    "sfx": -33.36,
+    "ambience": -30.79,
+    "music": null
+   },
+   "sfx_cues": [
+    {
+     "sound": "sendok",
+     "shot": "s1",
+     "at_ms": 765,
+     "frame": 23
+    },
+    {
+     "sound": "sendok",
+     "shot": "s3",
+     "at_ms": 5761,
+     "frame": 173
+    },
+    {
+     "sound": "tetes",
+     "shot": "s4",
+     "at_ms": 8101,
+     "frame": 243
+    },
+    {
+     "sound": "gesek",
+     "shot": "s7",
+     "at_ms": 13740,
+     "frame": 412
+    },
+    {
+     "sound": "sendok",
+     "shot": "s7",
+     "at_ms": 14190,
+     "frame": 426
+    }
+   ]
+  },
+  "B": {
+   "file": "backend/public/demo/v62/v62-uji-b-sepatunya-mana.mp4",
+   "bytes": 8494987,
+   "duration_s": 15.0,
+   "width": 720,
+   "height": 1280,
+   "fps": 30.0,
+   "frames": 450,
+   "identik_berurutan_tambahan": 0,
+   "video": "h264",
+   "piksel": "yuv420p",
+   "audio": "aac",
+   "audio_sample_rate": 48000,
+   "audio_channels": 2,
+   "LUFS_I": -16.06,
+   "dBTP": -4.01,
+   "hening_mulai_s": [],
+   "cek_status": "LOLOS_TEKNIS",
+   "qa_status": "LOLOS_TEKNIS",
+   "captions": 4,
+   "speech_lines": 3,
+   "loudness_pass2_used": false,
+   "buses_rms_dbfs": {
+    "narrator": -31.82,
+    "actor": -26.6,
+    "dialog": -25.46,
+    "sfx": -28.74,
+    "ambience": -30.27,
+    "music": null
+   },
+   "sfx_cues": [
+    {
+     "sound": "ketuk",
+     "shot": "s2",
+     "at_ms": 2565,
+     "frame": 77
+    },
+    {
+     "sound": "ritsleting",
+     "shot": "s3",
+     "at_ms": 6921,
+     "frame": 208
+    },
+    {
+     "sound": "peluit",
+     "shot": "s4",
+     "at_ms": 11752,
+     "frame": 353
+    }
+   ]
+  },
+  "C": {
+   "file": "backend/public/demo/v62/v62-uji-c-bayangan-pohon.mp4",
+   "bytes": 1808086,
+   "duration_s": 20.0,
+   "width": 720,
+   "height": 1280,
+   "fps": 30.0,
+   "frames": 600,
+   "identik_berurutan_tambahan": 0,
+   "video": "h264",
+   "piksel": "yuv420p",
+   "audio": "aac",
+   "audio_sample_rate": 48000,
+   "audio_channels": 2,
+   "LUFS_I": -17.11,
+   "dBTP": -4.15,
+   "hening_mulai_s": [],
+   "cek_status": "LOLOS_TEKNIS",
+   "qa_status": "LOLOS_TEKNIS",
+   "captions": 13,
+   "speech_lines": 5,
+   "loudness_pass2_used": false,
+   "buses_rms_dbfs": {
+    "narrator": -21.99,
+    "actor": -180.0,
+    "dialog": -21.99,
+    "sfx": -180.0,
+    "ambience": -34.8,
+    "music": null
+   },
+   "sfx_cues": []
+  }
+ },
+ "limits": "Angka tidak membuktikan jumlah penutur, kata lengkap, kualitas gerak, kecocokan bibir, atau kelayakan tayang. Dengarkan dan tonton ulang."
+}

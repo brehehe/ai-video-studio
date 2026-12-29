@@ -1,0 +1,245 @@
+{
+ "version": "6.2",
+ "audio_required": true,
+ "sample_rate": 48000,
+ "channels": 2,
+ "duration_ms": 30000,
+ "frames": 900,
+ "fps": 30,
+ "buses": {
+  "narrator": {
+   "peak_dbfs": -180.0,
+   "rms_dbfs": -180.0,
+   "samples": 1440000,
+   "stem": "narrator_stem.wav"
+  },
+  "actor": {
+   "peak_dbfs": -1.91,
+   "rms_dbfs": -21.83,
+   "samples": 1440000,
+   "stem": "actor_stem.wav"
+  },
+  "dialog": {
+   "peak_dbfs": -1.91,
+   "rms_dbfs": -21.83,
+   "samples": 1440000,
+   "stem": "dialog_stem.wav"
+  },
+  "sfx": {
+   "peak_dbfs": -180.0,
+   "rms_dbfs": -180.0,
+   "samples": 1440000,
+   "stem": "sfx_stem.wav"
+  },
+  "ambience": {
+   "peak_dbfs": 2.62,
+   "rms_dbfs": -32.42,
+   "samples": 1440000,
+   "stem": "ambience_stem.wav"
+  },
+  "music": null
+ },
+ "duck": {
+  "db": -8.4,
+  "ramp_ms": 140,
+  "trigger": "speech_spans"
+ },
+ "speech_schedule": [
+  {
+   "id": "s1_1",
+   "shot": "s1",
+   "speaker": "raka",
+   "text_display": "Raka sedang memperhatikan buku di meja belajar.",
+   "text_spoken": "Raka sedang memperhatikan buku di meja belajar.",
+   "emotion": "ceria",
+   "voice_id": "M5",
+   "model": "Supertonic 3 M5",
+   "wav_ref": "dialogue/s1_1.wav",
+   "hash": "44b385963ade59dc8e5d41b6082a095191571b55a739d09835a9ac78071ef5d5",
+   "start_ms": 225,
+   "end_ms": 2713,
+   "measured_ms": 2488,
+   "start_frame": 7,
+   "end_frame": 81,
+   "file_ok": true
+  },
+  {
+   "id": "s2_1",
+   "shot": "s2",
+   "speaker": "sari",
+   "text_display": "Sari langsung berjalan ke meja belajar tanpa mengingat.",
+   "text_spoken": "Sari langsung berjalan ke meja belajar tanpa mengingat.",
+   "emotion": "ceria",
+   "voice_id": "F3",
+   "model": "Supertonic 3 F3",
+   "wav_ref": "dialogue/s2_1.wav",
+   "hash": "45b9822154b3240d43b907b3dc93e84fedd0c7fcfc8d19af1ce38956f9e824c3",
+   "start_ms": 3975,
+   "end_ms": 7222,
+   "measured_ms": 3247,
+   "start_frame": 119,
+   "end_frame": 217,
+   "file_ok": true
+  },
+  {
+   "id": "s3_1",
+   "shot": "s3",
+   "speaker": "raka",
+   "text_display": "Raka sedang memperhatikan buku di meja belajar, Sari langsud",
+   "text_spoken": "Raka sedang memperhatikan buku di meja belajar, Sari langsud",
+   "emotion": "ceria",
+   "voice_id": "M5",
+   "model": "Supertonic 3 M5",
+   "wav_ref": "dialogue/s3_1.wav",
+   "hash": "1d1c37737018a0f37c146fefff53e1ad0ea2e0d816b62c2ebcfabb8f70844af0",
+   "start_ms": 7560,
+   "end_ms": 11070,
+   "measured_ms": 3510,
+   "start_frame": 227,
+   "end_frame": 332,
+   "file_ok": true
+  },
+  {
+   "id": "s4_1",
+   "shot": "s4",
+   "speaker": "sari",
+   "text_display": "Sari terkejut, 'Apa itu buku yang kosong?",
+   "text_spoken": "Sari terkejut, 'Apa itu buku yang kosong?",
+   "emotion": "ceria",
+   "voice_id": "F3",
+   "model": "Supertonic 3 F3",
+   "wav_ref": "dialogue/s4_1.wav",
+   "hash": "703a3f19a4b59a7a3c53a03ae8618d58f3771e06e75932f0685ffb91f59e7a99",
+   "start_ms": 11475,
+   "end_ms": 13408,
+   "measured_ms": 1933,
+   "start_frame": 344,
+   "end_frame": 402,
+   "file_ok": true
+  },
+  {
+   "id": "s5_1",
+   "shot": "s5",
+   "speaker": "raka",
+   "text_display": "Raka menggenggam buku, 'Ini buku yang kosong, Sari.",
+   "text_spoken": "Raka menggenggam buku, 'Ini buku yang kosong, Sari.",
+   "emotion": "ceria",
+   "voice_id": "M5",
+   "model": "Supertonic 3 M5",
+   "wav_ref": "dialogue/s5_1.wav",
+   "hash": "81e997cf799074b5a83244643b20856e565ce04960cfe9b3f95a6340ce70c6bb",
+   "start_ms": 15225,
+   "end_ms": 17762,
+   "measured_ms": 2537,
+   "start_frame": 457,
+   "end_frame": 533,
+   "file_ok": true
+  },
+  {
+   "id": "s6_1",
+   "shot": "s6",
+   "speaker": "sari",
+   "text_display": "Sari menggenggam buku, 'Aku tidak tahu, Raka.",
+   "text_spoken": "Sari menggenggam buku, 'Aku tidak tahu, Raka.",
+   "emotion": "ceria",
+   "voice_id": "F3",
+   "model": "Supertonic 3 F3",
+   "wav_ref": "dialogue/s6_1.wav",
+   "hash": "c7a44d5ba65e3b2f8cfb1513b54905e3b5169da0196a4693225b7b33e52d483c",
+   "start_ms": 18975,
+   "end_ms": 21449,
+   "measured_ms": 2474,
+   "start_frame": 569,
+   "end_frame": 643,
+   "file_ok": true
+  },
+  {
+   "id": "s7_1",
+   "shot": "s7",
+   "speaker": "raka",
+   "text_display": "Sari menggenggam buku, 'Apa itu buku yang kosong?",
+   "text_spoken": "Sari menggenggam buku, 'Apa itu buku yang kosong?",
+   "emotion": "ceria",
+   "voice_id": "M5",
+   "model": "Supertonic 3 M5",
+   "wav_ref": "dialogue/s7_1.wav",
+   "hash": "633fcb1f5ecd818cf1c4d32dd8a662ff720dae0125131298f9f51f145e08d236",
+   "start_ms": 22725,
+   "end_ms": 24915,
+   "measured_ms": 2190,
+   "start_frame": 682,
+   "end_frame": 747,
+   "file_ok": true
+  },
+  {
+   "id": "s8_1",
+   "shot": "s8",
+   "speaker": "sari",
+   "text_display": "Ternyata buku itu kosong!",
+   "text_spoken": "Ternyata buku itu kosong!",
+   "emotion": "ceria",
+   "voice_id": "F3",
+   "model": "Supertonic 3 F3",
+   "wav_ref": "dialogue/s8_1.wav",
+   "hash": "b9f2929c719d1932c79f56d9d0b0db99272818ecfc1c8fcda33b7fe15ec663b6",
+   "start_ms": 26475,
+   "end_ms": 28064,
+   "measured_ms": 1589,
+   "start_frame": 794,
+   "end_frame": 842,
+   "file_ok": true
+  }
+ ],
+ "sfx_cues": [],
+ "stems": [
+  "narrator_stem.wav",
+  "actor_stem.wav",
+  "dialog_stem.wav",
+  "sfx_stem.wav",
+  "ambience_stem.wav"
+ ],
+ "loudness": {
+  "target_lufs": -16.0,
+  "tolerance_lu": 2.0,
+  "true_peak_max_dbtp": -1.0,
+  "source_audio": {
+   "peak_dbfs": -1.01,
+   "measure": {
+    "input_i": -24.34,
+    "input_tp": -1.02,
+    "input_lra": 2.8,
+    "input_thresh": -35.53,
+    "target_offset": 0.51
+   }
+  },
+  "pre_limiter": {
+   "filter": "alimiter=limit=0.42:attack=2:release=40:level=false",
+   "file": "audio_norm_src.wav",
+   "measure": {
+    "input_i": -24.42,
+    "input_tp": -6.47,
+    "input_lra": 3.2,
+    "input_thresh": -35.62,
+    "target_offset": 0.45
+   }
+  },
+  "pass1": {
+   "integrated_lufs": -16.1,
+   "true_peak_dbtp": -3.7
+  },
+  "pass2_used": false,
+  "pass2_filter": null,
+  "final": {
+   "integrated_lufs": -16.1,
+   "true_peak_dbtp": -3.7
+  }
+ },
+ "silences_under_-45db_ge_1_2s": [],
+ "checks": {
+  "loudness_ok": true,
+  "sync_ok": true,
+  "all_speech_stems_present": true
+ },
+ "note": "Normalisasi dua tahap loudnorm (pass1 linear, pass2 bila perlu); peak diukur ulang dari MP4 AAC terdekode via ebur128.",
+ "generated_at": "2026-12-27T09:14:30+0700"
+}

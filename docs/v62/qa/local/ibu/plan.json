@@ -1,0 +1,990 @@
+{
+ "version": "6.2",
+ "schema": "studio62",
+ "title": "KOK MASIH BERBUNYI?",
+ "title_mode": "hook",
+ "style": "kampung_3d",
+ "style_id": "kampung_3d",
+ "ratio": "9:16",
+ "width": 720,
+ "height": 1280,
+ "fps": 30,
+ "seed": 62,
+ "duration_ms": 30000,
+ "target_ms": 30000,
+ "idea": "Ibu Menggoreng Beras",
+ "premise": "Ibu Menggoreng Beras",
+ "genre": "komedi",
+ "narrator_id": "M2",
+ "narration": "hybrid",
+ "captions": "burned_and_srt",
+ "speaker_consistency": true,
+ "audio_required": true,
+ "camera": "story_driven",
+ "missing_assets": [],
+ "options": {
+  "duration_seconds": 30,
+  "ratio": "9:16",
+  "fps": 30,
+  "title_mode": "hook",
+  "callouts": false
+ },
+ "planner": {
+  "mode": "ollama_local",
+  "model": "qwen3:1.7b",
+  "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+  "seed": 62,
+  "profile": "cpu",
+  "prompt_version": "studio62-local-1",
+  "calls": [
+   {
+    "stage": "B1",
+    "retry": 0,
+    "seconds": 21.78,
+    "tokens": 51,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.01",
+    "retry": 0,
+    "seconds": 11.57,
+    "tokens": 36,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.02",
+    "retry": 0,
+    "seconds": 9.66,
+    "tokens": 39,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.03",
+    "retry": 0,
+    "seconds": 9.88,
+    "tokens": 42,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.04",
+    "retry": 0,
+    "seconds": 9.21,
+    "tokens": 42,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.05",
+    "retry": 0,
+    "seconds": 8.56,
+    "tokens": 38,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.06",
+    "retry": 0,
+    "seconds": 8.64,
+    "tokens": 38,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.07",
+    "retry": 0,
+    "seconds": 8.47,
+    "tokens": 36,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.08",
+    "retry": 0,
+    "seconds": 8.74,
+    "tokens": 41,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.09",
+    "retry": 0,
+    "seconds": 9.63,
+    "tokens": 39,
+    "size_vram": 0
+   }
+  ],
+  "revisions": 0,
+  "outline": {
+   "judul": "KOK MASIH BERBUNYI?",
+   "akhir": "Nasi goreng perlu dimasak dulu",
+   "waktu": "sore"
+  },
+  "strategy": "beras"
+ },
+ "narrator": {
+  "voice": "M2",
+  "pitch": 1.0,
+  "speed": 1.0
+ },
+ "cast": [
+  {
+   "label": "Ibu",
+   "rig": "dewasa",
+   "shirt": "C83950",
+   "pants": "422341",
+   "hair": "hijab",
+   "hair_color": "DB354A",
+   "apron": "F8AF37",
+   "voice": "F2",
+   "pitch": 1.0,
+   "speed": 1.0,
+   "id": "ibu"
+  },
+  {
+   "label": "Raka",
+   "rig": "anak",
+   "shirt": "F08A24",
+   "pants": "2C3E5E",
+   "hair": "jambul",
+   "hair_color": "241D1C",
+   "voice": "M5",
+   "pitch": 1.12,
+   "speed": 1.06,
+   "id": "raka"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "ms": 3333,
+   "set": "dapur",
+   "light": "sore",
+   "cast": [
+    "ibu",
+    "raka"
+   ],
+   "props": [
+    "wajan",
+    "beras",
+    "sutil"
+   ],
+   "camera": "dekat",
+   "actions": [
+    {
+     "who": "ibu",
+     "verb": "mengangguk",
+     "target": null,
+     "start_ms": 167,
+     "end_ms": 2866
+    },
+    {
+     "who": "raka",
+     "verb": "angkat_brow",
+     "target": null,
+     "start_ms": 1400,
+     "end_ms": 3233
+    },
+    {
+     "who": "ibu",
+     "verb": "aduk",
+     "target": "wajan",
+     "start_ms": 0,
+     "end_ms": 3333
+    }
+   ],
+   "speech": [
+    {
+     "id": "s1_1",
+     "speaker": "narrator",
+     "words": "Pagi ini Ibu mengejar waktu.",
+     "text_display": "Pagi ini Ibu mengejar waktu.",
+     "text_spoken": "Pagi ini Ibu mengejar waktu.",
+     "emotion": "hangat",
+     "locked": true,
+     "wav_ref": "dialogue/s1_1.wav",
+     "measured_ms": 1416,
+     "start_ms": 200,
+     "end_ms": 1616,
+     "voice": "M2",
+     "voice_id": "M2",
+     "source": "Supertonic 3 M2",
+     "hash": "ae946f19dd0fd6a32475be7df37796f4d71327e2caabac30d1f6d13559c4d66d"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "desis",
+     "at_ms": 2266
+    }
+   ],
+   "callout": null,
+   "direction": "awal",
+   "focus": "ibu",
+   "scene_id": "scene_1",
+   "shot_id": "s1",
+   "intent": "setup",
+   "subject_ids": [
+    "ibu",
+    "raka"
+   ],
+   "framing": "dekat",
+   "look_at": "subject",
+   "start_frame": 0,
+   "end_exclusive": 100,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   }
+  },
+  {
+   "id": "s2",
+   "ms": 3334,
+   "set": "dapur",
+   "light": "sore",
+   "cast": [
+    "ibu",
+    "raka"
+   ],
+   "props": [
+    "wajan",
+    "beras",
+    "sutil"
+   ],
+   "camera": "dekat",
+   "actions": [
+    {
+     "who": "ibu",
+     "verb": "mengangguk",
+     "target": null,
+     "start_ms": 167,
+     "end_ms": 2867
+    },
+    {
+     "who": "raka",
+     "verb": "mengangguk",
+     "target": null,
+     "start_ms": 1400,
+     "end_ms": 3234
+    },
+    {
+     "who": "ibu",
+     "verb": "aduk",
+     "target": "wajan",
+     "start_ms": 0,
+     "end_ms": 3334
+    }
+   ],
+   "speech": [
+    {
+     "id": "s2_1",
+     "speaker": "ibu",
+     "words": "Sebentar lagi sarapannya siap!",
+     "text_display": "Sebentar lagi sarapannya siap!",
+     "text_spoken": "Sebentar lagi sarapannya siap!",
+     "emotion": "netral",
+     "locked": true,
+     "wav_ref": "dialogue/s2_1.wav",
+     "measured_ms": 1472,
+     "start_ms": 200,
+     "end_ms": 1672,
+     "voice": "F2",
+     "voice_id": "F2",
+     "source": "Supertonic 3 F2",
+     "hash": "9009d35374a52744ccfd13469bb7aaa368e7a1f7cb769906b1644e474ce78cac"
+    }
+   ],
+   "sfx": [],
+   "callout": null,
+   "direction": "aksi dan reaksi",
+   "focus": "ibu",
+   "scene_id": "scene_1",
+   "shot_id": "s2",
+   "intent": "dialogue",
+   "subject_ids": [
+    "ibu",
+    "raka"
+   ],
+   "framing": "dekat",
+   "look_at": "subject",
+   "start_frame": 100,
+   "end_exclusive": 200,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   }
+  },
+  {
+   "id": "s3",
+   "ms": 3333,
+   "set": "dapur",
+   "light": "sore",
+   "cast": [
+    "ibu",
+    "raka"
+   ],
+   "props": [
+    "wajan",
+    "beras",
+    "sutil"
+   ],
+   "camera": "detail_benda",
+   "actions": [
+    {
+     "who": "raka",
+     "verb": "mengangguk",
+     "target": null,
+     "start_ms": 167,
+     "end_ms": 2866
+    },
+    {
+     "who": "ibu",
+     "verb": "angkat_brow",
+     "target": null,
+     "start_ms": 1400,
+     "end_ms": 3233
+    },
+    {
+     "who": "ibu",
+     "verb": "aduk",
+     "target": "wajan",
+     "start_ms": 0,
+     "end_ms": 3333
+    }
+   ],
+   "speech": [
+    {
+     "id": "s3_1",
+     "speaker": "raka",
+     "words": "Bu, kenapa wajannya berisik?",
+     "text_display": "Bu, kenapa wajannya berisik?",
+     "text_spoken": "Bu, kenapa wajannya berisik?",
+     "emotion": "ceria",
+     "locked": true,
+     "wav_ref": "dialogue/s3_1.wav",
+     "measured_ms": 1445,
+     "start_ms": 200,
+     "end_ms": 1645,
+     "voice": "M5",
+     "voice_id": "M5",
+     "source": "Supertonic 3 M5",
+     "hash": "9806c2637a7c869a9badf20dff6383be5d1ac925dde3f47d603f00b757fd7c40"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "desis",
+     "at_ms": 2266
+    }
+   ],
+   "callout": null,
+   "direction": "aksi dan reaksi",
+   "focus": "raka",
+   "scene_id": "scene_2",
+   "shot_id": "s3",
+   "intent": "detail",
+   "subject_ids": [
+    "ibu",
+    "raka"
+   ],
+   "framing": "detail_benda",
+   "look_at": "subject",
+   "start_frame": 200,
+   "end_exclusive": 300,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   }
+  },
+  {
+   "id": "s4",
+   "ms": 3333,
+   "set": "dapur",
+   "light": "sore",
+   "cast": [
+    "ibu",
+    "raka"
+   ],
+   "props": [
+    "wajan",
+    "beras",
+    "sutil"
+   ],
+   "camera": "dua_tokoh",
+   "actions": [
+    {
+     "who": "ibu",
+     "verb": "menggeleng",
+     "target": null,
+     "start_ms": 167,
+     "end_ms": 2866
+    },
+    {
+     "who": "raka",
+     "verb": "mengangguk",
+     "target": null,
+     "start_ms": 1400,
+     "end_ms": 3233
+    },
+    {
+     "who": "ibu",
+     "verb": "aduk",
+     "target": "wajan",
+     "start_ms": 0,
+     "end_ms": 3333
+    }
+   ],
+   "speech": [
+    {
+     "id": "s4_1",
+     "speaker": "ibu",
+     "words": "Ini resep baru, langsung digoreng.",
+     "text_display": "Ini resep baru, langsung digoreng.",
+     "text_spoken": "Ini resep baru, langsung digoreng.",
+     "emotion": "netral",
+     "locked": true,
+     "wav_ref": "dialogue/s4_1.wav",
+     "measured_ms": 1592,
+     "start_ms": 200,
+     "end_ms": 1792,
+     "voice": "F2",
+     "voice_id": "F2",
+     "source": "Supertonic 3 F2",
+     "hash": "3656d087148762140b78d40ce9f4941ef33370506e0729def4e12eb48cd96353"
+    }
+   ],
+   "sfx": [],
+   "callout": null,
+   "direction": "aksi dan reaksi",
+   "focus": "ibu",
+   "scene_id": "scene_2",
+   "shot_id": "s4",
+   "intent": "dialogue",
+   "subject_ids": [
+    "ibu",
+    "raka"
+   ],
+   "framing": "dua_tokoh",
+   "look_at": "subject",
+   "start_frame": 300,
+   "end_exclusive": 400,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   }
+  },
+  {
+   "id": "s5",
+   "ms": 3334,
+   "set": "dapur",
+   "light": "sore",
+   "cast": [
+    "ibu",
+    "raka"
+   ],
+   "props": [
+    "wajan",
+    "beras",
+    "sutil"
+   ],
+   "camera": "dekat",
+   "actions": [
+    {
+     "who": "raka",
+     "verb": "menggeleng",
+     "target": null,
+     "start_ms": 167,
+     "end_ms": 2867
+    },
+    {
+     "who": "ibu",
+     "verb": "angkat_brow",
+     "target": null,
+     "start_ms": 1400,
+     "end_ms": 3234
+    },
+    {
+     "who": "ibu",
+     "verb": "aduk",
+     "target": "wajan",
+     "start_ms": 0,
+     "end_ms": 3334
+    }
+   ],
+   "speech": [
+    {
+     "id": "s5_1",
+     "speaker": "raka",
+     "words": "Lho, itu beras dari karung!",
+     "text_display": "Lho, itu beras dari karung!",
+     "text_spoken": "Lho, itu beras dari karung!",
+     "emotion": "ceria",
+     "locked": true,
+     "wav_ref": "dialogue/s5_1.wav",
+     "measured_ms": 1449,
+     "start_ms": 200,
+     "end_ms": 1649,
+     "voice": "M5",
+     "voice_id": "M5",
+     "source": "Supertonic 3 M5",
+     "hash": "4622bee1a6c55df7ba5a655d9b11c2a59abde46bd1f8aa3cafd17d77d4707dc3"
+    }
+   ],
+   "sfx": [],
+   "callout": null,
+   "direction": "aksi dan reaksi",
+   "focus": "raka",
+   "scene_id": "scene_3",
+   "shot_id": "s5",
+   "intent": "dialogue",
+   "subject_ids": [
+    "ibu",
+    "raka"
+   ],
+   "framing": "dekat",
+   "look_at": "subject",
+   "start_frame": 400,
+   "end_exclusive": 500,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   }
+  },
+  {
+   "id": "s6",
+   "ms": 3333,
+   "set": "dapur",
+   "light": "sore",
+   "cast": [
+    "ibu",
+    "raka"
+   ],
+   "props": [
+    "wajan",
+    "beras",
+    "sutil"
+   ],
+   "camera": "dekat",
+   "actions": [
+    {
+     "who": "ibu",
+     "verb": "menggeleng",
+     "target": null,
+     "start_ms": 167,
+     "end_ms": 2866
+    },
+    {
+     "who": "raka",
+     "verb": "mengangguk",
+     "target": null,
+     "start_ms": 1400,
+     "end_ms": 3233
+    },
+    {
+     "who": "ibu",
+     "verb": "aduk",
+     "target": "wajan",
+     "start_ms": 0,
+     "end_ms": 3333
+    }
+   ],
+   "speech": [
+    {
+     "id": "s6_1",
+     "speaker": "ibu",
+     "words": "Iya, biar hemat waktu masak.",
+     "text_display": "Iya, biar hemat waktu masak.",
+     "text_spoken": "Iya, biar hemat waktu masak.",
+     "emotion": "netral",
+     "locked": true,
+     "wav_ref": "dialogue/s6_1.wav",
+     "measured_ms": 1132,
+     "start_ms": 200,
+     "end_ms": 1332,
+     "voice": "F2",
+     "voice_id": "F2",
+     "source": "Supertonic 3 F2",
+     "hash": "0f9bc0336a012371bec316affe01a1bce8f3ca62a719250154289200f0be2b3f"
+    }
+   ],
+   "sfx": [],
+   "callout": null,
+   "direction": "aksi dan reaksi",
+   "focus": "ibu",
+   "scene_id": "scene_3",
+   "shot_id": "s6",
+   "intent": "dialogue",
+   "subject_ids": [
+    "ibu",
+    "raka"
+   ],
+   "framing": "dekat",
+   "look_at": "subject",
+   "start_frame": 500,
+   "end_exclusive": 600,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   }
+  },
+  {
+   "id": "s7",
+   "ms": 3333,
+   "set": "dapur",
+   "light": "sore",
+   "cast": [
+    "ibu",
+    "raka"
+   ],
+   "props": [
+    "wajan",
+    "beras",
+    "sutil"
+   ],
+   "camera": "dua_tokoh",
+   "actions": [
+    {
+     "who": "raka",
+     "verb": "menggeleng",
+     "target": null,
+     "start_ms": 167,
+     "end_ms": 2866
+    },
+    {
+     "who": "ibu",
+     "verb": "angkat_brow",
+     "target": null,
+     "start_ms": 1400,
+     "end_ms": 3233
+    },
+    {
+     "who": "ibu",
+     "verb": "aduk",
+     "target": "wajan",
+     "start_ms": 0,
+     "end_ms": 3333
+    }
+   ],
+   "speech": [
+    {
+     "id": "s7_1",
+     "speaker": "raka",
+     "words": "Nasinya sudah dimasak belum?",
+     "text_display": "Nasinya sudah dimasak belum?",
+     "text_spoken": "Nasinya sudah dimasak belum?",
+     "emotion": "ceria",
+     "locked": true,
+     "wav_ref": "dialogue/s7_1.wav",
+     "measured_ms": 1387,
+     "start_ms": 200,
+     "end_ms": 1587,
+     "voice": "M5",
+     "voice_id": "M5",
+     "source": "Supertonic 3 M5",
+     "hash": "b65dead1f87551d5a41cad8217bff6c4a3a6a887a442036d8832ffc69ddd14f4"
+    }
+   ],
+   "sfx": [],
+   "callout": null,
+   "direction": "aksi dan reaksi",
+   "focus": "raka",
+   "scene_id": "scene_4",
+   "shot_id": "s7",
+   "intent": "dialogue",
+   "subject_ids": [
+    "ibu",
+    "raka"
+   ],
+   "framing": "dua_tokoh",
+   "look_at": "subject",
+   "start_frame": 600,
+   "end_exclusive": 700,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   }
+  },
+  {
+   "id": "s8",
+   "ms": 3334,
+   "set": "dapur",
+   "light": "sore",
+   "cast": [
+    "ibu",
+    "raka"
+   ],
+   "props": [
+    "wajan",
+    "beras",
+    "sutil"
+   ],
+   "camera": "dekat",
+   "actions": [
+    {
+     "who": "ibu",
+     "verb": "menggeleng",
+     "target": null,
+     "start_ms": 167,
+     "end_ms": 2867
+    },
+    {
+     "who": "raka",
+     "verb": "mengangguk",
+     "target": null,
+     "start_ms": 1400,
+     "end_ms": 3234
+    },
+    {
+     "who": "ibu",
+     "verb": "aduk",
+     "target": "wajan",
+     "start_ms": 0,
+     "end_ms": 3334
+    }
+   ],
+   "speech": [
+    {
+     "id": "s8_1",
+     "speaker": "ibu",
+     "words": "Aduh, Ibu lupa masak nasinya!",
+     "text_display": "Aduh, Ibu lupa masak nasinya!",
+     "text_spoken": "Aduh, Ibu lupa masak nasinya!",
+     "emotion": "netral",
+     "locked": true,
+     "wav_ref": "dialogue/s8_1.wav",
+     "measured_ms": 1318,
+     "start_ms": 200,
+     "end_ms": 1518,
+     "voice": "F2",
+     "voice_id": "F2",
+     "source": "Supertonic 3 F2",
+     "hash": "ba339302c16147f1bc97e098e8ff029d094700b78abeb57ae4707dc6341e5e54"
+    }
+   ],
+   "sfx": [],
+   "callout": null,
+   "direction": "aksi dan reaksi",
+   "focus": "ibu",
+   "scene_id": "scene_4",
+   "shot_id": "s8",
+   "intent": "dialogue",
+   "subject_ids": [
+    "ibu",
+    "raka"
+   ],
+   "framing": "dekat",
+   "look_at": "subject",
+   "start_frame": 700,
+   "end_exclusive": 800,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   }
+  },
+  {
+   "id": "s9",
+   "ms": 3333,
+   "set": "dapur",
+   "light": "sore",
+   "cast": [
+    "ibu",
+    "raka"
+   ],
+   "props": [
+    "wajan",
+    "beras",
+    "sutil"
+   ],
+   "camera": "dua_tokoh",
+   "actions": [
+    {
+     "who": "raka",
+     "verb": "tertawa",
+     "target": null,
+     "start_ms": 167,
+     "end_ms": 2866
+    },
+    {
+     "who": "ibu",
+     "verb": "angkat_brow",
+     "target": null,
+     "start_ms": 1400,
+     "end_ms": 3233
+    },
+    {
+     "who": "ibu",
+     "verb": "aduk",
+     "target": "wajan",
+     "start_ms": 0,
+     "end_ms": 3333
+    }
+   ],
+   "speech": [
+    {
+     "id": "s9_1",
+     "speaker": "raka",
+     "words": "Kalau begitu, namanya beras goreng!",
+     "text_display": "Kalau begitu, namanya beras goreng!",
+     "text_spoken": "Kalau begitu, namanya beras goreng!",
+     "emotion": "ceria",
+     "locked": true,
+     "wav_ref": "dialogue/s9_1.wav",
+     "measured_ms": 1791,
+     "start_ms": 200,
+     "end_ms": 1991,
+     "voice": "M5",
+     "voice_id": "M5",
+     "source": "Supertonic 3 M5",
+     "hash": "9469a54d6414b6d579dcfa9d83bb7d01b3c7462aecfc97821a2fc716e038b7b6"
+    }
+   ],
+   "sfx": [],
+   "callout": null,
+   "direction": "balasan lucu",
+   "focus": "raka",
+   "scene_id": "scene_5",
+   "shot_id": "s9",
+   "intent": "dialogue",
+   "subject_ids": [
+    "ibu",
+    "raka"
+   ],
+   "framing": "dua_tokoh",
+   "look_at": "subject",
+   "start_frame": 800,
+   "end_exclusive": 900,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   }
+  }
+ ],
+ "voice": {
+  "sample_rate": 48000,
+  "lines": 9,
+  "sources": [
+   "Supertonic 3 F2",
+   "Supertonic 3 M2",
+   "Supertonic 3 M5"
+  ],
+  "captions": 11,
+  "version": "6.2",
+  "lipsync": "rms_envelope_approx",
+  "engine_order": [
+   "supertonic",
+   "piper",
+   "espeak"
+  ]
+ }
+}

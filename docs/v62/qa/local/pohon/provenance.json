@@ -1,0 +1,196 @@
+{
+ "version": "6.2",
+ "schema": "studio62",
+ "engine": "v6.2",
+ "created_at": "2026-12-27T08:58:17+0700",
+ "project": {
+  "title": "BAYANGAN BERPINDAH?",
+  "title_mode": "hook",
+  "idea": "Buat video edukasi 20 detik tentang mengapa bayangan pohon berubah arah dari pagi ke sore, dengan satu narator Indonesia dan demonstrasi di halaman rumah.",
+  "genre": "edukasi",
+  "ratio": "9:16",
+  "fps": 30,
+  "duration_ms": 20000,
+  "narrator_id": "M2",
+  "narration": "single_narrator"
+ },
+ "planner": {
+  "mode": "ollama_local",
+  "model": "qwen3:1.7b",
+  "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+  "seed": 62,
+  "profile": "cpu",
+  "prompt_version": "studio62-local-1",
+  "calls": [
+   {
+    "stage": "B1",
+    "retry": 0,
+    "seconds": 23.19,
+    "tokens": 49,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.01",
+    "retry": 0,
+    "seconds": 6.55,
+    "tokens": 17,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.02",
+    "retry": 0,
+    "seconds": 5.27,
+    "tokens": 20,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.03",
+    "retry": 0,
+    "seconds": 4.56,
+    "tokens": 19,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.04",
+    "retry": 0,
+    "seconds": 4.65,
+    "tokens": 21,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.05",
+    "retry": 0,
+    "seconds": 4.15,
+    "tokens": 20,
+    "size_vram": 0
+   }
+  ],
+  "revisions": 0,
+  "outline": {
+   "judul": "BAYANGAN BERPINDAH?",
+   "akhir": "Arah bayangan berlawanan dengan arah cahaya",
+   "waktu": "pagi"
+  },
+  "strategy": "bayangan"
+ },
+ "seed": 62,
+ "assets": {
+  "cast": [],
+  "sets": [
+   "halaman"
+  ],
+  "props": [
+   "bayangan",
+   "matahari",
+   "pohon"
+  ],
+  "cameras": [
+   "halaman"
+  ],
+  "voices": [
+   "Supertonic 3 M2"
+  ]
+ },
+ "speech": {
+  "lines": 5,
+  "captions": 13,
+  "engine_order": [
+   "supertonic",
+   "piper",
+   "espeak"
+  ],
+  "failed_engines": {},
+  "lipsync": "rms_envelope_approx"
+ },
+ "renderers": {
+  "scene": "Blender",
+  "video": "raster_cpp_cpu",
+  "cover": "cycles_cpu"
+ },
+ "runtime": {
+  "python": "3.12.3",
+  "platform": "Linux-6.8.0-155-generic-x86_64-with-glibc2.39",
+  "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "ffprobe": "ffprobe version 6.1.1-3ubuntu5 Copyright (c) 2007-2023 the FFmpeg developers"
+ },
+ "constraints": {
+  "cpu_only": true,
+  "no_paid_api": true,
+  "no_network_during_render": true,
+  "no_watermark": true,
+  "scene_labels": false,
+  "title_overlay": true,
+  "callouts": false
+ },
+ "files": {
+  "plan.json": {
+   "sha256": "b7e01bc426502efb3a53984feb44406487c2821c4068383c59352e4e714bb9ae",
+   "bytes": 8947
+  },
+  "voice.json": {
+   "sha256": "bdc1cf646cc508058f8d3461684cb906764edc42d3421f19ac12df5059aee44a",
+   "bytes": 13335
+  },
+  "teks.srt": {
+   "sha256": "300942ea99e3d7ed751ced6324d5b07ebd2dc091294f68ed28cfff5ce07a3f8a",
+   "bytes": 738
+  },
+  "cover.png": {
+   "sha256": "5cd8c7dd3f276ba411f1edb9972772a1d6d9c83b010e13e2058225601f5628c3",
+   "bytes": 989586
+  },
+  "title.ass": {
+   "sha256": "cbb7d664ee2166bcea46421278f5a9be5a57a0242274ad8feaf7cf3d00e161c8",
+   "bytes": 773
+  },
+  "subs.ass": {
+   "sha256": "ff2a39715888bba613e3bf1c31e0fa1bd72e453807b57a245a501ee2d9ee5ff3",
+   "bytes": 2273
+  },
+  "audio.wav": {
+   "sha256": "d057eb5e028daa88bc064f8e9640c576e184f1e63a90f6bae2ebb095284f4275",
+   "bytes": 1920044
+  },
+  "dialog_stem.wav": {
+   "sha256": "b94ba2aef44123fe02d0d821bc76470ab695fd3ee6cc017d39e313bbafe6cc7b",
+   "bytes": 1920044
+  },
+  "narrator_stem.wav": {
+   "sha256": "b94ba2aef44123fe02d0d821bc76470ab695fd3ee6cc017d39e313bbafe6cc7b",
+   "bytes": 1920044
+  },
+  "actor_stem.wav": {
+   "sha256": "d85c8af3ff68fa7dec3d39d1b430293752de59f30da354b7ab30ea2be6c1c5f5",
+   "bytes": 1920044
+  },
+  "sfx_stem.wav": {
+   "sha256": "d85c8af3ff68fa7dec3d39d1b430293752de59f30da354b7ab30ea2be6c1c5f5",
+   "bytes": 1920044
+  },
+  "ambience_stem.wav": {
+   "sha256": "5de5c49f445c1b89b64539b868e6ea78d3f3caf6752264ac4d882e7865e0a4d9",
+   "bytes": 1920044
+  },
+  "video.mp4": {
+   "sha256": "a0deaced270b119bfbaf6c512c179f64ebfbbd4e95b665ab145d4d5c26f21ccf",
+   "bytes": 1906703
+  },
+  "poster.png": {
+   "sha256": "d7ccdb92cd05ceb378ade168547412cc7f1c7f81268dbab2f6b2888f0329c830",
+   "bytes": 316027
+  },
+  "mix_report.json": {
+   "sha256": "c292eb3f2c23a0bc3ac9791d3e5af15248a4182fc1dc1dabd747e5325c8aac57",
+   "bytes": 4796
+  },
+  "render_report.json": {
+   "sha256": "d78ea2b5d61a5da03cadff7186ab924a978e19b343a5be7789beee88742203b4",
+   "bytes": 1460
+  }
+ },
+ "overlays": {
+  "title": true,
+  "subtitle_burn": true,
+  "callout_burn": false
+ }
+}

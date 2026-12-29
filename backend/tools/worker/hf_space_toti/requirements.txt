@@ -1,0 +1,11 @@
+gradio>=5.0
+spaces
+requests
+diffusers==0.35.2
+transformers==4.55.4
+accelerate>=1.2,<2
+sentencepiece
+imageio-ffmpeg
+torch
+numpy
+Pillow

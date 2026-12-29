@@ -1,0 +1,434 @@
+{
+ "version": "6.2",
+ "schema": "studio62",
+ "title": "BAYANGAN BERPINDAH?",
+ "title_mode": "hook",
+ "style": "kampung_3d",
+ "style_id": "kampung_3d",
+ "ratio": "9:16",
+ "width": 720,
+ "height": 1280,
+ "fps": 30,
+ "seed": 62,
+ "duration_ms": 20000,
+ "target_ms": 20000,
+ "idea": "Buat video edukasi 20 detik tentang mengapa bayangan pohon berubah arah dari pagi ke sore, dengan satu narator Indonesia dan demonstrasi di halaman rumah.",
+ "premise": "Bayangan pohon berpindah karena posisi matahari berubah dari pagi ke sore.",
+ "genre": "edukasi",
+ "narrator_id": "M2",
+ "narration": "single_narrator",
+ "captions": "burned_and_srt",
+ "speaker_consistency": true,
+ "audio_required": true,
+ "camera": "story_driven",
+ "missing_assets": [],
+ "options": {
+  "duration_seconds": 20,
+  "ratio": "9:16",
+  "fps": 30,
+  "title_mode": "hook",
+  "callouts": false
+ },
+ "planner": {
+  "mode": "ollama_local",
+  "model": "qwen3:1.7b",
+  "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+  "seed": 62,
+  "profile": "cpu",
+  "prompt_version": "studio62-local-1",
+  "calls": [
+   {
+    "stage": "B1",
+    "retry": 0,
+    "seconds": 23.19,
+    "tokens": 49,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.01",
+    "retry": 0,
+    "seconds": 6.55,
+    "tokens": 17,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.02",
+    "retry": 0,
+    "seconds": 5.27,
+    "tokens": 20,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.03",
+    "retry": 0,
+    "seconds": 4.56,
+    "tokens": 19,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.04",
+    "retry": 0,
+    "seconds": 4.65,
+    "tokens": 21,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.05",
+    "retry": 0,
+    "seconds": 4.15,
+    "tokens": 20,
+    "size_vram": 0
+   }
+  ],
+  "revisions": 0,
+  "outline": {
+   "judul": "BAYANGAN BERPINDAH?",
+   "akhir": "Arah bayangan berlawanan dengan arah cahaya",
+   "waktu": "pagi"
+  },
+  "strategy": "bayangan"
+ },
+ "narrator": {
+  "voice": "M2",
+  "pitch": 1.0,
+  "speed": 1.0
+ },
+ "cast": [],
+ "shots": [
+  {
+   "id": "s1",
+   "ms": 2800,
+   "set": "halaman",
+   "light": "pagi",
+   "cast": [],
+   "props": [
+    "pohon",
+    "bayangan",
+    "matahari"
+   ],
+   "camera": "halaman",
+   "actions": [],
+   "speech": [
+    {
+     "id": "s1_1",
+     "speaker": "narrator",
+     "words": "Kenapa bayangan pohon bisa berpindah?",
+     "text_display": "Kenapa bayangan pohon bisa berpindah?",
+     "text_spoken": "Kenapa bayangan pohon bisa berpindah?",
+     "emotion": "hangat",
+     "locked": true,
+     "wav_ref": "dialogue/s1_1.wav",
+     "measured_ms": 1705,
+     "start_ms": 280,
+     "end_ms": 1985,
+     "voice": "M2",
+     "voice_id": "M2",
+     "source": "Supertonic 3 M2",
+     "hash": "e2e9faeefc3357386f4dca54da1caf569c92a65bcccd77e653b0993836572c0c"
+    }
+   ],
+   "sfx": [],
+   "callout": null,
+   "scene_id": "scene_1",
+   "shot_id": "s1",
+   "intent": "demonstration",
+   "subject_ids": [
+    "pohon",
+    "matahari"
+   ],
+   "framing": "halaman",
+   "look_at": "subject",
+   "start_frame": 0,
+   "end_exclusive": 84,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   },
+   "direction": "senang"
+  },
+  {
+   "id": "s2",
+   "ms": 4300,
+   "set": "halaman",
+   "light": "pagi",
+   "cast": [],
+   "props": [
+    "pohon",
+    "bayangan",
+    "matahari"
+   ],
+   "camera": "halaman",
+   "actions": [],
+   "speech": [
+    {
+     "id": "s2_1",
+     "speaker": "narrator",
+     "words": "Pagi hari, matahari rendah di timur. Bayangan pohon memanjang ke barat.",
+     "text_display": "Pagi hari, matahari rendah di timur. Bayangan pohon memanjang ke barat.",
+     "text_spoken": "Pagi hari, matahari rendah di timur. Bayangan pohon memanjang ke barat.",
+     "emotion": "hangat",
+     "locked": true,
+     "wav_ref": "dialogue/s2_1.wav",
+     "measured_ms": 4000,
+     "start_ms": 60,
+     "end_ms": 4060,
+     "voice": "M2",
+     "voice_id": "M2",
+     "source": "Supertonic 3 M2",
+     "hash": "299d36e5edaf2b86869285a8b05e3eb56b3dd240c54e370ed7f942fed291b76e"
+    }
+   ],
+   "sfx": [],
+   "callout": null,
+   "scene_id": "scene_1",
+   "shot_id": "s2",
+   "intent": "demonstration",
+   "subject_ids": [
+    "pohon",
+    "matahari"
+   ],
+   "framing": "halaman",
+   "look_at": "subject",
+   "start_frame": 84,
+   "end_exclusive": 213,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   },
+   "direction": "senang"
+  },
+  {
+   "id": "s3",
+   "ms": 4300,
+   "set": "halaman",
+   "light": "siang",
+   "cast": [],
+   "props": [
+    "pohon",
+    "bayangan",
+    "matahari"
+   ],
+   "camera": "halaman",
+   "actions": [],
+   "speech": [
+    {
+     "id": "s3_1",
+     "speaker": "narrator",
+     "words": "Siang hari, matahari tinggi di atas. Bayangan jadi pendek di dekat pohon.",
+     "text_display": "Siang hari, matahari tinggi di atas. Bayangan jadi pendek di dekat pohon.",
+     "text_spoken": "Siang hari, matahari tinggi di atas. Bayangan jadi pendek di dekat pohon.",
+     "emotion": "hangat",
+     "locked": true,
+     "wav_ref": "dialogue/s3_1.wav",
+     "measured_ms": 4026,
+     "start_ms": 60,
+     "end_ms": 4086,
+     "voice": "M2",
+     "voice_id": "M2",
+     "source": "Supertonic 3 M2",
+     "hash": "d73d5e9dfd307c2d6665e84cfd08b5760958fad940c76402193190cace04440b"
+    }
+   ],
+   "sfx": [],
+   "callout": null,
+   "scene_id": "scene_2",
+   "shot_id": "s3",
+   "intent": "demonstration",
+   "subject_ids": [
+    "pohon",
+    "matahari"
+   ],
+   "framing": "halaman",
+   "look_at": "subject",
+   "start_frame": 213,
+   "end_exclusive": 342,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   },
+   "direction": "netral"
+  },
+  {
+   "id": "s4",
+   "ms": 4300,
+   "set": "halaman",
+   "light": "sore",
+   "cast": [],
+   "props": [
+    "pohon",
+    "bayangan",
+    "matahari"
+   ],
+   "camera": "halaman",
+   "actions": [],
+   "speech": [
+    {
+     "id": "s4_1",
+     "speaker": "narrator",
+     "words": "Sore hari, matahari turun di barat. Bayangan memanjang ke timur.",
+     "text_display": "Sore hari, matahari turun di barat. Bayangan memanjang ke timur.",
+     "text_spoken": "Sore hari, matahari turun di barat. Bayangan memanjang ke timur.",
+     "emotion": "hangat",
+     "locked": true,
+     "wav_ref": "dialogue/s4_1.wav",
+     "measured_ms": 4074,
+     "start_ms": 60,
+     "end_ms": 4134,
+     "voice": "M2",
+     "voice_id": "M2",
+     "source": "Supertonic 3 M2",
+     "hash": "605978d6d9fae411ee7b34579e52734a181a9d16989f99c7cc6e8facf56eaffb"
+    }
+   ],
+   "sfx": [],
+   "callout": null,
+   "scene_id": "scene_2",
+   "shot_id": "s4",
+   "intent": "demonstration",
+   "subject_ids": [
+    "pohon",
+    "matahari"
+   ],
+   "framing": "halaman",
+   "look_at": "subject",
+   "start_frame": 342,
+   "end_exclusive": 471,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   },
+   "direction": "senang"
+  },
+  {
+   "id": "s5",
+   "ms": 4300,
+   "set": "halaman",
+   "light": "sore",
+   "cast": [],
+   "props": [
+    "pohon",
+    "bayangan",
+    "matahari"
+   ],
+   "camera": "halaman",
+   "actions": [],
+   "speech": [
+    {
+     "id": "s5_1",
+     "speaker": "narrator",
+     "words": "Jadi, bayangan berpindah karena posisi matahari berubah.",
+     "text_display": "Jadi, bayangan berpindah karena posisi matahari berubah.",
+     "text_spoken": "Jadi, bayangan berpindah karena posisi matahari berubah.",
+     "emotion": "hangat",
+     "locked": true,
+     "wav_ref": "dialogue/s5_1.wav",
+     "measured_ms": 3337,
+     "start_ms": 430,
+     "end_ms": 3767,
+     "voice": "M2",
+     "voice_id": "M2",
+     "source": "Supertonic 3 M2",
+     "hash": "43ced0f649723a8fb89f2c2c9c978cdd722a5f0b5df34847b93a1ccb7c6bbfd9"
+    }
+   ],
+   "sfx": [],
+   "callout": null,
+   "scene_id": "scene_3",
+   "shot_id": "s5",
+   "intent": "demonstration",
+   "subject_ids": [
+    "pohon",
+    "matahari"
+   ],
+   "framing": "halaman",
+   "look_at": "subject",
+   "start_frame": 471,
+   "end_exclusive": 600,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   },
+   "direction": "senang"
+  }
+ ],
+ "voice": {
+  "sample_rate": 48000,
+  "lines": 5,
+  "sources": [
+   "Supertonic 3 M2"
+  ],
+  "captions": 13,
+  "version": "6.2",
+  "lipsync": "rms_envelope_approx",
+  "engine_order": [
+   "supertonic",
+   "piper",
+   "espeak"
+  ]
+ }
+}

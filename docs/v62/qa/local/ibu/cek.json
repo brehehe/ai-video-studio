@@ -1,0 +1,24 @@
+{
+  "file": "video.mp4",
+  "durasi_video_s": 30.0,
+  "ukuran": [
+    720,
+    1280
+  ],
+  "fps_rerata": 30.0,
+  "video": "h264",
+  "piksel": "yuv420p",
+  "gagal": [],
+  "periksa": [],
+  "frame_decode": 900,
+  "frame_identik_berurutan_tambahan": 0,
+  "audio": "aac",
+  "durasi_audio_s": 30.0,
+  "sample_rate": 48000,
+  "kanal": 2,
+  "LUFS_I": -16.51,
+  "dBTP": -3.72,
+  "hening_mulai_s": [],
+  "status": "LOLOS_TEKNIS",
+  "batas": "Angka tidak membuktikan jumlah penutur, kata lengkap, kualitas gerak, kecocokan bibir, atau kelayakan tayang. Dengarkan dan tonton."
+}

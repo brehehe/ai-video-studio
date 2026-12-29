@@ -1,0 +1,124 @@
+{
+ "version": "6.2",
+ "engine": "v6.2",
+ "frames": 900,
+ "fps": 30,
+ "width": 720,
+ "height": 1280,
+ "duration_ms": 30000,
+ "bounds": [
+  0,
+  100,
+  200,
+  300,
+  400,
+  500,
+  600,
+  700,
+  800,
+  900
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "start_ms": 0,
+   "ms": 3333,
+   "start_frame": 0,
+   "end_exclusive": 100,
+   "camera": "dekat",
+   "set": "dapur"
+  },
+  {
+   "id": "s2",
+   "start_ms": 3333,
+   "ms": 3334,
+   "start_frame": 100,
+   "end_exclusive": 200,
+   "camera": "dekat",
+   "set": "dapur"
+  },
+  {
+   "id": "s3",
+   "start_ms": 6667,
+   "ms": 3333,
+   "start_frame": 200,
+   "end_exclusive": 300,
+   "camera": "detail_benda",
+   "set": "dapur"
+  },
+  {
+   "id": "s4",
+   "start_ms": 10000,
+   "ms": 3333,
+   "start_frame": 300,
+   "end_exclusive": 400,
+   "camera": "dua_tokoh",
+   "set": "dapur"
+  },
+  {
+   "id": "s5",
+   "start_ms": 13333,
+   "ms": 3334,
+   "start_frame": 400,
+   "end_exclusive": 500,
+   "camera": "dekat",
+   "set": "dapur"
+  },
+  {
+   "id": "s6",
+   "start_ms": 16667,
+   "ms": 3333,
+   "start_frame": 500,
+   "end_exclusive": 600,
+   "camera": "dekat",
+   "set": "dapur"
+  },
+  {
+   "id": "s7",
+   "start_ms": 20000,
+   "ms": 3333,
+   "start_frame": 600,
+   "end_exclusive": 700,
+   "camera": "dua_tokoh",
+   "set": "dapur"
+  },
+  {
+   "id": "s8",
+   "start_ms": 23333,
+   "ms": 3334,
+   "start_frame": 700,
+   "end_exclusive": 800,
+   "camera": "dekat",
+   "set": "dapur"
+  },
+  {
+   "id": "s9",
+   "start_ms": 26667,
+   "ms": 3333,
+   "start_frame": 800,
+   "end_exclusive": 900,
+   "camera": "dua_tokoh",
+   "set": "dapur"
+  }
+ ],
+ "height_arg": 1280,
+ "aa": 1,
+ "render_seconds": 155.74,
+ "rendered_chunks": 27,
+ "reused": false,
+ "resumed": true,
+ "chunk": 36,
+ "engine_bin_sha256": "b9c58a66bfcc1724fc7ca56ac430ba6617d7d716c6db2c3d12a5cedc5dada396",
+ "generated_at": "2026-12-27T08:50:40+0700",
+ "encoder": {
+  "video": "libx264 crf=19 preset=veryfast pix_fmt=yuv420p",
+  "audio": "aac 160k 48000 stereo",
+  "container": "mp4 faststart"
+ },
+ "overlays": {
+  "title": true,
+  "subtitle_burn": true,
+  "callouts": false,
+  "captions": 11
+ }
+}

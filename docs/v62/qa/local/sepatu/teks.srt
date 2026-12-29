@@ -1,0 +1,15 @@
+1
+00:00:00,240 --> 00:00:01,770
+Hari ini Raka tampil beda.
+
+2
+00:00:02,730 --> 00:00:03,887
+Raka, sepatumu mana?
+
+3
+00:00:05,848 --> 00:00:06,793
+Tertinggal, Bu.
+
+4
+00:00:06,793 --> 00:00:07,873
+Talinya ikut saya.

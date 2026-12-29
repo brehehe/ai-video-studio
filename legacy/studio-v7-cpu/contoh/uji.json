@@ -1,0 +1,1 @@
+{"version":7,"title":"Uji CPU","cast":{"nia":{}},"scenes":[{"location":"bedroom","duration":1,"camera":"static","actors":[{"id":"nia","x":0,"action":"wave"}],"caption":"Uji render CPU"}]}

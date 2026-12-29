@@ -1,0 +1,726 @@
+{
+ "version": "6.2",
+ "schema": "studio62",
+ "title": "KUAHNYA MANA?!",
+ "title_mode": "hook",
+ "style": "kampung_3d",
+ "style_id": "kampung_3d",
+ "ratio": "9:16",
+ "width": 720,
+ "height": 1280,
+ "fps": 30,
+ "seed": 62,
+ "duration_ms": 15000,
+ "target_ms": 15000,
+ "idea": "Dika minta sedikit kuah bakso pada Bang Udin. “Bang, itu kuah apa obat mata?”",
+ "premise": "Dika minta sedikit kuah; Bang Udin menuruti terlalu harfiah dengan satu tetes.",
+ "genre": "sehari",
+ "narrator_id": "M2",
+ "narration": "hybrid",
+ "captions": "burned_and_srt",
+ "speaker_consistency": true,
+ "audio_required": true,
+ "camera": "story_driven",
+ "missing_assets": [],
+ "options": {
+  "duration_seconds": 15,
+  "ratio": "9:16",
+  "fps": 30,
+  "title_mode": "hook",
+  "callouts": false
+ },
+ "planner": {
+  "mode": "ollama_local",
+  "model": "qwen3:1.7b",
+  "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+  "seed": 62,
+  "profile": "cpu",
+  "prompt_version": "studio62-local-1",
+  "calls": [
+   {
+    "stage": "B1",
+    "retry": 0,
+    "seconds": 21.07,
+    "tokens": 44,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.01",
+    "retry": 0,
+    "seconds": 6.85,
+    "tokens": 19,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.02",
+    "retry": 0,
+    "seconds": 3.97,
+    "tokens": 18,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.03",
+    "retry": 0,
+    "seconds": 3.81,
+    "tokens": 19,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.04",
+    "retry": 0,
+    "seconds": 3.61,
+    "tokens": 18,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.05",
+    "retry": 0,
+    "seconds": 3.4,
+    "tokens": 19,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.06",
+    "retry": 0,
+    "seconds": 3.94,
+    "tokens": 18,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.07",
+    "retry": 0,
+    "seconds": 4.27,
+    "tokens": 23,
+    "size_vram": 0
+   }
+  ],
+  "revisions": 0,
+  "outline": {
+   "judul": "KUAHNYA MANA?!",
+   "akhir": "Dika mengira kuah obat mata",
+   "waktu": "sore"
+  },
+  "strategy": "kuah"
+ },
+ "narrator": {
+  "voice": "M2",
+  "pitch": 1.0,
+  "speed": 1.0
+ },
+ "cast": [
+  {
+   "label": "Dika",
+   "rig": "anak",
+   "shirt": "F2B824",
+   "pants": "2C3E5E",
+   "hair": "jambul",
+   "hair_color": "231C1B",
+   "voice": "M5",
+   "pitch": 1.08,
+   "speed": 1.05,
+   "id": "dika"
+  },
+  {
+   "label": "Bang Udin",
+   "rig": "dewasa",
+   "shirt": "E9DCC0",
+   "pants": "343B4A",
+   "hair": "pendek",
+   "hair_color": "221C1A",
+   "apron": "2F72B8",
+   "face": "kumis",
+   "voice": "M3",
+   "pitch": 0.94,
+   "speed": 0.94,
+   "id": "bang_udin"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "ms": 2550,
+   "set": "gang",
+   "light": "sore",
+   "cast": [
+    "dika",
+    "bang_udin"
+   ],
+   "props": [
+    "mangkok",
+    "gerobak",
+    "sendok"
+   ],
+   "camera": "dua_tokoh",
+   "actions": [
+    {
+     "who": "dika",
+     "verb": "pegang",
+     "target": "mangkok",
+     "start_ms": 0,
+     "end_ms": 306
+    },
+    {
+     "who": "dika",
+     "verb": "angkat_brow",
+     "target": null,
+     "start_ms": 408,
+     "end_ms": 1071
+    },
+    {
+     "who": "dika",
+     "verb": "sedikit",
+     "target": null,
+     "start_ms": 1173,
+     "end_ms": 2142
+    },
+    {
+     "who": "bang_udin",
+     "verb": "pegang",
+     "target": "sendok",
+     "start_ms": 128,
+     "end_ms": 2422
+    }
+   ],
+   "speech": [
+    {
+     "id": "s1_1",
+     "speaker": "narrator",
+     "words": "Dika cuma minta sedikit kuah.",
+     "text_display": "Dika cuma minta sedikit kuah.",
+     "text_spoken": "Dika cuma minta sedikit kuah.",
+     "emotion": "hangat",
+     "locked": true,
+     "wav_ref": "dialogue/s1_1.wav",
+     "measured_ms": 1272,
+     "start_ms": 255,
+     "end_ms": 1527,
+     "voice": "M2",
+     "voice_id": "M2",
+     "source": "Supertonic 3 M2",
+     "hash": "32e48f8628793e2d51950ff65f4cff82658a79f13a28469bd2ad4321612cba6a"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "sendok",
+     "at_ms": 765
+    }
+   ],
+   "callout": null,
+   "scene_id": "scene_1",
+   "shot_id": "s1",
+   "intent": "setup",
+   "subject_ids": [
+    "dika",
+    "bang_udin"
+   ],
+   "framing": "dua_tokoh",
+   "look_at": "subject",
+   "start_frame": 0,
+   "end_exclusive": 77,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   },
+   "direction": "senang"
+  },
+  {
+   "id": "s2",
+   "ms": 2250,
+   "set": "gang",
+   "light": "sore",
+   "cast": [
+    "dika"
+   ],
+   "props": [
+    "mangkok"
+   ],
+   "camera": "dekat",
+   "actions": [
+    {
+     "who": "dika",
+     "verb": "sedikit",
+     "target": null,
+     "start_ms": 180,
+     "end_ms": 1260
+    },
+    {
+     "who": "dika",
+     "verb": "angkat_brow",
+     "target": null,
+     "start_ms": 675,
+     "end_ms": 1260
+    },
+    {
+     "who": "dika",
+     "verb": "mengangguk",
+     "target": null,
+     "start_ms": 1395,
+     "end_ms": 1935
+    }
+   ],
+   "speech": [
+    {
+     "id": "s2_1",
+     "speaker": "dika",
+     "words": "Sedikit aja ya, Bang.",
+     "text_display": "Sedikit aja ya, Bang.",
+     "text_spoken": "Sedikit aja ya, Bang.",
+     "emotion": "ingin_tahu",
+     "locked": true,
+     "wav_ref": "dialogue/s2_1.wav",
+     "measured_ms": 1133,
+     "start_ms": 225,
+     "end_ms": 1358,
+     "voice": "M5",
+     "voice_id": "M5",
+     "source": "Supertonic 3 M5",
+     "hash": "757da2707611a02fd75d1c764c2255e2d12807b862220043b528f3135f03503b"
+    }
+   ],
+   "sfx": [],
+   "callout": null,
+   "scene_id": "scene_1",
+   "shot_id": "s2",
+   "intent": "dialogue",
+   "subject_ids": [
+    "dika"
+   ],
+   "framing": "dekat",
+   "look_at": "subject",
+   "start_frame": 77,
+   "end_exclusive": 144,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   },
+   "direction": "senang"
+  },
+  {
+   "id": "s3",
+   "ms": 1550,
+   "set": "gang",
+   "light": "sore",
+   "cast": [
+    "bang_udin"
+   ],
+   "props": [
+    "sendok"
+   ],
+   "camera": "dekat",
+   "actions": [
+    {
+     "who": "bang_udin",
+     "verb": "mengangguk",
+     "target": null,
+     "start_ms": 93,
+     "end_ms": 853
+    },
+    {
+     "who": "bang_udin",
+     "verb": "pegang",
+     "target": "sendok",
+     "start_ms": 31,
+     "end_ms": 1519
+    }
+   ],
+   "speech": [
+    {
+     "id": "s3_1",
+     "speaker": "bang_udin",
+     "words": "Siap. Sedikit.",
+     "text_display": "Siap. Sedikit.",
+     "text_spoken": "Siap. Sedikit.",
+     "emotion": "datar",
+     "locked": true,
+     "wav_ref": "dialogue/s3_1.wav",
+     "measured_ms": 986,
+     "start_ms": 155,
+     "end_ms": 1141,
+     "voice": "M3",
+     "voice_id": "M3",
+     "source": "Supertonic 3 M3",
+     "hash": "1a84d3681d82507ae1c99ac98dc0d2f1671e12609c7736c1cb553e8742482f86"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "sendok",
+     "at_ms": 961
+    }
+   ],
+   "callout": null,
+   "scene_id": "scene_2",
+   "shot_id": "s3",
+   "intent": "dialogue",
+   "subject_ids": [
+    "bang_udin"
+   ],
+   "framing": "dekat",
+   "look_at": "subject",
+   "start_frame": 144,
+   "end_exclusive": 191,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   },
+   "direction": "senang"
+  },
+  {
+   "id": "s4",
+   "ms": 2350,
+   "set": "gang",
+   "light": "sore",
+   "cast": [
+    "dika",
+    "bang_udin"
+   ],
+   "props": [
+    "mangkok",
+    "sendok",
+    "tetes"
+   ],
+   "camera": "detail_benda",
+   "actions": [
+    {
+     "who": "dika",
+     "verb": "pegang",
+     "target": "mangkok",
+     "start_ms": 0,
+     "end_ms": 2303
+    },
+    {
+     "who": "bang_udin",
+     "verb": "pegang",
+     "target": "sendok",
+     "start_ms": 0,
+     "end_ms": 2303
+    },
+    {
+     "who": "bang_udin",
+     "verb": "teteskan",
+     "target": "mangkok",
+     "start_ms": 588,
+     "end_ms": 1751
+    }
+   ],
+   "speech": [],
+   "sfx": [
+    {
+     "sound": "tetes",
+     "at_ms": 1751
+    }
+   ],
+   "callout": null,
+   "scene_id": "scene_2",
+   "shot_id": "s4",
+   "intent": "detail",
+   "subject_ids": [
+    "dika",
+    "bang_udin"
+   ],
+   "framing": "detail_benda",
+   "look_at": "subject",
+   "start_frame": 191,
+   "end_exclusive": 261,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   },
+   "direction": "senang"
+  },
+  {
+   "id": "s5",
+   "ms": 1300,
+   "set": "gang",
+   "light": "sore",
+   "cast": [
+    "dika"
+   ],
+   "props": [
+    "mangkok"
+   ],
+   "camera": "dekat",
+   "actions": [
+    {
+     "who": "dika",
+     "verb": "tatap",
+     "target": "mangkok",
+     "start_ms": 52,
+     "end_ms": 546
+    },
+    {
+     "who": "dika",
+     "verb": "angkat_brow",
+     "target": null,
+     "start_ms": 130,
+     "end_ms": 416
+    },
+    {
+     "who": "dika",
+     "verb": "tatap",
+     "target": null,
+     "start_ms": 598,
+     "end_ms": 1235
+    }
+   ],
+   "speech": [],
+   "sfx": [],
+   "callout": null,
+   "scene_id": "scene_3",
+   "shot_id": "s5",
+   "intent": "reaction",
+   "subject_ids": [
+    "dika"
+   ],
+   "framing": "dekat",
+   "look_at": "subject",
+   "start_frame": 261,
+   "end_exclusive": 300,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   },
+   "direction": "senang"
+  },
+  {
+   "id": "s6",
+   "ms": 3200,
+   "set": "gang",
+   "light": "sore",
+   "cast": [
+    "dika"
+   ],
+   "props": [
+    "mangkok"
+   ],
+   "camera": "dekat",
+   "actions": [
+    {
+     "who": "dika",
+     "verb": "angkat_brow",
+     "target": null,
+     "start_ms": 192,
+     "end_ms": 768
+    },
+    {
+     "who": "dika",
+     "verb": "sedikit",
+     "target": null,
+     "start_ms": 1760,
+     "end_ms": 2688
+    }
+   ],
+   "speech": [
+    {
+     "id": "s6_1",
+     "speaker": "dika",
+     "words": "Bang, itu kuah apa obat mata?",
+     "text_display": "Bang, itu kuah apa obat mata?",
+     "text_spoken": "Bang, itu kuah apa obat mata?",
+     "emotion": "ingin_tahu",
+     "locked": true,
+     "wav_ref": "dialogue/s6_1.wav",
+     "measured_ms": 1520,
+     "start_ms": 128,
+     "end_ms": 1648,
+     "voice": "M5",
+     "voice_id": "M5",
+     "source": "Supertonic 3 M5",
+     "hash": "b3e8f8c790c6da68716fec0e53fbc9e0df5909974ab83d3b2e69f3ae31b3f907"
+    }
+   ],
+   "sfx": [],
+   "callout": null,
+   "scene_id": "scene_3",
+   "shot_id": "s6",
+   "intent": "dialogue",
+   "subject_ids": [
+    "dika"
+   ],
+   "framing": "dekat",
+   "look_at": "subject",
+   "start_frame": 300,
+   "end_exclusive": 396,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   },
+   "direction": "senang"
+  },
+  {
+   "id": "s7",
+   "ms": 1800,
+   "set": "gang",
+   "light": "sore",
+   "cast": [
+    "dika",
+    "bang_udin"
+   ],
+   "props": [
+    "mangkok",
+    "sendok"
+   ],
+   "camera": "dua_tokoh",
+   "actions": [
+    {
+     "who": "bang_udin",
+     "verb": "sembunyi",
+     "target": "sendok",
+     "start_ms": 468,
+     "end_ms": 1620
+    },
+    {
+     "who": "dika",
+     "verb": "tatap",
+     "target": null,
+     "start_ms": 144,
+     "end_ms": 1710
+    },
+    {
+     "who": "bang_udin",
+     "verb": "menunduk",
+     "target": null,
+     "start_ms": 720,
+     "end_ms": 1656
+    }
+   ],
+   "speech": [],
+   "sfx": [
+    {
+     "sound": "gesek",
+     "at_ms": 540
+    },
+    {
+     "sound": "sendok",
+     "at_ms": 990
+    }
+   ],
+   "callout": null,
+   "scene_id": "scene_4",
+   "shot_id": "s7",
+   "intent": "reaction",
+   "subject_ids": [
+    "dika",
+    "bang_udin"
+   ],
+   "framing": "dua_tokoh",
+   "look_at": "subject",
+   "start_frame": 396,
+   "end_exclusive": 450,
+   "pose_in": {
+    "state": "mulai"
+   },
+   "pose_out": {
+    "state": "selesai"
+   },
+   "handoff": [],
+   "caption_safe_area": {
+    "x": [
+     0.07,
+     0.93
+    ],
+    "y": [
+     0.72,
+     0.81
+    ]
+   },
+   "direction": "senang"
+  }
+ ],
+ "voice": {
+  "sample_rate": 48000,
+  "lines": 4,
+  "sources": [
+   "Supertonic 3 M2",
+   "Supertonic 3 M3",
+   "Supertonic 3 M5"
+  ],
+  "captions": 5,
+  "version": "6.2",
+  "lipsync": "rms_envelope_approx",
+  "engine_order": [
+   "supertonic",
+   "piper",
+   "espeak"
+  ]
+ }
+}

@@ -1,0 +1,230 @@
+{
+ "version": "6.2",
+ "schema": "studio62",
+ "engine": "v6.2",
+ "created_at": "2026-12-27T08:55:33+0700",
+ "project": {
+  "title": "SEPATUNYA MANA?!",
+  "title_mode": "hook",
+  "idea": "Raka lupa sepatu olahraga di lapangan dan hanya membawa tali sepatu di tas, Bu Guru terkejut.",
+  "genre": "sehari",
+  "ratio": "9:16",
+  "fps": 30,
+  "duration_ms": 15000,
+  "narrator_id": "M2",
+  "narration": "hybrid"
+ },
+ "planner": {
+  "mode": "ollama_local",
+  "model": "qwen3:1.7b",
+  "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+  "seed": 62,
+  "profile": "cpu",
+  "prompt_version": "studio62-local-1",
+  "calls": [
+   {
+    "stage": "B1",
+    "retry": 0,
+    "seconds": 17.93,
+    "tokens": 45,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.01",
+    "retry": 0,
+    "seconds": 6.0,
+    "tokens": 20,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.02",
+    "retry": 0,
+    "seconds": 4.68,
+    "tokens": 23,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.03",
+    "retry": 0,
+    "seconds": 3.97,
+    "tokens": 19,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.04",
+    "retry": 0,
+    "seconds": 3.58,
+    "tokens": 18,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.05",
+    "retry": 0,
+    "seconds": 4.62,
+    "tokens": 27,
+    "size_vram": 0
+   }
+  ],
+  "revisions": 0,
+  "outline": {
+   "judul": "SEPATUNYA MANA?!",
+   "akhir": "Raka hanya membawa tali",
+   "waktu": "sore"
+  },
+  "strategy": "sepatu"
+ },
+ "seed": 62,
+ "assets": {
+  "cast": [
+   {
+    "id": "sari",
+    "rig": "anak",
+    "shirt": "2F7FC1",
+    "pants": "6E3550",
+    "voice": "F3",
+    "apron": null,
+    "face": null
+   },
+   {
+    "id": "raka",
+    "rig": "anak",
+    "shirt": "F08A24",
+    "pants": "2C3E5E",
+    "voice": "M5",
+    "apron": null,
+    "face": null
+   },
+   {
+    "id": "bu_guru",
+    "rig": "dewasa",
+    "shirt": "6C4FA6",
+    "pants": "2F2B45",
+    "voice": "F1",
+    "apron": null,
+    "face": "kacamata"
+   }
+  ],
+  "sets": [
+   "lapangan"
+  ],
+  "props": [
+   "peluit",
+   "sepatu",
+   "tali",
+   "tas"
+  ],
+  "cameras": [
+   "dekat",
+   "detail_benda",
+   "dua_tokoh",
+   "gerak_mendekat"
+  ],
+  "voices": [
+   "Supertonic 3 F1",
+   "Supertonic 3 M2",
+   "Supertonic 3 M5"
+  ]
+ },
+ "speech": {
+  "lines": 3,
+  "captions": 4,
+  "engine_order": [
+   "supertonic",
+   "piper",
+   "espeak"
+  ],
+  "failed_engines": {},
+  "lipsync": "rms_envelope_approx"
+ },
+ "renderers": {
+  "scene": "Blender",
+  "video": "raster_cpp_cpu",
+  "cover": "cycles_cpu"
+ },
+ "runtime": {
+  "python": "3.12.3",
+  "platform": "Linux-6.8.0-155-generic-x86_64-with-glibc2.39",
+  "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "ffprobe": "ffprobe version 6.1.1-3ubuntu5 Copyright (c) 2007-2023 the FFmpeg developers"
+ },
+ "constraints": {
+  "cpu_only": true,
+  "no_paid_api": true,
+  "no_network_during_render": true,
+  "no_watermark": true,
+  "scene_labels": false,
+  "title_overlay": true,
+  "callouts": false
+ },
+ "files": {
+  "plan.json": {
+   "sha256": "116c12a108210fa4ff4b9168a82db053a3f92d8dad844ac0b0a991e28b65c3d5",
+   "bytes": 9846
+  },
+  "voice.json": {
+   "sha256": "df8493b17a1322e184d67981c0aa2606fb71a81621dde3bdf09b04957ac90663",
+   "bytes": 5846
+  },
+  "teks.srt": {
+   "sha256": "b360abf9d55ee6636aaa3d848b72f79dbcd6535a05a7ac56a9c58ef642e0ce12",
+   "bytes": 214
+  },
+  "cover.png": {
+   "sha256": "726b13daebabf5fd13e3a0d61fd14e92bae642041ecbc86c6c3b730aaca0a0af",
+   "bytes": 961540
+  },
+  "title.ass": {
+   "sha256": "a6377a9bbd606cb55258b9fce4b6f38782ff0bbf3a86f06765689dbdaab956d0",
+   "bytes": 770
+  },
+  "subs.ass": {
+   "sha256": "7fa77454dc3ad8ca1bc268a4fe1908ec1663347a25c6a4c769080cb9470bb012",
+   "bytes": 1065
+  },
+  "audio.wav": {
+   "sha256": "b67b5e845d953c40fab8edb3640b7a5d4233bfeb53d42defe3bd2b56db705b9c",
+   "bytes": 1440044
+  },
+  "dialog_stem.wav": {
+   "sha256": "3f90d32f79893deda403568b937d747c248807c749006d494d26248fdc904210",
+   "bytes": 1440044
+  },
+  "narrator_stem.wav": {
+   "sha256": "d09f7d990fb6e3aed03513982015196f34d194c9d4508e5576c5575bd3cf4cab",
+   "bytes": 1440044
+  },
+  "actor_stem.wav": {
+   "sha256": "84852ab9e9f0a3d9df33e8643929cfe119669c1d8699a3746f56665f3e4bd6ec",
+   "bytes": 1440044
+  },
+  "sfx_stem.wav": {
+   "sha256": "a5e2304ef863a97f603a35640d78cdc61d223865e37cc05fb168f6979633a58e",
+   "bytes": 1440044
+  },
+  "ambience_stem.wav": {
+   "sha256": "f4ee9c85a22b73c2a1b35e6f7c7d47cf7ade02db7bdbfdf6944971ff16e68478",
+   "bytes": 1440044
+  },
+  "video.mp4": {
+   "sha256": "33c338d0078be9ebbb4a92add7b686fba09e6e9696157decc969bcd73d27d465",
+   "bytes": 12493144
+  },
+  "poster.png": {
+   "sha256": "687573bf45bd1e1091ec7c6aadb84ff006df3843dac4eac35602051b9ec45ddf",
+   "bytes": 577836
+  },
+  "mix_report.json": {
+   "sha256": "067341733a00a93e966e8fca414ec55a626604867195b251a3e9dda2268d23e8",
+   "bytes": 3732
+  },
+  "render_report.json": {
+   "sha256": "8b0f56a0442aed6a29c29166042df3fe991f23b6f84329e79ba5665a6240f10e",
+   "bytes": 1473
+  }
+ },
+ "overlays": {
+  "title": true,
+  "subtitle_burn": true,
+  "callout_burn": false
+ }
+}

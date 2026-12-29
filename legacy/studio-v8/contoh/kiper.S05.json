@@ -1,0 +1,138 @@
+{
+  "version": 8,
+  "project_id": "kiper_sekolah",
+  "fps": 24,
+  "shot_id": "S05",
+  "frames": [
+    264,
+    336
+  ],
+  "set_id": "school_gate",
+  "story_lead": "raka",
+  "visual_focus": "pak_darto",
+  "camera": {
+    "anchor": "gate_three_quarter",
+    "motion": "locked",
+    "lens_mm": 42,
+    "must_show": [
+      "pak_darto.face",
+      "pak_darto.foot.R.sole",
+      "ball_01",
+      "book_01"
+    ]
+  },
+  "actors": [
+    {
+      "id": "pak_darto",
+      "asset_version": "v001",
+      "anchor": "inside_gate",
+      "tracks": [
+        {
+          "channel": "arms",
+          "action": "write",
+          "prop": "book_01",
+          "tool": "pen_01",
+          "frames": [
+            264,
+            336
+          ]
+        },
+        {
+          "channel": "eyes",
+          "action": "look_at",
+          "target": "ball_01",
+          "frames": [
+            264,
+            292
+          ]
+        },
+        {
+          "channel": "eyes",
+          "action": "look_at",
+          "target": "book_01",
+          "frames": [
+            292,
+            336
+          ]
+        },
+        {
+          "channel": "body",
+          "action": "shift_weight_left",
+          "frames": [
+            272,
+            284
+          ]
+        },
+        {
+          "channel": "foot.R",
+          "action": "trap_ball",
+          "target": "ball_01",
+          "frames": [
+            284,
+            292
+          ]
+        },
+        {
+          "channel": "foot.R",
+          "action": "hold_ball",
+          "target": "ball_01",
+          "frames": [
+            292,
+            336
+          ]
+        }
+      ]
+    }
+  ],
+  "props": [
+    {
+      "id": "ball_01",
+      "in_state": "rolling_right_from_S04",
+      "out_state": "stopped_under_right_sole"
+    },
+    {
+      "id": "book_01",
+      "in_state": "left_hand",
+      "out_state": "left_hand"
+    },
+    {
+      "id": "pen_01",
+      "in_state": "right_hand",
+      "out_state": "right_hand"
+    }
+  ],
+  "contacts": [
+    {
+      "actor": "pak_darto",
+      "socket": "foot.R.sole",
+      "object": "ball_01",
+      "start_frame": 284,
+      "carry_to_next_shot": true
+    }
+  ],
+  "dialogue": [],
+  "audio_events": [
+    {
+      "track": "AMB",
+      "cue": "field_air",
+      "frames": [
+        264,
+        336
+      ]
+    },
+    {
+      "track": "SFX",
+      "cue": "shoe_ball",
+      "frame": 284
+    },
+    {
+      "track": "SFX",
+      "cue": "pen_scratch",
+      "frames": [
+        292,
+        324
+      ]
+    }
+  ],
+  "exit_state": "darto_holds_ball_and_writes"
+}

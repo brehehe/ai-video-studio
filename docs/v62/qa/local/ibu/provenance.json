@@ -1,0 +1,238 @@
+{
+ "version": "6.2",
+ "schema": "studio62",
+ "engine": "v6.2",
+ "created_at": "2026-12-27T08:50:40+0700",
+ "project": {
+  "title": "KOK MASIH BERBUNYI?",
+  "title_mode": "hook",
+  "idea": "Ibu Menggoreng Beras",
+  "genre": "komedi",
+  "ratio": "9:16",
+  "fps": 30,
+  "duration_ms": 30000,
+  "narrator_id": "M2",
+  "narration": "hybrid"
+ },
+ "planner": {
+  "mode": "ollama_local",
+  "model": "qwen3:1.7b",
+  "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+  "seed": 62,
+  "profile": "cpu",
+  "prompt_version": "studio62-local-1",
+  "calls": [
+   {
+    "stage": "B1",
+    "retry": 0,
+    "seconds": 21.78,
+    "tokens": 51,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.01",
+    "retry": 0,
+    "seconds": 11.57,
+    "tokens": 36,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.02",
+    "retry": 0,
+    "seconds": 9.66,
+    "tokens": 39,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.03",
+    "retry": 0,
+    "seconds": 9.88,
+    "tokens": 42,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.04",
+    "retry": 0,
+    "seconds": 9.21,
+    "tokens": 42,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.05",
+    "retry": 0,
+    "seconds": 8.56,
+    "tokens": 38,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.06",
+    "retry": 0,
+    "seconds": 8.64,
+    "tokens": 38,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.07",
+    "retry": 0,
+    "seconds": 8.47,
+    "tokens": 36,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.08",
+    "retry": 0,
+    "seconds": 8.74,
+    "tokens": 41,
+    "size_vram": 0
+   },
+   {
+    "stage": "B2.09",
+    "retry": 0,
+    "seconds": 9.63,
+    "tokens": 39,
+    "size_vram": 0
+   }
+  ],
+  "revisions": 0,
+  "outline": {
+   "judul": "KOK MASIH BERBUNYI?",
+   "akhir": "Nasi goreng perlu dimasak dulu",
+   "waktu": "sore"
+  },
+  "strategy": "beras"
+ },
+ "seed": 62,
+ "assets": {
+  "cast": [
+   {
+    "id": "ibu",
+    "rig": "dewasa",
+    "shirt": "C83950",
+    "pants": "422341",
+    "voice": "F2",
+    "apron": "F8AF37",
+    "face": null
+   },
+   {
+    "id": "raka",
+    "rig": "anak",
+    "shirt": "F08A24",
+    "pants": "2C3E5E",
+    "voice": "M5",
+    "apron": null,
+    "face": null
+   }
+  ],
+  "sets": [
+   "dapur"
+  ],
+  "props": [
+   "beras",
+   "sutil",
+   "wajan"
+  ],
+  "cameras": [
+   "dekat",
+   "detail_benda",
+   "dua_tokoh"
+  ],
+  "voices": [
+   "Supertonic 3 F2",
+   "Supertonic 3 M2",
+   "Supertonic 3 M5"
+  ]
+ },
+ "speech": {
+  "lines": 9,
+  "captions": 11,
+  "engine_order": [
+   "supertonic",
+   "piper",
+   "espeak"
+  ],
+  "failed_engines": {},
+  "lipsync": "rms_envelope_approx"
+ },
+ "runtime": {
+  "python": "3.12.3",
+  "platform": "Linux-6.8.0-155-generic-x86_64-with-glibc2.39",
+  "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "ffprobe": "ffprobe version 6.1.1-3ubuntu5 Copyright (c) 2007-2023 the FFmpeg developers"
+ },
+ "constraints": {
+  "cpu_only": true,
+  "no_paid_api": true,
+  "no_network_during_render": true,
+  "no_watermark": true,
+  "scene_labels": false,
+  "title_overlay": true,
+  "callouts": false
+ },
+ "files": {
+  "plan.json": {
+   "sha256": "5103ed22cb6c27c256d890483c2778fded8a2810e46bb965c89d610f2298d5e0",
+   "bytes": 17864
+  },
+  "voice.json": {
+   "sha256": "ed0ff5cba06a8c4650f6d1759d6672baeeac8001821def6ac95a583696c404ed",
+   "bytes": 17642
+  },
+  "teks.srt": {
+   "sha256": "8b379e4825fc89dbfb97b43b968b33a20597ea4c379521267e8c69fe523fa4ba",
+   "bytes": 640
+  },
+  "title.ass": {
+   "sha256": "d22759d1e5d2301da8d8dc7e05209554f484db3fa6fcc57836aefee40984b7a6",
+   "bytes": 773
+  },
+  "subs.ass": {
+   "sha256": "8a7491104f97f0e4cec3b9a69d49967f3fca3241ceb30e8de6e68fc913d5fc22",
+   "bytes": 2014
+  },
+  "audio.wav": {
+   "sha256": "e4865fd3ff1b6de564dbb23dc6fd74734fae6c1703ff4bae886ac1616bb2764a",
+   "bytes": 2880044
+  },
+  "dialog_stem.wav": {
+   "sha256": "da9fab3f17a26829299c7c72049ab0dd94ef1dadfbe243bacb661661549785ce",
+   "bytes": 2880044
+  },
+  "narrator_stem.wav": {
+   "sha256": "0a8b9ed862349736daea15ddca9a17165d35aedd5c4c71daac3479072b88fb22",
+   "bytes": 2880044
+  },
+  "actor_stem.wav": {
+   "sha256": "dcd84549ce9318d61ce6e8ef65e4b83f7520d33bddad0eb613b6d98fc478b188",
+   "bytes": 2880044
+  },
+  "sfx_stem.wav": {
+   "sha256": "f61c640bc86ed2425246bbe3d0490d51b166b5c0d49db2e1692b9a57690e1349",
+   "bytes": 2880044
+  },
+  "ambience_stem.wav": {
+   "sha256": "79f1c2a0d3f105cd82b47c8516fad1cad54533efa449870daedb06c3503ca125",
+   "bytes": 2880044
+  },
+  "video.mp4": {
+   "sha256": "d0accb30104a7f0b967a02840b47190d52ffd420cd418ffb17681b0b7edf6b42",
+   "bytes": 13100337
+  },
+  "poster.png": {
+   "sha256": "8f7fb8c160d75598511aa542a616aec0b0f53e1d837a904132c03422237ac12a",
+   "bytes": 694471
+  },
+  "mix_report.json": {
+   "sha256": "92770c457024e5ab158d606b84ace09fd9903ec78d5f89e12d6f8c20c06a8b89",
+   "bytes": 6587
+  },
+  "render_report.json": {
+   "sha256": "43e4dc25e748dd12708640c70748436858f4e75a04d12e0a86d90680f03c61e5",
+   "bytes": 2087
+  }
+ },
+ "overlays": {
+  "title": true,
+  "subtitle_burn": true,
+  "callout_burn": false
+ }
+}
